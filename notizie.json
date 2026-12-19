@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-19T12:00:00Z",
+  "aggiornato": "2026-12-19T18:39:04Z",
   "notizie": [
+    {
+      "id": "2026-12-19T1808-hormuz-mine",
+      "quando": "2026-12-19T18:08:00Z",
+      "titolo": "Hormuz, quattro petroliere in fiamme in un giorno: l'Iran parla di mine navali",
+      "soggetto": "Stretto di Hormuz · petrolio (Brent/WTI) · trasporto marittimo e assicurazioni · collegati: energia USA, inflazione e tassi Fed",
+      "tema": "petrolio",
+      "riassunto": "Secondo i Pasdaran iraniani, sabato quattro petroliere hanno preso fuoco nello Stretto di Hormuz dopo aver urtato mine navali, mentre usavano rotte non autorizzate da Teheran. Giovedì erano già state colpite almeno otto petroliere in 24 ore e da febbraio gli attacchi a navi commerciali nell'area sono oltre 200. Il mercato del petrolio è chiuso: la prima reazione arriverà con la riapertura dei future domenica sera.",
+      "perche": [
+        "L'Iran passa dagli attacchi diretti alle mine e colpisce le rotte alternative usate dai Paesi del Golfo.",
+        "Il petrolio riapre domenica sera con un rischio in più: possibile gap all'apertura.",
+        "Petrolio più caro significa più inflazione e una Fed che resta aggressiva sui tassi."
+      ],
+      "fonti": [
+        {
+          "nome": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+        },
+        {
+          "nome": "Middle East Monitor (Anadolu)",
+          "url": "https://www.middleeastmonitor.com/20261219-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-2/"
+        },
+        {
+          "nome": "Shafaq News",
+          "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz"
+        },
+        {
+          "nome": "The Defense Post (Reuters)",
+          "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+        }
+      ]
+    },
     {
       "id": "2026-12-18T1808-nvidia-board-huang",
       "quando": "2026-12-18T18:08:00Z",

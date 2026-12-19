@@ -1,4 +1,80 @@
 {
-  "aggiornato": "2026-12-19T11:30:00Z",
-  "notizie": []
+  "aggiornato": "2026-12-19T12:00:00Z",
+  "notizie": [
+    {
+      "id": "2026-12-18T1808-nvidia-board-huang",
+      "quando": "2026-12-18T18:08:00Z",
+      "titolo": "Nvidia, il board al Congresso: abbiamo riportato Huang perché non c'era un sostituto",
+      "soggetto": "Nvidia (NVDA, Nasdaq) · semiconduttori e chip per l'AI",
+      "ticker": "NVDA",
+      "logo": "nvidia",
+      "tema": "ai-chip",
+      "riassunto": "Secondo il New York Times, il consiglio di amministrazione di Nvidia ha scritto al senatore Cory Booker che ha richiamato Jensen Huang come CEO perché non c'era un successore pronto. Nella lettera ammette di aver parlato con l'amministrazione Trump già dal giorno dopo le dimissioni del 12 novembre, mentre in pubblico diceva di cercare un nuovo CEO. Huang è tornato il 23 novembre e quel giorno il titolo è salito di circa il 31%.",
+      "perche": [
+        "Il board ammette che Nvidia dipende da una sola persona: un rischio di governance per il titolo più pesante del Nasdaq.",
+        "Nuove domande dal Senato possono riaccendere la volatilità su Nvidia.",
+        "Il caso si intreccia con l'export di chip verso la Cina e con la Casa Bianca."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com",
+          "url": "https://ph.investing.com/news/stock-market-news/nvidia-board-says-it-had-to-bring-jensen-huang-back-nyt-reports-2761051"
+        },
+        {
+          "nome": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-says-had-bring-173143682.html"
+        },
+        {
+          "nome": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18T0308-boj-tassi",
+      "quando": "2026-12-18T03:08:00Z",
+      "titolo": "La Banca del Giappone alza i tassi all'1,5%: massimo da 31 anni",
+      "soggetto": "Banca del Giappone (BoJ) · yen · Nikkei 225",
+      "tema": "giappone",
+      "riassunto": "La Banca del Giappone ha alzato il tasso di riferimento dall'1,25% all'1,5%, il livello più alto dal 1995: è il terzo rialzo del 2026, cosa che non succedeva dal 1989. La decisione era attesa e lo yen si è mosso poco, vicino a 161 per dollaro. La banca segnala altri rialzi nel 2027.",
+      "perche": [
+        "Il Giappone stringe mentre la Fed alza i tassi: la distanza resta ampia e lo yen debole.",
+        "Un rafforzamento improvviso dello yen può smontare il carry trade, come ad agosto 2024, con effetti sul Nasdaq."
+      ],
+      "fonti": [
+        {
+          "nome": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+        },
+        {
+          "nome": "FXStreet",
+          "url": "https://fxstreet.com/news/japanese-yen-faces-pressure-against-us-dollar-as-boj-raises-rates-by-25-bps-to-15-202612180300"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T2208-micron-afterhours",
+      "quando": "2026-12-17T22:08:00Z",
+      "titolo": "Micron, conti record ma il titolo scende di circa il 5% dopo la chiusura",
+      "soggetto": "Micron (MU, Nasdaq) · memorie HBM per l'AI",
+      "ticker": "MU",
+      "logo": "micron",
+      "tema": "ai-chip",
+      "riassunto": "Micron ha chiuso un trimestre record: 63,6 miliardi di ricavi, quasi cinque volte l'anno scorso, e utili sopra le attese. La previsione per il prossimo trimestre, 68 miliardi, batte le stime solo di poco e il titolo è sceso tra il 4% e il 5% dopo la chiusura. L'azienda dice di aver già venduto tutta la produzione HBM del 2027.",
+      "perche": [
+        "Classico 'sell the news': il mercato aveva già prezzato i numeri dopo il rally dei chip.",
+        "Micron è un termometro del trade sull'AI: un calo può raffreddare tutto il settore dei semiconduttori."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com",
+          "url": "https://au.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-4841927"
+        },
+        {
+          "nome": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    }
+  ]
 }

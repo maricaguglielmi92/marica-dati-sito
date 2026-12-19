@@ -1,0 +1,29 @@
+{
+  "aggiornato": "2026-12-18",
+  "voci": [
+    { "ticker": "AVGO", "nome": "Broadcom", "data": "2026-12-09", "quando": "post", "stimata": false },
+    { "ticker": "ORCL", "nome": "Oracle", "data": "2026-12-14", "quando": "post", "stimata": false },
+    { "ticker": "MU", "nome": "Micron", "data": "2026-12-17", "quando": "post", "stimata": false },
+    { "ticker": "JPM", "nome": "JPMorgan", "data": "2027-01-14", "quando": "pre", "stimata": true },
+    { "ticker": "MS", "nome": "Morgan Stanley", "data": "2027-01-14", "quando": "pre", "stimata": false },
+    { "ticker": "BAC", "nome": "Bank of America", "data": "2027-01-15", "quando": "pre", "stimata": false },
+    { "ticker": "GS", "nome": "Goldman Sachs", "data": "2027-01-19", "quando": "pre", "stimata": true },
+    { "ticker": "NFLX", "nome": "Netflix", "data": "2027-01-19", "quando": "post", "stimata": true },
+    { "ticker": "MSFT", "nome": "Microsoft", "data": "2027-01-27", "quando": "post", "stimata": true },
+    { "ticker": "META", "nome": "Meta", "data": "2027-01-27", "quando": "post", "stimata": true },
+    { "ticker": "TSLA", "nome": "Tesla", "data": "2027-01-27", "quando": "post", "stimata": true },
+    { "ticker": "AAPL", "nome": "Apple", "data": "2027-01-28", "quando": "post", "stimata": true },
+    { "ticker": "PLTR", "nome": "Palantir", "data": "2027-02-01", "quando": "post", "stimata": true },
+    { "ticker": "GOOGL", "nome": "Alphabet (Google)", "data": "2027-02-02", "quando": "post", "stimata": true },
+    { "ticker": "AMZN", "nome": "Amazon", "data": "2027-02-04", "quando": "post", "stimata": true },
+    { "ticker": "INTC", "nome": "Intel", "periodo": "fine gennaio", "stimata": true },
+    { "ticker": "SNDK", "nome": "SanDisk", "periodo": "fine gennaio", "stimata": true },
+    { "ticker": "AMD", "nome": "AMD", "periodo": "inizio febbraio", "stimata": true },
+    { "ticker": "QCOM", "nome": "Qualcomm", "periodo": "inizio febbraio", "stimata": true },
+    { "ticker": "TTWO", "nome": "Take-Two", "periodo": "inizio febbraio", "stimata": true },
+    { "ticker": "BABA", "nome": "Alibaba", "periodo": "febbraio", "stimata": true },
+    { "ticker": "SPCX", "nome": "SpaceX", "periodo": "febbraio", "stimata": true },
+    { "ticker": "NVDA", "nome": "Nvidia", "periodo": "fine febbraio", "stimata": true },
+    { "ticker": "ANT", "nome": "Anthropic", "periodo": "prima trimestrale, data da annunciare", "stimata": true }
+  ]
+}

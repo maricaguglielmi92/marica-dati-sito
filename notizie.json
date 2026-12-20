@@ -1,6 +1,38 @@
 {
-  "aggiornato": "2026-12-19T18:39:04Z",
+  "aggiornato": "2026-12-20T14:38:55Z",
   "notizie": [
+    {
+      "id": "2026-12-20T1408-openai-prestiti",
+      "quando": "2026-12-20T14:08:00Z",
+      "titolo": "OpenAI, le banche alzano l'asticella: prestiti più corti e condizioni più dure secondo il Financial Times",
+      "soggetto": "OpenAI (non quotata) · intelligenza artificiale · collegati: fornitori di chip e cloud AI (es. Nvidia, Oracle), Nasdaq, credito alle società AI",
+      "tema": "ai-chip",
+      "riassunto": "Secondo il Financial Times, ripreso da Reuters, i finanziatori di OpenAI chiedono condizioni più severe per i nuovi prestiti, anche con durate di tre anni invece dei cinque abituali. Il motivo è il timore che i ricavi non crescano abbastanza in fretta per ripagare i debiti. Reuters non ha potuto verificare la notizia e OpenAI non ha commentato.",
+      "perche": [
+        "Se anche le banche diventano prudenti su OpenAI, il dubbio sulla spesa AI si sposta dal mercato al credito.",
+        "Condizioni di credito più dure possono pesare sui fornitori di chip, cloud e data center e sul Nasdaq.",
+        "Arriva in vista della possibile quotazione di OpenAI, dopo le notizie sui ricavi sotto le attese."
+      ],
+      "fonti": [
+        {
+          "nome": "MarketScreener (Reuters)",
+          "url": "https://www.marketscreener.com/news/openai-faces-harsher-demands-from-lenders-ft-reports-ce7850d2df8afe24"
+        },
+        {
+          "nome": "The Standard (Reuters)",
+          "url": "https://www.thestandard.com.hk/finance/article/351893/OpenAI-faces-harsher-demands-from-lenders-FT-reports"
+        },
+        {
+          "nome": "StreetInsider (Reuters)",
+          "url": "https://www.streetinsider.com/Reuters/OpenAI+faces+harsher+demands+from+lenders,+FT+reports/27497865.html"
+        },
+        {
+          "nome": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-lenders-seek-openai-loans-as-short-as-3-years-ft-says/"
+        }
+      ],
+      "logo": "openai"
+    },
     {
       "id": "2026-12-19T1808-hormuz-mine",
       "quando": "2026-12-19T18:08:00Z",

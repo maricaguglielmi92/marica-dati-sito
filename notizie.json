@@ -1,6 +1,34 @@
 {
-  "aggiornato": "2026-12-21T08:39:09Z",
+  "aggiornato": "2026-12-21T13:39:00Z",
   "notizie": [
+    {
+      "id": "2026-12-21T1308-trane-bac",
+      "quando": "2026-12-21T13:08:00Z",
+      "titolo": "Trane Technologies compra Baltimore Aircoil per 6,75 miliardi: scommessa sul raffreddamento dei data center AI",
+      "soggetto": "Trane Technologies (TT, NYSE) · climatizzazione industriale e data center · obiettivo: Baltimore Aircoil Company (non quotata, ceduta da Amsted Industries)",
+      "riassunto": "Trane Technologies, colosso americano della climatizzazione, ha annunciato l'acquisto di Baltimore Aircoil Company (BAC) dal gruppo Amsted Industries per 6,75 miliardi di dollari. BAC produce torri di raffreddamento e sistemi che smaltiscono il calore, con circa 1,5 miliardi di ordini e clienti tra i grandi gestori di data center. La chiusura è prevista verso la fine del secondo trimestre 2027, dopo il via libera delle autorità.",
+      "perche": [
+        "È una delle acquisizioni più grandi del mese nell'industria USA e porta il tema AI fuori dai chip: i data center hanno bisogno di raffreddamento sempre più potente.",
+        "Il prezzo è alto (oltre 16 volte l'utile operativo atteso): il mercato giudicherà se Trane paga troppo per crescere nei data center.",
+        "Può riaccendere l'attenzione su tutti i titoli dell'infrastruttura dei data center, dal raffreddamento all'energia."
+      ],
+      "fonti": [
+        {
+          "nome": "SEC – Trane Technologies, comunicato sull'acquisizione di Baltimore Aircoil",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+        },
+        {
+          "nome": "Investing.com – Trane Technologies to buy Baltimore Aircoil for $6.75B",
+          "url": "https://www.investing.com/news/company-news/trane-technologies-to-buy-baltimore-aircoil-for-675b-93CH-5098102"
+        },
+        {
+          "nome": "Bullished – Trane Bets $6.75 Billion On Baltimore Aircoil To Expand Data Center Cooling",
+          "url": "https://www.bullished.co/trane-bets-6-75-billion-on-baltimore-aircoil-to-expand-data-center-cooling-a0f6d791/"
+        }
+      ],
+      "tema": "fusioni",
+      "ticker": "TT"
+    },
     {
       "id": "2026-12-21T0808-imperial-brands",
       "quando": "2026-12-21T08:08:00Z",

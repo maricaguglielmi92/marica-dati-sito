@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-21T04:38:51Z",
+  "aggiornato": "2026-12-21T08:39:09Z",
   "notizie": [
+    {
+      "id": "2026-12-21T0808-imperial-brands",
+      "quando": "2026-12-21T08:08:00Z",
+      "titolo": "Altria e Japan Tobacco rilanciano per la quarta volta: 38,50 sterline per azione per Imperial Brands",
+      "soggetto": "Altria (MO, NYSE) e Japan Tobacco (2914, Borsa di Tokyo) · tabacco e beni di consumo · obiettivo: Imperial Brands (IMB, Borsa di Londra)",
+      "riassunto": "Altria e Japan Tobacco hanno presentato una quarta proposta per comprare la britannica Imperial Brands, il gruppo di Davidoff e JPS: 38,50 sterline in contanti per azione, per un valore di circa 29 miliardi di sterline. Il consiglio di Imperial aveva respinto la proposta precedente e la nuova offerta non è ancora vincolante. Entro giovedì 24 dicembre alle 18 italiane Altria deve presentare un'offerta formale o ritirarsi.",
+      "perche": [
+        "È una delle più grandi acquisizioni dell'anno nei beni di consumo e coinvolge un titolo di Wall Street e uno di Tokyo.",
+        "Quattro rilanci in pochi giorni mostrano quanto i due gruppi vogliano crescere con le acquisizioni in un settore in cui il fumo è in calo.",
+        "La scadenza di giovedì può muovere Altria e Japan Tobacco in entrambe le direzioni: offerta formale, nuovo rilancio o ritiro."
+      ],
+      "fonti": [
+        {
+          "nome": "Business Wire (FinancialContent) – Altria Announces Further Improved Possible Offer for Imperial Brands plc",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-21-altria-announces-further-improved-possible-offer-for-imperial-brands-plc"
+        },
+        {
+          "nome": "Stock Analysis – Altria and Japan Tobacco make 4th offer in 9 days for Imperial Brands",
+          "url": "https://stockanalysis.com/news/altria-japan-tobacco-fourth-imperial-brands-bid/"
+        },
+        {
+          "nome": "Investing.com – Altria, Japan Tobacco raise Imperial Brands bid for fourth time",
+          "url": "https://ph.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-2762974"
+        },
+        {
+          "nome": "City AM – Imperial Brands suitors sweeten offer for FTSE tobacco giant",
+          "url": "https://cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant"
+        }
+      ],
+      "tema": "fusioni"
+    },
     {
       "id": "2026-12-21T0408-hyundai-atlas",
       "quando": "2026-12-21T04:08:00Z",

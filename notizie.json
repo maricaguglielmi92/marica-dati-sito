@@ -1,6 +1,42 @@
 {
-  "aggiornato": "2026-12-20T14:38:55Z",
+  "aggiornato": "2026-12-21T03:38:48Z",
   "notizie": [
+    {
+      "id": "2026-12-21T0308-jacobs-jxo",
+      "quando": "2026-12-21T03:08:00Z",
+      "titolo": "Brad Jacobs vicino a raccogliere 1,5 miliardi per JXO, la sua nuova società 'a settore da decidere'",
+      "soggetto": "CKX Lands (CKX, NYSE American) · small cap · futura JXO Inc. · tema: acquisizioni e consolidamento · collegata: QXO (QXO, NYSE), materiali da costruzione",
+      "riassunto": "Secondo Bloomberg, il miliardario Brad Jacobs e CKX Lands sono vicini a raccogliere circa 1,5 miliardi di dollari per JXO, la nuova società di Jacobs che diventerà capogruppo di CKX. Tra gli investitori attesi ci sarebbero il family office di George Soros, Morgan Stanley Investment Management, Orbis e il family office di Michael Rubin. La raccolta si aggiunge all'investimento da 1 miliardo annunciato il 9 novembre, quando CKX era salita di oltre il 50%, e servirà a comprare aziende in un settore non ancora annunciato.",
+      "perche": [
+        "Una piccolissima società quotata diventa il veicolo di un imprenditore che ha già costruito più gruppi multimiliardari: le notizie possono creare movimenti molto violenti.",
+        "Quando verrà annunciato il settore scelto da JXO, potrebbero muoversi anche le società quotate di quel comparto.",
+        "Nomi come Soros e Morgan Stanley mostrano quanto capitale sia disposto a scommettere su una persona più che su un business già esistente."
+      ],
+      "fonti": [
+        {
+          "nome": "Yahoo Finance (Investing.com) – Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brad-jacobs-ckx-lands-near-015646696.html"
+        },
+        {
+          "nome": "Investing.com – Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+          "url": "https://ph.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-2762807"
+        },
+        {
+          "nome": "SEC – CKX Lands, comunicato del 9 novembre 2026 sull'investimento da 1 miliardo",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000352955/000143774926035669/ex_1040903.htm"
+        },
+        {
+          "nome": "SEC – CKX Lands, comunicato del 30 novembre 2026: nasce JXO",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000352955/000143774926038465/ckx20261130_defa14a.htm"
+        },
+        {
+          "nome": "Stock Analysis – CKX Lands, rialzo del 9 novembre",
+          "url": "https://stockanalysis.com/stocks/ckx/"
+        }
+      ],
+      "tema": "fusioni",
+      "ticker": "CKX"
+    },
     {
       "id": "2026-12-20T1408-openai-prestiti",
       "quando": "2026-12-20T14:08:00Z",

@@ -1,6 +1,35 @@
 {
-  "aggiornato": "2026-12-21T03:38:48Z",
+  "aggiornato": "2026-12-21T04:38:51Z",
   "notizie": [
+    {
+      "id": "2026-12-21T0408-hyundai-atlas",
+      "quando": "2026-12-21T04:08:00Z",
+      "titolo": "Hyundai Motor vola fino al +13% a Seul: il robot umanoide Atlas arriva nella logistica",
+      "soggetto": "Hyundai Motor (005380, Borsa di Seul / KOSPI) · automotive e robotica · collegati: Kia (000270), Hyundai Mobis, Hyundai AutoEver, Boston Dynamics (non quotata, gruppo Hyundai)",
+      "riassunto": "Kia ha annunciato che al CES 2027 di Las Vegas (6-9 gennaio) presenterà il piano di Hyundai Motor Group per portare i robot, tra cui l'umanoide Atlas di Boston Dynamics, dalle fabbriche alla logistica. A Seul Hyundai Motor è salita fino al 13% circa, con Kia e Hyundai Mobis intorno all'8%. Il rialzo ha spinto il KOSPI in crescita di circa l'1,6%.",
+      "perche": [
+        "Un rialzo a doppia cifra su un colosso dell'auto è raro: il mercato inizia a valutare Hyundai anche come società di robotica.",
+        "Portare i robot umanoidi nella logistica allarga molto il mercato potenziale, lo stesso tema su cui scommettono Tesla e molte società di robotica.",
+        "Il CES di gennaio diventa un appuntamento chiave per il settore e può creare forte volatilità."
+      ],
+      "fonti": [
+        {
+          "nome": "Aju Press – Hyundai Motor jumps 13% on new mobility drive",
+          "url": "https://www.ajupress.com/view/20261221110552724"
+        },
+        {
+          "nome": "Seoul Economic Daily – Hyundai Motor Jumps 8% as Kia Sets CES Debut for Atlas Logistics Plan",
+          "url": "https://en.sedaily.com/market/2026/12/21/hyundai-motor-jumps-8-percent-as-kia-sets-ces-debut-for"
+        },
+        {
+          "nome": "The Korea Times – Seoul shares up late Monday morning on auto, defense gains",
+          "url": "https://www.koreatimes.co.kr/economy/20261221/seoul-shares-up-late-monday-morning-on-auto-defense-gains"
+        }
+      ],
+      "tema": "corea-taiwan",
+      "ticker": "Hyundai",
+      "logo": "hyundai"
+    },
     {
       "id": "2026-12-21T0308-jacobs-jxo",
       "quando": "2026-12-21T03:08:00Z",

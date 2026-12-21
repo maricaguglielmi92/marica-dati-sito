@@ -1,6 +1,38 @@
 {
-  "aggiornato": "2026-12-21T15:38:53Z",
+  "aggiornato": "2026-12-21T16:38:50Z",
   "notizie": [
+    {
+      "id": "2026-12-21T1608-asts-operatori",
+      "quando": "2026-12-21T16:08:00Z",
+      "titolo": "AST SpaceMobile vola di oltre il 20%: AT&T, T-Mobile e Verizon la scelgono per collegare i telefoni ai satelliti",
+      "soggetto": "AST SpaceMobile (ASTS, Nasdaq) · satelliti e telecomunicazioni · coinvolte: AT&T (T, NYSE), T-Mobile US (TMUS, Nasdaq), Verizon (VZ, NYSE)",
+      "riassunto": "La joint venture creata da AT&T, T-Mobile e Verizon per eliminare le zone senza copertura negli Stati Uniti ha scelto AST SpaceMobile come primo partner per collegare gli smartphone direttamente ai satelliti, con lancio atteso nel 2027. Si tratta di un accordo di principio, non esclusivo e senza termini economici. In Borsa il titolo AST SpaceMobile è salito di circa il 22%, con punte vicine al 25%.",
+      "perche": [
+        "Per la prima volta i tre principali operatori mobili americani si muovono insieme sui satelliti e scelgono lo stesso partner.",
+        "Tra i sostenitori di AST ora c'è anche T-Mobile, che finora si appoggiava a Starlink: la sfida con SpaceX si fa più diretta.",
+        "È un titolo molto volatile: l'accordo non è ancora definitivo e senza cifre, quindi le oscillazioni possono restare forti."
+      ],
+      "fonti": [
+        {
+          "nome": "AT&T Newsroom – comunicato congiunto della joint venture su AST SpaceMobile",
+          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        },
+        {
+          "nome": "GlobeNewswire – AT&T, T-Mobile and Verizon Joint Venture Selects AST SpaceMobile",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html"
+        },
+        {
+          "nome": "Seeking Alpha – AST SpaceMobile surges on satellite partnership with major U.S. wireless carriers",
+          "url": "https://seekingalpha.com/news/4685231-ast-spacemobile-surges-on-satellite-partnership-with-major-u-s-wireless-carriers"
+        },
+        {
+          "nome": "Yahoo Finance – AST SpaceMobile Soars 25% as AT&T, T-Mobile, Verizon Venture Picks It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-soars-25-t-151935946.html"
+        }
+      ],
+      "tema": "tech",
+      "ticker": "ASTS"
+    },
     {
       "id": "2026-12-21T1508-anthropic-nasdaq100",
       "quando": "2026-12-21T15:08:01Z",

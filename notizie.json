@@ -1,6 +1,70 @@
 {
-  "aggiornato": "2026-12-21T13:39:00Z",
+  "aggiornato": "2026-12-21T15:38:53Z",
   "notizie": [
+    {
+      "id": "2026-12-21T1508-anthropic-nasdaq100",
+      "quando": "2026-12-21T15:08:01Z",
+      "titolo": "Anthropic scende di circa il 9% nel primo giorno dentro il Nasdaq-100 e porta l'indice in rosso",
+      "soggetto": "Anthropic (ANT, Nasdaq) · intelligenza artificiale · indice coinvolto: Nasdaq-100",
+      "riassunto": "Anthropic, la società che sviluppa l'assistente Claude, è entrata nel Nasdaq-100 al posto di CoreWeave con il ribilanciamento annuale dell'indice. Nella prima seduta da componente il titolo ha perso circa il 9%, scendendo verso 141 dollari dopo il record di venerdì, spinto dagli acquisti dei fondi indicizzati. Il calo ha portato il Nasdaq-100 leggermente in rosso mentre l'S&P 500 saliva.",
+      "perche": [
+        "È un classico 'compra sull'attesa, vendi sulla notizia': i fondi hanno comprato prima dell'ingresso nell'indice e oggi molti incassano.",
+        "Con un peso così grande, un solo titolo riesce a spingere il Nasdaq-100 in rosso mentre il resto del mercato sale: un dettaglio importante per chi opera sui future NQ.",
+        "Anthropic è diventata in poche settimane un termometro del sentiment sull'intelligenza artificiale: i suoi movimenti possono influenzare tutto il settore."
+      ],
+      "fonti": [
+        {
+          "nome": "MLQ.ai – Anthropic sinks 9% in first Nasdaq-100 session as S&P 500 rises",
+          "url": "https://mlq.ai/news/anthropic-sinks-9-in-first-nasdaq-100-session-as-sp-500-rises/"
+        },
+        {
+          "nome": "Upstox – US markets open in green; Anthropic plunges 8% on Nasdaq inclusion",
+          "url": "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-nasdaq-100-s-and-p-500-and-dow-jones-surge-up-to-0-44-anthropic-plunges-8-on-nasdaq-inclusion/article-205404/"
+        },
+        {
+          "nome": "Yahoo Finance – Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html"
+        },
+        {
+          "nome": "Business Recorder – Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+          "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "ANT",
+      "logo": "anthropic"
+    },
+    {
+      "id": "2026-12-21T1508-viking-abbvie",
+      "quando": "2026-12-21T15:08:00Z",
+      "titolo": "Viking Therapeutics crolla del 21%: AbbVie sceglie un farmaco anti-obesità cinese e spegne le voci di acquisizione",
+      "soggetto": "Viking Therapeutics (VKTX, Nasdaq) e AbbVie (ABBV, NYSE) · biotech e farmaci anti-obesità · controparte: Guangdong Raynovent Biotech (Cina)",
+      "riassunto": "AbbVie ha firmato un accordo di licenza fino a 2,2 miliardi di dollari con la cinese Raynovent per RAY1225, un farmaco sperimentale contro l'obesità. La notizia ha fatto crollare Viking Therapeutics del 21% a inizio seduta. A dicembre il titolo era salito molto su voci, mai confermate, di un'acquisizione proprio da parte di AbbVie.",
+      "perche": [
+        "Mostra quanto può costare un rally costruito solo su voci non confermate: chi aveva comprato sull'ipotesi di acquisizione perde in una seduta buona parte dei guadagni di dicembre.",
+        "Conferma una tendenza forte del 2026: i grandi gruppi farmaceutici americani comprano licenze di farmaci cinesi invece di acquistare intere società biotech USA.",
+        "Il mercato dei farmaci anti-obesità resta uno dei temi più caldi della sanità, con molti titoli biotech piccoli e volatili legati alle mosse dei giganti."
+      ],
+      "fonti": [
+        {
+          "nome": "Proactive Investors – Viking Therapeutics plunges 21% as AbbVie obesity deal dents takeover hopes",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103908/viking-therapeutics-plunges-21-as-abbvie-obesity-deal-dents-takeover-hopes-1103908.html"
+        },
+        {
+          "nome": "Reuters via Investing.com – AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug",
+          "url": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247"
+        },
+        {
+          "nome": "GuruFocus – VKTX Falls After AbbVie Licenses Raynovent Obesity Drugs",
+          "url": "https://gurufocus.com/news/9265919/vktx-falls-after-abbvie-licenses-raynovent-obesity-drugs"
+        },
+        {
+          "nome": "Kalkine – Viking Therapeutics stock climbs again on unconfirmed takeover talk",
+          "url": "https://kalkine.com/news/healthcare/viking-therapeutics-nasdaqvktx-stock-climbs-again-on-unconfirmed-takeover-talk"
+        }
+      ],
+      "tema": "farmaci"
+    },
     {
       "id": "2026-12-21T1308-trane-bac",
       "quando": "2026-12-21T13:08:00Z",

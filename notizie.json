@@ -1,6 +1,43 @@
 {
-  "aggiornato": "2026-12-22T16:38:54Z",
+  "aggiornato": "2026-12-22T18:38:48Z",
   "notizie": [
+    {
+      "id": "2026-12-22T1808-nvidia-rating-sp",
+      "quando": "2026-12-22T18:08:00Z",
+      "titolo": "S&P taglia il rating di Nvidia da AA ad AA- con outlook negativo: pesano i controlli interni e le indagini sull'export",
+      "soggetto": "Nvidia (NVDA, Nasdaq) · semiconduttori e intelligenza artificiale · agenzia di rating: S&P Global Ratings · indice: Nasdaq-100 / future NQ",
+      "riassunto": "S&P Global Ratings ha abbassato di un gradino il voto sul debito di Nvidia, da AA ad AA-, con outlook negativo: un altro taglio resta possibile. Per l'agenzia i fondamentali restano solidi, ma pesano le debolezze nei controlli interni dichiarate dalla stessa Nvidia e le indagini in corso su possibili violazioni delle regole sull'export di chip. A metà seduta il titolo perdeva circa il 4,8%, in una giornata già pesante per i chip dopo la stretta sull'export approvata dal Congresso.",
+      "perche": [
+        "Il taglio non riguarda i conti, ma la fiducia nella gestione: è un segnale raro per un'azienda di queste dimensioni.",
+        "L'outlook negativo lascia la porta aperta a un altro declassamento se le indagini sull'export peggiorano.",
+        "Arriva nel giorno del crollo dei chip: Nvidia pesa molto sul Nasdaq-100 e quindi sui future NQ."
+      ],
+      "fonti": [
+        {
+          "nome": "S&P Global Ratings – NVIDIA Corp. Rating Lowered To 'AA-'; Outlook Negative",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+        },
+        {
+          "nome": "Investing.com – S&P cuts Nvidia credit rating, negative outlook amid governance concerns",
+          "url": "https://investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715"
+        },
+        {
+          "nome": "Yahoo Finance – Nvidia stock extends losses as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "nome": "Stock Analysis – S&P cuts Nvidia from AA to AA-, warns another downgrade may follow",
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
+        },
+        {
+          "nome": "Seeking Alpha – Nvidia rating lowered to 'AA-' due to management and governance risk",
+          "url": "https://seekingalpha.com/news/4685875-nvidia-rating-lowered-to-aa-due-to-management-and-governance-risk-s-and-p"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "NVDA",
+      "logo": "nvidia"
+    },
     {
       "id": "2026-12-22T1608-petrolio-hormuz",
       "quando": "2026-12-22T16:08:00Z",

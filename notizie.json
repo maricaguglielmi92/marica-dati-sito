@@ -1,6 +1,43 @@
 {
-  "aggiornato": "2026-12-22T05:38:46Z",
+  "aggiornato": "2026-12-22T08:38:47Z",
   "notizie": [
+    {
+      "id": "2026-12-22T0808-nvidia-gptada",
+      "quando": "2026-12-22T08:08:00Z",
+      "titolo": "Nvidia scende di oltre il 3% nella notte: il nuovo modello di OpenAI GPT-Ada mette in dubbio il vantaggio software dei suoi chip",
+      "soggetto": "Nvidia (NVDA, Nasdaq) · semiconduttori e intelligenza artificiale · coinvolte: AMD (AMD, Nasdaq), OpenAI (non quotata) · indice: Nasdaq-100 / future NQ",
+      "riassunto": "OpenAI ha presentato GPT-Ada, un modello riservato a pochi partner che, tra le altre cose, sa riscrivere da solo il software che fa girare l'AI sui chip: secondo l'azienda, in un test una spesa di 100 milioni di dollari in hardware potrebbe scendere fino a 28 milioni. Il mercato teme che il vantaggio software di Nvidia conti meno: nella notte il titolo ha perso oltre il 3% e i future sul Nasdaq-100 fino a circa lo 0,8%. Lo stesso software, però, migliora ancora di più le prestazioni dei chip Nvidia.",
+      "perche": [
+        "Il software CUDA è considerato da anni la vera forza di Nvidia: se un'AI riesce a riscriverlo, cambiare fornitore di chip diventa più facile.",
+        "Se lo stesso lavoro richiede molto meno hardware, il mercato teme che le aziende possano spendere meno in chip nei prossimi anni.",
+        "Nvidia pesa moltissimo sul Nasdaq-100: il suo calo notturno spinge giù i future prima dell'apertura americana."
+      ],
+      "fonti": [
+        {
+          "nome": "Benzinga – Nvidia gives up Monday's gains in overnight trading",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64365491/nvidia-gives-up-monday-gains-overnight-jim-cramer-pajama-traders"
+        },
+        {
+          "nome": "Newsquawk – SemiAnalysis: OpenAI has bypassed most of Nvidia's software moat with GPT-Ada",
+          "url": "https://www.newsquawk.com/headlines/openai-has-bypassed-most-of-nvidias-nvda-software-moat-with-gpt-ada-using-its-own-agentically-written-software-stack-according-to-semianalysis-on-x"
+        },
+        {
+          "nome": "Silicon Report – GPT-Ada's code got three times the work out of Nvidia's chips",
+          "url": "https://www.siliconreport.com/gpt-ada-gpu-code-nvidia-amd-tokens-per-dollar"
+        },
+        {
+          "nome": "Quartz – OpenAI launches Voyager to give select partners access to GPT-Ada",
+          "url": "https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126"
+        },
+        {
+          "nome": "TokenPost – Nasdaq 100 futures fall 0.8% as AI chip stocks decline",
+          "url": "https://www.tokenpost.com/news/investing/80234"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "NVDA",
+      "logo": "nvidia"
+    },
     {
       "id": "2026-12-22T0508-chip-asia",
       "quando": "2026-12-22T05:08:00Z",

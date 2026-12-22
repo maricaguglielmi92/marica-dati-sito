@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-22T21:38:43Z",
+  "aggiornato": "2026-12-22T23:38:43Z",
   "notizie": [
+    {
+      "id": "2026-12-22T2308-bitcoin-anthropic",
+      "quando": "2026-12-22T23:08:00Z",
+      "titolo": "Bitcoin torna sopra i 48.000 dollari dopo le note di ricerca di Anthropic sulla crittografia anti-quantum",
+      "soggetto": "Bitcoin (BTC), Zcash (ZEC) · criptovalute · coinvolte: Anthropic (ANT, Nasdaq), Coinbase (COIN, Nasdaq), Strategy (MSTR, Nasdaq) · intelligenza artificiale e asset digitali",
+      "riassunto": "Martedì sera Bitcoin è salito fino a oltre 48.000 dollari, con un rialzo massimo intorno al 7% secondo Bloomberg, mentre Zcash ha guadagnato circa il 20%. La spinta è arrivata dopo che Anthropic, la società di Claude, ha pubblicato note di ricerca sulla crittografia, tra cui una su come rendere Bitcoin più resistente ai futuri computer quantistici. Sono appunti di ricerca, non un prodotto: eventuali modifiche a Bitcoin dipendono comunque dai suoi utenti.",
+      "perche": [
+        "Per la prima volta in settimane una notizia legata all'AI e ai computer quantistici spinge Bitcoin in alto invece di farlo crollare.",
+        "Il rischio quantum è uno dei grandi timori sul futuro di Bitcoin: un segnale di soluzioni concrete può cambiare il sentiment.",
+        "Il movimento si trasmette ai titoli legati alle crypto come Coinbase e Strategy, in vista del dato PCE di mercoledì."
+      ],
+      "fonti": [
+        {
+          "nome": "CoinDesk – Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
+          "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+        },
+        {
+          "nome": "Bloomberg – Bitcoin Rallies After Anthropic Research on Quantum Threat",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+        },
+        {
+          "nome": "The Motley Fool – Crypto Market Today, Dec. 22: Bitcoin climbs, Zcash surges",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research"
+        },
+        {
+          "nome": "Bloomingbit – Bitcoin jumps on Anthropic quantum-resistant cryptography research",
+          "url": "https://en.bloomingbit.io/feed/news/127152"
+        }
+      ],
+      "tema": "crypto"
+    },
     {
       "id": "2026-12-22T2108-anthropic-nasdaq100",
       "quando": "2026-12-22T21:08:00Z",

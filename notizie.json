@@ -1,6 +1,39 @@
 {
-  "aggiornato": "2026-12-22T18:38:48Z",
+  "aggiornato": "2026-12-22T21:38:43Z",
   "notizie": [
+    {
+      "id": "2026-12-22T2108-anthropic-nasdaq100",
+      "quando": "2026-12-22T21:08:00Z",
+      "titolo": "Anthropic perde circa il 12% in due sedute da quando è entrata nel Nasdaq-100",
+      "soggetto": "Anthropic (ANT, Nasdaq) · intelligenza artificiale · indice: Nasdaq-100 / future NQ · coinvolta: Amazon (AMZN, Nasdaq), grande azionista",
+      "riassunto": "Martedì le azioni di Anthropic, la società che sviluppa Claude, hanno perso intorno all'8%, scendendo verso 137 dollari. È la seconda seduta negativa di fila dopo l'ingresso nel Nasdaq-100: in tutto il titolo ha lasciato circa il 12% dal record di venerdì (155,07 dollari). Secondo gli analisti gli acquisti dei fondi passivi erano già stati in buona parte anticipati, e martedì ha pesato anche la vendita generale sui titoli legati all'AI.",
+      "perche": [
+        "È una delle società più grandi del Nasdaq-100: i suoi movimenti ora pesano direttamente sull'indice e sui future NQ.",
+        "Mostra un classico del mercato: si compra prima dell'ingresso nell'indice e si vende quando l'ingresso arriva.",
+        "Il 5 gennaio la scadenza del lock-up può aggiungere offerta di azioni sul mercato."
+      ],
+      "fonti": [
+        {
+          "nome": "Yahoo Finance – Anthropic stock extends losses after Nasdaq-100 debut",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html"
+        },
+        {
+          "nome": "Nasdaq / The Motley Fool – Why Anthropic stock just dropped again",
+          "url": "https://www.nasdaq.com/articles/why-anthropic-stock-just-dropped-again"
+        },
+        {
+          "nome": "FinancialMarkets.com – Anthropic has lost 12% in two days as a Nasdaq-100 member",
+          "url": "https://www.financialmarkets.com/article/anthropic-has-lost-12-in-two-days-as-a-nasdaq-100-member-the-buying-came-before"
+        },
+        {
+          "nome": "Yahoo Finance – Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "ANT",
+      "logo": "anthropic"
+    },
     {
       "id": "2026-12-22T1808-nvidia-rating-sp",
       "quando": "2026-12-22T18:08:00Z",

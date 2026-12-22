@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-22T08:38:47Z",
+  "aggiornato": "2026-12-22T16:38:54Z",
   "notizie": [
+    {
+      "id": "2026-12-22T1608-petrolio-hormuz",
+      "quando": "2026-12-22T16:08:00Z",
+      "titolo": "Il petrolio balza di oltre il 3%: nuovi attacchi Houthi su impianti sauditi e quattro petroliere in fiamme nello Stretto di Hormuz",
+      "soggetto": "Petrolio (Brent, WTI) · energia e geopolitica · coinvolte: Saudi Aramco (2222, Arabia Saudita) · riflessi su titoli energetici USA e indici di Wall Street",
+      "riassunto": "Gli Houthi dello Yemen hanno rivendicato tre nuovi attacchi contro impianti energetici e un porto in Arabia Saudita, mentre l'Iran ha dichiarato che quattro petroliere sono in fiamme nello Stretto di Hormuz. I danni non sono stati confermati dalle autorità saudite e le affermazioni iraniane non sono state verificate in modo indipendente. Il Brent è salito fino a 94 dollari al barile e il WTI ha toccato gli 85 dollari, ai massimi da quasi tre settimane.",
+      "perche": [
+        "Lo Stretto di Hormuz è il passaggio più importante al mondo per il petrolio: ogni incidente lì aggiunge un 'premio di rischio' al prezzo.",
+        "Petrolio più caro significa inflazione più alta: un problema in più per la Fed, già sotto pressione sui tassi.",
+        "Il rialzo del greggio si somma al crollo dei chip di oggi e pesa sul rally di fine anno di Wall Street."
+      ],
+      "fonti": [
+        {
+          "nome": "Reuters via Yahoo Finance – Oil prices jump 3% on escalating Middle East attacks",
+          "url": "https://finance.yahoo.com/news/oil-holds-steady-middle-east-012746428.html"
+        },
+        {
+          "nome": "investingLive – Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
+          "url": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/"
+        },
+        {
+          "nome": "TASS – Four oil tankers catch fire after explosions in Strait of Hormuz",
+          "url": "https://tass.com/world/2239397"
+        },
+        {
+          "nome": "Business Recorder – Oil prices jump more than 3% on escalating Middle East attacks",
+          "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+        }
+      ],
+      "tema": "petrolio"
+    },
     {
       "id": "2026-12-22T0808-nvidia-gptada",
       "quando": "2026-12-22T08:08:00Z",

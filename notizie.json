@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-21T16:38:50Z",
+  "aggiornato": "2026-12-22T05:38:46Z",
   "notizie": [
+    {
+      "id": "2026-12-22T0508-chip-asia",
+      "quando": "2026-12-22T05:08:00Z",
+      "titolo": "Il Congresso USA approva 331-0 la stretta sui chip verso la Cina: SK Hynix e Samsung scivolano, il Kospi perde quasi il 2%",
+      "soggetto": "SK Hynix (000660, Corea del Sud), Samsung Electronics (005930, Corea del Sud), Tokyo Electron e Advantest (Giappone) · semiconduttori · indici: Kospi, Taiex · tema collegato: Nvidia (NVDA, Nasdaq)",
+      "riassunto": "La Camera americana ha approvato all'unanimità un pacchetto di leggi che limita l'export verso la Cina di chip avanzati per l'intelligenza artificiale e di macchinari per produrli. Il testo, già passato al Senato, attende ora la firma di Donald Trump, che non è scontata. Martedì mattina, a metà seduta a Seul, SK Hynix perdeva circa il 4,5%, Samsung circa il 2,7% e il Kospi circa l'1,8%.",
+      "perche": [
+        "È la stretta sull'export di chip più ampia mai approvata dal Congresso, con un voto unanime: un segnale politico forte contro la Cina.",
+        "Samsung e SK Hynix pesano per più di metà del valore del Kospi: quando scendono loro, scende tutta la Borsa coreana.",
+        "Il settore dei chip guida il mercato dell'AI: la reazione asiatica può pesare sull'apertura del Nasdaq."
+      ],
+      "fonti": [
+        {
+          "nome": "CNBC – House passes AI export control bills, sending them to Trump",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "nome": "ABC News – House unanimously passes chip export control package",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "nome": "Investing.com – Asian stocks fall as chipmakers retreat after U.S. export-control vote",
+          "url": "https://investing.com/news/stock-market-news/asian-stocks-fall-as-chipmakers-retreat-after-us-exportcontrol-vote-5099441"
+        },
+        {
+          "nome": "Reuters via Investing.com – Asian shares drift as US chip curb sours AI mood",
+          "url": "https://investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+        },
+        {
+          "nome": "MLQ.ai – SK Hynix falls 4.5% and Kospi 1.8% as US chip export bill heads to Trump",
+          "url": "https://mlq.ai/news/sk-hynix-falls-45-and-kospi-18-as-us-chip-export-bill-heads-to-trump/"
+        }
+      ],
+      "tema": "ai-chip"
+    },
     {
       "id": "2026-12-21T1608-asts-operatori",
       "quando": "2026-12-21T16:08:00Z",

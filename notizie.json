@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-22T23:38:43Z",
+  "aggiornato": "2026-12-23T00:38:57Z",
   "notizie": [
+    {
+      "id": "2026-12-23T0008-trump-legge-chip",
+      "quando": "2026-12-23T00:08:00Z",
+      "titolo": "Trump frena sulla legge anti-Cina sui chip: «Potrebbe far crollare i titoli». I chip recuperano nel dopo-borsa",
+      "soggetto": "Nvidia (NVDA, Nasdaq), AMD (AMD, Nasdaq), TSMC (TSM, NYSE), ASML (ASML, Nasdaq) · semiconduttori e intelligenza artificiale · politica commerciale USA-Cina · indice: Nasdaq-100 / future NQ",
+      "riassunto": "Martedì sera Donald Trump ha mostrato dubbi sulla legge, approvata all'unanimità dal Congresso, che stringe l'export di chip avanzati verso la Cina: al Wall Street Journal ha detto che potrebbe far scendere molto i titoli del settore. Ha 10 giorni, domeniche escluse, per firmare o mettere il veto, e ai giornalisti ha risposto solo «vedremo». Dopo una seduta pesante, nel dopo-borsa Nvidia ha recuperato circa l'1% e AMD lo 0,9%, secondo Investing.com.",
+      "perche": [
+        "La legge votata all'unanimità ora dipende da una sola persona: è un rischio di notizia improvvisa per tutto il settore chip.",
+        "Nvidia, AMD e TSMC pesano molto sul Nasdaq-100: la decisione di Trump si sente direttamente sui future NQ.",
+        "Un eventuale stop alla legge toccherebbe anche i rapporti con la Cina, che ha già minacciato contromisure."
+      ],
+      "fonti": [
+        {
+          "nome": "Yahoo Finance / Reuters – Trump says 'We'll see' when asked if he will sign AI chips export control bill",
+          "url": "https://www.yahoo.com/news/articles/trump-says-well-see-asked-233337600.html"
+        },
+        {
+          "nome": "Investing.com – Trump signals skepticism on chip export bill in WSJ interview",
+          "url": "https://uk.investing.com/news/stock-market-news/trump-signals-skepticism-on-chip-export-bill-in-wsj-interview-5049908"
+        },
+        {
+          "nome": "Yahoo Finance – Trump signals hesitation over signing chip export control bill",
+          "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+        },
+        {
+          "nome": "CNBC – Trump leaves open whether he'll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "nome": "ABC News – Trump noncommittal on signing chip export control bill",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        }
+      ],
+      "tema": "ai-chip"
+    },
     {
       "id": "2026-12-22T2308-bitcoin-anthropic",
       "quando": "2026-12-22T23:08:00Z",

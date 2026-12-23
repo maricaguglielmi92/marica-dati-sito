@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-23T22:38:59Z",
+  "aggiornato": "2026-12-23T23:38:55Z",
   "notizie": [
+    {
+      "id": "2026-12-23T2308-altman-agenzia-ai",
+      "quando": "2026-12-23T23:08:00Z",
+      "titolo": "Sam Altman chiede un'agenzia federale per l'AI con limiti all'intelligenza dei modelli: \"OpenAI ha rallentato di proposito\"",
+      "soggetto": "OpenAI (non quotata) · intelligenza artificiale e regolamentazione · effetti possibili su Anthropic (ANT), Nvidia (NVDA, Nasdaq), Microsoft (MSFT, Nasdaq), SoftBank (9984, Tokyo) e su tutto il comparto AI",
+      "riassunto": "Mercoledì sera il CEO di OpenAI Sam Altman ha proposto su X una nuova agenzia federale americana per controllare i sistemi di intelligenza artificiale più potenti, con limiti comuni alle loro capacità. Altman scrive anche che OpenAI ha rallentato di sua iniziativa il miglioramento dei propri modelli per concentrarsi sulla sicurezza. È solo una proposta: per ora non ci sono reazioni ufficiali del governo né degli altri laboratori.",
+      "perche": [
+        "È la prima volta che il capo del laboratorio AI più famoso chiede apertamente un tetto all'intelligenza dei modelli: un cambio di tono forte per tutto il settore.",
+        "L'ammissione che OpenAI ha rallentato di proposito può pesare sul racconto della crescita senza limiti che sostiene i titoli AI e la spesa in chip e data center.",
+        "Una regola federale riguarderebbe solo i grandi laboratori: per i concorrenti più piccoli può essere un vantaggio, per i big un costo in più."
+      ],
+      "fonti": [
+        {
+          "nome": "TechCrunch – Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "nome": "OfficeChai – Sam Altman calls for federal AI agency that would cap how smart AI can be",
+          "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/"
+        },
+        {
+          "nome": "TipRanks / The Fly – OpenAI's Altman proposes federal agency to oversee AI",
+          "url": "https://www.tipranks.com/news/the-fly/openais-altman-proposes-federal-agency-to-oversee-ai-thefly-news"
+        },
+        {
+          "nome": "Inven Global – Sam Altman calls for a federal agency to rein in superintelligence",
+          "url": "https://www.invenglobal.com/articles/30428/sam-altman-wants-a-federal-agency-that-could-cap-how-smart-ai-gets"
+        }
+      ],
+      "tema": "ai-chip"
+    },
     {
       "id": "2026-12-23T2208-tregua-usa-cina",
       "quando": "2026-12-23T22:08:00Z",

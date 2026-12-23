@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-23T00:38:57Z",
+  "aggiornato": "2026-12-23T01:38:54Z",
   "notizie": [
+    {
+      "id": "2026-12-23T0108-trump-iran-petrolio",
+      "quando": "2026-12-23T01:08:00Z",
+      "titolo": "Trump dopo l'incontro con Eisenkot: «Nessun piano immediato» contro l'Iran. Petrolio sui massimi di tre settimane",
+      "soggetto": "Petrolio (Brent, WTI) · energia e geopolitica · coinvolte: ExxonMobil (XOM, NYSE), Chevron (CVX, NYSE), ConocoPhillips (COP, NYSE) · rischio Medio Oriente",
+      "riassunto": "Nella notte tra martedì e mercoledì, dopo circa due ore di colloquio con il nuovo premier israeliano Gadi Eisenkot, Donald Trump ha detto che non c'è «nessun piano immediato» per nuove azioni militari contro l'Iran. La decisione sui prossimi passi è attesa a gennaio. Le parole arrivano dopo una giornata in cui il Brent ha chiuso a 93,90 dollari (+3,5%), sui massimi di circa tre settimane, spinto dagli attacchi alle petroliere al largo dell'Iraq e degli Emirati.",
+      "perche": [
+        "Il rischio di una nuova fase di guerra con l'Iran è il motore principale del prezzo del petrolio in questi giorni.",
+        "Un rischio militare più basso può ridurre il premio di rischio sul greggio, ma gli attacchi alle petroliere continuano.",
+        "Il petrolio pesa sull'inflazione: oggi esce il dato PCE e la Fed è attesa in rialzo dei tassi a gennaio."
+      ],
+      "fonti": [
+        {
+          "nome": "Axios – Trump says there's no immediate plan on Iran after meeting Eisenkot",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+        },
+        {
+          "nome": "France 24 – Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "url": "https://france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+        },
+        {
+          "nome": "ABC News – Iran live updates",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+        },
+        {
+          "nome": "The National – Brent tops $93 as tanker attacks spread to Iraq's Basra",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/"
+        },
+        {
+          "nome": "FX Broker Trust – Market wrap 23 December",
+          "url": "https://www.fxbrokertrust.com/insights/gold-hits-threeweek-low-oil-surges-market-wrap-for-23-december"
+        }
+      ],
+      "tema": "petrolio"
+    },
     {
       "id": "2026-12-23T0008-trump-legge-chip",
       "quando": "2026-12-23T00:08:00Z",

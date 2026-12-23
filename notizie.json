@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-23T04:38:47Z",
+  "aggiornato": "2026-12-23T11:38:52Z",
   "notizie": [
+    {
+      "id": "2026-12-23T1108-terre-rare-cina",
+      "quando": "2026-12-23T11:08:00Z",
+      "titolo": "La Cina valuta lo stop totale all'export di terre rare come risposta alla legge USA sui chip. Volano i produttori americani",
+      "soggetto": "MP Materials (MP, NYSE), USA Rare Earth (USAR, Nasdaq), Critical Metals (CRML, Nasdaq), Energy Fuels (UUUU, NYSE American) · terre rare, materie prime e mining · effetti possibili su semiconduttori, chip equipment (Lam Research, Applied Materials), auto elettriche e difesa · guerra commerciale USA-Cina",
+      "riassunto": "Secondo un'esclusiva Reuters, che cita due persone a conoscenza del dossier, Pechino sta valutando nuove restrizioni sull'export di terre rare, fino a un possibile divieto totale, se diventerà legge la norma USA che stringe la vendita di chip AI avanzati alla Cina. Nessuna decisione è stata annunciata e Trump non ha ancora deciso se firmare la legge. Nel pre-market USA, verso le 10:37 italiane, MP Materials guadagnava circa il 5,8% dopo il +14% di martedì, e USA Rare Earth circa il 5%.",
+      "perche": [
+        "Le terre rare servono per chip, auto elettriche, motori e armamenti: un blocco cinese colpirebbe molti settori, non solo la tecnologia.",
+        "La partita si allarga: la legge sui chip ora rischia una risposta cinese su un punto dove la Cina domina quasi da sola il mercato.",
+        "La firma o il veto di Trump diventa ancora più importante per il Nasdaq e per i titoli dei macchinari per chip, già molto colpiti in settimana."
+      ],
+      "fonti": [
+        {
+          "nome": "Yahoo Finance / Reuters – Exclusive: China weighs broader rare earth export curbs in showdown over US chip bill",
+          "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+        },
+        {
+          "nome": "Investing.com – Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow",
+          "url": "https://ca.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-us-chip-curbs-as-china-retaliation-fears-grow-5027426"
+        },
+        {
+          "nome": "StockAnalysis – China considers rare earth export ban if US chip curbs bill becomes law",
+          "url": "https://stockanalysis.com/news/china-weighs-rare-earth-export-ban-chip-bill/"
+        },
+        {
+          "nome": "CTV News / Reuters – China weighs broader rare earth export curbs",
+          "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "nome": "FourWeekMBA – MP Materials stock up 6% premarket",
+          "url": "https://fourweekmba.com/ai-mp-materials-stock-mp-up-6-percent-premarket-us-stake-723-million/"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-23T0408-asia-hongkong-taiwan",
       "quando": "2026-12-23T04:08:00Z",

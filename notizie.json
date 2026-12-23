@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-23T01:38:54Z",
+  "aggiornato": "2026-12-23T04:38:47Z",
   "notizie": [
+    {
+      "id": "2026-12-23T0408-asia-hongkong-taiwan",
+      "quando": "2026-12-23T04:08:00Z",
+      "titolo": "Asia spaccata in due sui chip: Hong Kong sale di oltre il 2,5%, Taiwan perde quasi il 3% con TSMC",
+      "soggetto": "TSMC (2330 Taiwan / TSM, NYSE), Tencent (00700, Hong Kong), Alibaba (09988 / BABA), Meituan (03690) · semiconduttori e big tech cinesi · mercati: Taiex, Hang Seng · effetto possibile su future NQ",
+      "riassunto": "Nella mattinata asiatica di mercoledì le Borse si sono mosse in direzioni opposte. Verso le 03:40 italiane Taiwan perdeva circa il 2,8%, con TSMC in calo di circa il 3%: pesa ancora la legge USA che stringe l'export di chip avanzati verso la Cina, nonostante i dubbi di Trump sulla firma. Nello stesso momento Hong Kong saliva del 2,6%, trainata da Tencent e Alibaba (oltre +3%) e Meituan (circa +4%).",
+      "perche": [
+        "TSMC è il produttore dei chip di Nvidia, AMD e Apple: la sua debolezza può pesare sui semiconduttori USA all'apertura.",
+        "La divergenza mostra che il mercato separa chi produce i chip da chi li compra, cioè i giganti tech cinesi.",
+        "Con la firma di Trump ancora incerta, il settore chip resta esposto a movimenti improvvisi in entrambe le direzioni."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com – Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
+        },
+        {
+          "nome": "Yahoo Finance – Asia stocks mixed as traders weigh U.S. chip curbs",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
+        },
+        {
+          "nome": "Dimsum Daily – Hang Seng Index surges 500 points as Tencent and Alibaba rise",
+          "url": "https://www.dimsumdaily.hk/hang-seng-index-surges-500-points-as-tencent-and-alibaba-rise-over-3-and-meituan-gains-4/"
+        },
+        {
+          "nome": "BigGo Finance – TSMC leads selloff as Taiwan market plunges in early trading",
+          "url": "https://finance.biggo.com/news/b9532480-6e7f-4e86-8366-36d8b7d7e486"
+        },
+        {
+          "nome": "Newsquawk – Asia-Pac stocks trade mixed amid chip bill uncertainty",
+          "url": "https://www.newsquawk.com/headlines/market-analysis-asia-pac-stocks-trade-mixed-amid-uncertainty-whether-trump-will-sign-the-chip-export-control-legislation-while-pce-data-also-looms"
+        }
+      ],
+      "tema": "cina-asia"
+    },
     {
       "id": "2026-12-23T0108-trump-iran-petrolio",
       "quando": "2026-12-23T01:08:00Z",

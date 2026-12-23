@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-23T11:38:52Z",
+  "aggiornato": "2026-12-23T22:38:59Z",
   "notizie": [
+    {
+      "id": "2026-12-23T2208-tregua-usa-cina",
+      "quando": "2026-12-23T22:08:00Z",
+      "titolo": "USA e Cina allungano la tregua commerciale fino al 10 luglio 2027. Crollano i titoli delle terre rare a pochi minuti dalla chiusura",
+      "soggetto": "MP Materials (MP, NYSE), USA Rare Earth (USAR, Nasdaq), Critical Metals (CRML, Nasdaq) · terre rare e mining · effetti possibili su semiconduttori, chip equipment e auto elettriche · rapporti commerciali USA-Cina",
+      "riassunto": "Mercoledì sera, poco prima della chiusura di Wall Street, gli Stati Uniti hanno annunciato che la tregua commerciale con la Cina è prolungata di sei mesi, dal 10 gennaio al 10 luglio 2027. Pechino non ha ancora confermato la nuova data. MP Materials è passata da circa +7% a circa -2% in chiusura, mentre USA Rare Earth ha perso circa il 12% in pochi minuti.",
+      "perche": [
+        "La tregua tiene sospese per altri sei mesi le misure più dure di dazi e terre rare: meno rischio di scontro immediato tra le due economie più grandi del mondo.",
+        "I titoli delle terre rare americane erano saliti proprio sulla paura di un blocco cinese: la tregua sgonfia quella scommessa in pochi minuti.",
+        "Il nodo vero resta la legge sui chip: se Trump la firma, la tregua potrebbe valere molto meno."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com – U.S. and China agree to six-month trade truce extension, Bessent says",
+          "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+        },
+        {
+          "nome": "NBC News – U.S. and China extend trade truce by 6 months in surprise announcement",
+          "url": "https://nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        },
+        {
+          "nome": "AP via ClickOnDetroit – US and China agree to extend their trade truce for 6 months",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/"
+        },
+        {
+          "nome": "StockTitan – Stock Market Today, December 23, 2026: US and China extend their trade truce",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        },
+        {
+          "nome": "FourWeekMBA – US-China truce extended to July 10; MP Materials stock falls",
+          "url": "https://fourweekmba.com/ai-us-china-trade-truce-extended-july-10-bessent-mp-materials-stock-falls/"
+        },
+        {
+          "nome": "Stockanalysis – Trump calls chip export bill a trade war risk, veto decision due by January 1",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-23T1108-terre-rare-cina",
       "quando": "2026-12-23T11:08:00Z",

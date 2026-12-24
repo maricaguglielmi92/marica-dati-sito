@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-24T03:38:52Z",
+  "aggiornato": "2026-12-24T08:39:04Z",
   "notizie": [
+    {
+      "id": "2026-12-24T0808-imperial-altria-jt",
+      "quando": "2026-12-24T08:08:00Z",
+      "titolo": "Altria e Japan Tobacco a un passo da Imperial Brands: il consiglio apre all'offerta da 38 miliardi di dollari",
+      "soggetto": "Altria Group (MO, NYSE) e Japan Tobacco (2914, Borsa di Tokyo) · obiettivo: Imperial Brands (Borsa di Londra) · tabacco e beni di consumo",
+      "riassunto": "Il consiglio di Imperial Brands si è detto pronto a raccomandare l'offerta congiunta di Altria e Japan Tobacco: 40 sterline per azione in contanti, circa 38 miliardi di dollari in tutto, dopo quattro proposte respinte. Il termine per l'offerta vincolante è stato prorogato al 15 gennaio. Non c'è ancora un accordo firmato: Imperial chiede garanzie, soprattutto sugli ostacoli antitrust, e i termini potrebbero cambiare.",
+      "perche": [
+        "Sarebbe una delle più grandi acquisizioni dell'anno e, secondo gli analisti, l'ultima grande occasione di concentrazione rimasta nel settore del tabacco.",
+        "Coinvolge un titolo di Wall Street molto seguito per i dividendi come Altria e un big di Tokyo come Japan Tobacco: un'operazione tutta in contanti pesa sui loro bilanci.",
+        "Racconta un settore con vendite di sigarette in calo, dove per crescere le grandi società si comprano a vicenda."
+      ],
+      "fonti": [
+        {
+          "nome": "Global Banking & Finance Review / Reuters – Imperial Brands minded to back $38 billion takeover offer from Altria, Japan Tobacco",
+          "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/"
+        },
+        {
+          "nome": "Devdiscourse / Reuters – Imperial Brands supports $38 bln takeover bid by Altria, Japan Tobacco",
+          "url": "https://www.devdiscourse.com/article/international/4025549-imperial-brands-supports-38-bln-takeover-bid-by-altria-japan-tobacco"
+        },
+        {
+          "nome": "Finimize – Imperial Brands Warms To £30.2 Billion Takeover Proposal",
+          "url": "https://finimize.com/content/imperial-brands-warms-to-302-billion-takeover-proposal"
+        },
+        {
+          "nome": "Seeking Alpha – Altria, Japan Tobacco make 'final' £40/share cash offer to buy Imperial",
+          "url": "https://seekingalpha.com/news/4686115-altria-japan-tobacco-make-final-40-share-cash-offer-to-buy-imperial"
+        }
+      ],
+      "tema": "fusioni"
+    },
     {
       "id": "2026-12-24T0308-nissan-toyota",
       "quando": "2026-12-24T03:08:00Z",

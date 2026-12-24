@@ -1,6 +1,43 @@
 {
-  "aggiornato": "2026-12-24T13:39:04Z",
+  "aggiornato": "2026-12-24T17:38:57Z",
   "notizie": [
+    {
+      "id": "2026-12-24T1708-anthropic-record",
+      "quando": "2026-12-24T17:08:00Z",
+      "titolo": "Anthropic tocca un nuovo massimo storico a Wall Street: il titolo supera i 160 dollari due giorni dopo il crollo",
+      "soggetto": "Anthropic (ANT, Nasdaq) · intelligenza artificiale e software",
+      "riassunto": "Giovedì 24 dicembre, nella seduta corta della vigilia di Natale, le azioni Anthropic sono salite fino a 160,86 dollari, circa il 5% sopra la chiusura di mercoledì: è il nuovo massimo storico, dopo i forti cali del 21 e 22 dicembre. A sostenerle ci sono il ritorno degli acquisti sui titoli dell'AI, la conferma del giudizio positivo di Jefferies e la tregua commerciale tra Stati Uniti e Cina prorogata fino a luglio. Il 5 gennaio scade un vincolo (lockup) che permetterà agli insider di vendere più azioni.",
+      "perche": [
+        "È uno dei titoli AI più seguiti al mondo: in due giorni è passato da un forte calo a un nuovo record.",
+        "Il rialzo arriva in una seduta corta e con pochi scambi prima delle feste, quando i movimenti possono essere amplificati.",
+        "Il 5 gennaio la scadenza del lockup può portare sul mercato molte azioni nuove: è il prossimo test per il titolo."
+      ],
+      "fonti": [
+        {
+          "nome": "Marketspeaker – Anthropic Stock Hits Record $160.86 as ANT Rebounds",
+          "url": "https://marketspeaker.com/anthropic-stock-record-high-160-nasdaq-100/"
+        },
+        {
+          "nome": "Business Upturn – Anthropic stock hits new all-time high of $160 as AI investors extend Christmas Eve rally",
+          "url": "https://businessupturn.com/usa/money/us-markets/anthropic-stock-hits-new-all-time-high-of-160-as-ai-investors-extend-christmas-eve-rally/"
+        },
+        {
+          "nome": "24/7 Wall St. – Anthropic climbing, up 80% in a month",
+          "url": "https://247wallst.com/investing/2026/12/24/jim-cramer-called-anthropic-one-of-the-top-stocks-you-consider-for-your-kids-today-its-climbing-3-and-is-up-80-in-a-month/"
+        },
+        {
+          "nome": "Yahoo Finance – Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-jumps-10-jefferies-113811683.html"
+        },
+        {
+          "nome": "CNBC – Stocks making the biggest moves Thursday",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "ANT",
+      "logo": "anthropic"
+    },
     {
       "id": "2026-12-24T1308-xplr-ares",
       "quando": "2026-12-24T13:08:00Z",

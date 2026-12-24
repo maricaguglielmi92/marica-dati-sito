@@ -1,6 +1,39 @@
 {
-  "aggiornato": "2026-12-23T23:38:55Z",
+  "aggiornato": "2026-12-24T00:38:48Z",
   "notizie": [
+    {
+      "id": "2026-12-24T0008-bigcommerce-haveli",
+      "quando": "2026-12-24T00:08:00Z",
+      "titolo": "BigCommerce va al private equity: Haveli compra Commerce.com per circa 380 milioni di dollari, il titolo vola di oltre il 25% after hours",
+      "soggetto": "Commerce.com (CMRC, Nasdaq), società madre di BigCommerce · software ed e-commerce · acquirente: Haveli Investments (private equity, non quotata)",
+      "riassunto": "Mercoledì sera Commerce.com, la società della piattaforma per negozi online BigCommerce, ha annunciato un accordo per farsi comprare dal fondo Haveli Investments a 4,15 dollari per azione in contanti, circa il 28% sopra l'ultima chiusura. Servono ancora l'adesione degli azionisti e il via libera antitrust. La chiusura è prevista nel primo trimestre 2027, poi il titolo uscirà dal Nasdaq.",
+      "perche": [
+        "Racconta bene il destino di molti titoli software del boom 2020-2021: crescita ferma, prezzo crollato e alla fine vendita a un fondo.",
+        "Il private equity sta comprando a sconto società tecnologiche quotate rimaste indietro: un tema che può ripetersi su altri piccoli nomi del software.",
+        "BigCommerce è stata per anni la principale alternativa a Shopify: la sua uscita dalla Borsa dice molto su come è cambiata la concorrenza nell'e-commerce."
+      ],
+      "fonti": [
+        {
+          "nome": "GlobeNewswire – Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html"
+        },
+        {
+          "nome": "Investing.com – Haveli Investments to acquire Commerce.com in $380M deal",
+          "url": "https://www.investing.com/news/company-news/haveli-investments-to-acquire-commercecom-in-380m-deal-93CH-5103186"
+        },
+        {
+          "nome": "GuruFocus – Commerce (CMRC) Agrees to Be Acquired by Haveli",
+          "url": "https://gurufocus.com/news/9269693/commerce-cmrc-agrees-to-be-acquired-by-haveli"
+        },
+        {
+          "nome": "StockTitan – Stock Market Today, December 23, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        }
+      ],
+      "tema": "fusioni",
+      "ticker": "CMRC",
+      "logo": "bigcommerce"
+    },
     {
       "id": "2026-12-23T2308-altman-agenzia-ai",
       "quando": "2026-12-23T23:08:00Z",

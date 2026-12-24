@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-24T17:38:57Z",
+  "aggiornato": "2026-12-24T18:39:04Z",
   "notizie": [
+    {
+      "id": "2026-12-24T1808-trump-chip-export",
+      "quando": "2026-12-24T18:08:00Z",
+      "titolo": "Trump firmerà la legge sui chip verso la Cina: «Non metterò il veto», nonostante i timori di una guerra commerciale",
+      "soggetto": "Nvidia (NVDA, Nasdaq), AMD (AMD, Nasdaq), Broadcom (AVGO, Nasdaq) · semiconduttori e intelligenza artificiale · coinvolti fornitori di macchinari per chip in Giappone e Paesi Bassi",
+      "riassunto": "Giovedì 24 dicembre Donald Trump ha detto a NBC News che firmerà presto la legge che limita l'export verso la Cina dei chip più avanzati per l'intelligenza artificiale e dei macchinari per produrli, già approvata dal Congresso. Ha ammesso che può causare molti problemi, ma ha escluso il veto. Secondo Reuters la Cina valuta come risposta nuove restrizioni sulle terre rare; Wall Street è chiusa venerdì per Natale e riapre lunedì 28 dicembre.",
+      "perche": [
+        "Cambia le regole del commercio di chip tra Stati Uniti e Cina: Nvidia e AMD rischiano di perdere vendite in un mercato enorme.",
+        "Riapre il rischio di ritorsioni cinesi sulle terre rare, che servono a tutta l'industria, proprio dopo la proroga della tregua commerciale.",
+        "Il mercato la sconterà solo lunedì: con Wall Street chiusa a Natale, la reazione piena arriverà alla riapertura."
+      ],
+      "fonti": [
+        {
+          "nome": "NBC News – Trump will sign sweeping export controls bill despite reservations",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        },
+        {
+          "nome": "Reuters (via 104.9 The Wolf) – Trump to sign chip export controls into law 'soon', NBC News reports",
+          "url": "https://www.1049thewolf.com/2026/12/24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports/"
+        },
+        {
+          "nome": "CNBC – Stocks close higher in shortened session: live updates",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "nome": "24/7 Wall St. – Trump says the China chip bill could send chip stocks down very substantially",
+          "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially"
+        },
+        {
+          "nome": "Forbes – Nvidia shares fall after Congress passes export control bill",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/nvidia-down-in-premarket-after-congress-passes-export-control-bill/"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-24T1708-anthropic-record",
       "quando": "2026-12-24T17:08:00Z",

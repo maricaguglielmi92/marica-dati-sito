@@ -1,6 +1,38 @@
 {
-  "aggiornato": "2026-12-24T08:39:04Z",
+  "aggiornato": "2026-12-24T13:39:04Z",
   "notizie": [
+    {
+      "id": "2026-12-24T1308-xplr-ares",
+      "quando": "2026-12-24T13:08:00Z",
+      "titolo": "XPLR Infrastructure quasi raddoppia in premarket: il fondo Ares la compra a 11 dollari in contanti, il doppio della chiusura di ieri",
+      "soggetto": "XPLR Infrastructure (XIFR, NYSE) · acquirente: Ares Management (ARES, NYSE) · coinvolta NextEra Energy (NEE, NYSE) · energia rinnovabile, infrastrutture e private equity",
+      "riassunto": "Un fondo di Ares Management ha firmato un accordo definitivo per comprare XPLR Infrastructure, la società di impianti eolici, solari e batterie nata da NextEra Energy: 11 dollari per unità in contanti, circa il doppio della chiusura di mercoledì (5,51 dollari). Nel premarket il titolo è salito di circa il 94%, secondo CNBC. La chiusura è prevista nel secondo trimestre 2027, dopo il via libera delle autorità: XPLR lascerà la Borsa di New York e NextEra resterà socia al 30% della società operativa.",
+      "perche": [
+        "Un premio del 100% è rarissimo: il mercato trattava XPLR come una società in difficoltà, schiacciata dal debito, mentre un grande fondo privato ci vede valore.",
+        "Racconta un tema forte del 2026: il private equity compra a sconto infrastrutture energetiche quotate, mentre la domanda di elettricità per i data center dell'AI cresce.",
+        "Coinvolge NextEra, il più grande gruppo americano delle rinnovabili, che resta socio al 30% e alleggerisce una struttura finanziaria complicata."
+      ],
+      "fonti": [
+        {
+          "nome": "PR Newswire – XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash (comunicato ufficiale)",
+          "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+        },
+        {
+          "nome": "CNBC – Stocks making the biggest moves premarket: XPLR Infrastructure, Anthropic, SK Hynix and more",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        },
+        {
+          "nome": "TipRanks / The Fly – XPLR Infrastructure to be acquired by Ares Management for $11.00 per common unit",
+          "url": "https://www.tipranks.com/news/the-fly/xplr-infrastructure-to-be-acquired-by-ares-management-for-11-00-per-common-unit-thefly-news"
+        },
+        {
+          "nome": "Securities.io – Ares to Take XPLR Infrastructure Private in $11.00 Cash Buyout",
+          "url": "https://www.securities.io/ares-to-take-xplr-infrastructure-private-in-11-00-cash-buyout/"
+        }
+      ],
+      "tema": "fusioni",
+      "ticker": "XIFR"
+    },
     {
       "id": "2026-12-24T0808-imperial-altria-jt",
       "quando": "2026-12-24T08:08:00Z",

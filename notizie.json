@@ -1,6 +1,38 @@
 {
-  "aggiornato": "2026-12-24T00:38:48Z",
+  "aggiornato": "2026-12-24T01:38:52Z",
   "notizie": [
+    {
+      "id": "2026-12-24T0108-skhynix-fondo",
+      "quando": "2026-12-24T01:08:00Z",
+      "titolo": "SK Hynix mette 10 miliardi di dollari in un fondo per l'AI e i chip: soldi per comprare quote di altre società, non per nuove fabbriche",
+      "soggetto": "SK Hynix (000660, Borsa di Seul) · semiconduttori e memorie per l'AI · effetti possibili su Samsung Electronics, Micron (MU, Nasdaq) e sul comparto memorie",
+      "riassunto": "SK Hynix ha comunicato che il consiglio di amministrazione ha approvato un investimento di circa 13.400 miliardi di won, pari a circa 10 miliardi di dollari, in un fondo dedicato all'intelligenza artificiale e ai semiconduttori. Il denaro sarà versato a rate trimestrali nel corso del 2027, tramite un fondo esterno gestito da terzi: non è spesa per nuovi impianti. La società non ha ancora indicato chi gestirà il fondo né su quali aziende punterà.",
+      "perche": [
+        "Il principale produttore di memorie per l'AI ha così tanta liquidità da diventare un investitore in altre società: un segnale di quanto stanno guadagnando i chip di memoria.",
+        "Un fondo da 10 miliardi può sostenere startup e aziende di AI, robotica e guida autonoma, allargando la corsa agli investimenti nel settore.",
+        "Arriva in un momento delicato: la legge USA sui chip verso la Cina pesa proprio su SK Hynix e la decisione di Trump è attesa entro inizio gennaio."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com – SK Hynix to invest $10 billion in AI, semiconductor fund",
+          "url": "https://investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379"
+        },
+        {
+          "nome": "Seoul Economic Daily – SK hynix to Invest 13.4 Trillion Won in AI, Chip Fund",
+          "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund"
+        },
+        {
+          "nome": "TipRanks – SK hynix Board Resolves to Invest ₩13.4 Trillion in AI/Semiconductor Fund in 2027",
+          "url": "https://www.tipranks.com/news/company-announcements/sk-hynix-board-resolves-to-invest-13-4-trillion-in-ai-semiconductor-fund-in-2027"
+        },
+        {
+          "nome": "investingLive – No, SK Hynix isn't spending $10 billion on chip plants. It's putting it in a fund",
+          "url": "https://investinglive.com/stocks/no-sk-hynix-isn-t-spending-10-billion-on-chip-plants-it-s-putting-it-in-a-fund/"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "SK Hynix"
+    },
     {
       "id": "2026-12-24T0008-bigcommerce-haveli",
       "quando": "2026-12-24T00:08:00Z",

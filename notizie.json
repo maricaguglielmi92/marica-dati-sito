@@ -1,6 +1,39 @@
 {
-  "aggiornato": "2026-12-24T01:38:52Z",
+  "aggiornato": "2026-12-24T03:38:52Z",
   "notizie": [
+    {
+      "id": "2026-12-24T0308-nissan-toyota",
+      "quando": "2026-12-24T03:08:00Z",
+      "titolo": "Nissan vola di quasi il 15% a Tokyo, il rialzo più forte da due anni: Toyota tratta per fornirle i motori ibridi",
+      "soggetto": "Nissan Motor (7201, Borsa di Tokyo; ADR NSANY negli USA) e Toyota Motor (7203, Tokyo; TM, NYSE) · automotive, ibridi e alleanze industriali",
+      "riassunto": "Giovedì a Tokyo le azioni Nissan sono salite fino al 14,55%, il rialzo giornaliero più forte da dicembre 2024 secondo Reuters. Il quotidiano Nikkei scrive che Toyota e Nissan discutono la fornitura di sistemi ibridi Toyota e anche una possibile quota di Toyota nel capitale, ipotesi che Toyota ha smentito. Sono indiscrezioni: nessun accordo è stato annunciato.",
+      "perche": [
+        "Nissan è in crisi da anni: un aiuto dal primo costruttore al mondo sugli ibridi può cambiare il suo futuro.",
+        "Il punto chiave è la quota nel capitale: Toyota la smentisce, e senza quella il rialzo poggia solo su un accordo industriale ancora da firmare.",
+        "Racconta un'industria dell'auto giapponese che si ricompatta per difendersi dalla concorrenza cinese."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com / Reuters – Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+          "url": "https://investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491"
+        },
+        {
+          "nome": "CNBC – Toyota and Nissan reportedly in talks on engine cooperation",
+          "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html"
+        },
+        {
+          "nome": "Yahoo Finance / Reuters – Toyota and Nissan in talks on engine cooperation, source says",
+          "url": "https://finance.yahoo.com/technology/articles/toyota-nissan-talks-engine-cooperation-154049200.html"
+        },
+        {
+          "nome": "Investing.com – Toyota and Nissan discuss hybrid engine supply and capital alliance (Nikkei)",
+          "url": "https://ca.investing.com/news/stock-market-news/toyota-and-nissan-discuss-hybrid-engine-supply-and-capital-alliance--nikkei-5027998"
+        }
+      ],
+      "tema": "auto",
+      "ticker": "Nissan",
+      "logo": "nissan"
+    },
     {
       "id": "2026-12-24T0108-skhynix-fondo",
       "quando": "2026-12-24T01:08:00Z",

@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-24T18:39:04Z",
+  "aggiornato": "2026-12-25T08:38:50Z",
   "notizie": [
+    {
+      "id": "2026-12-25T0808-bitcoin-50k",
+      "quando": "2026-12-25T08:08:00Z",
+      "titolo": "Bitcoin torna sopra i 50.000 dollari a Natale, per la prima volta dal 9 dicembre, proprio mentre scadono quasi 11 miliardi di opzioni",
+      "soggetto": "Bitcoin (BTC) ed Ethereum (ETH) · criptovalute e derivati · coinvolti Deribit, OKX e le società con Bitcoin in bilancio come Strategy (MSTR, Nasdaq)",
+      "riassunto": "Venerdì 25 dicembre Bitcoin ha superato i 50.000 dollari per la prima volta da più di due settimane: secondo TokenPost ha toccato 50.289,70 dollari sulla piattaforma OKX, circa il 4,6% in più in 24 ore. Il movimento è arrivato a ridosso della scadenza di quasi 11 miliardi di dollari di opzioni su Bitcoin ed Ether, spinto dalla chiusura forzata di posizioni ribassiste e dal clima più disteso tra Stati Uniti e Cina. Gli scambi sono però molto sottili per Natale, con Wall Street chiusa fino a lunedì 28 dicembre.",
+      "perche": [
+        "È la prima rottura dei 50.000 dollari da metà dicembre, una soglia psicologica su cui il prezzo si era fermato più volte negli ultimi giorni.",
+        "Coincide con la scadenza di opzioni da quasi 11 miliardi: dopo la scadenza il prezzo è più libero di muoversi e la rottura va confermata.",
+        "Lunedì alla riapertura di Wall Street si vedrà la reazione dei titoli legati alle crypto, come Strategy e Coinbase."
+      ],
+      "fonti": [
+        {
+          "nome": "TokenPost – Bitcoin Tops $50,000, Reaches More Than Two-Week High",
+          "url": "https://www.tokenpost.com/news/investing/82221"
+        },
+        {
+          "nome": "TokenPost – Deribit Options Worth Nearly $11 Billion Expire as Bitcoin Nears $50,000",
+          "url": "https://www.tokenpost.com/news/investing/82160"
+        },
+        {
+          "nome": "Investing.com – Bitcoin nears $50k as crypto extends Christmas rebound",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071"
+        },
+        {
+          "nome": "KuCoin News – BTC Approaches $50,000 as Year-End Deribit Options Set for Settlement",
+          "url": "https://www.kucoin.com/news/flash/btc-approaches-50-000-as-year-end-deribit-options-set-for-settlement"
+        },
+        {
+          "nome": "Seoul Economic Daily – Bitcoin Jumps 5% on Christmas, Nears $50,000",
+          "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
+        }
+      ],
+      "tema": "crypto"
+    },
     {
       "id": "2026-12-24T1808-trump-chip-export",
       "quando": "2026-12-24T18:08:00Z",

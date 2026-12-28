@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21",
+  "aggiornato": "2026-12-28",
   "voci": [
     { "ticker": "AVGO", "nome": "Broadcom", "periodo": "inizio marzo", "stimata": true },
     { "ticker": "ORCL", "nome": "Oracle", "periodo": "marzo", "stimata": true },
@@ -14,14 +14,14 @@
     { "ticker": "TSLA", "nome": "Tesla", "data": "2027-01-27", "quando": "post", "stimata": true },
     { "ticker": "AAPL", "nome": "Apple", "data": "2027-01-28", "quando": "post", "stimata": true },
     { "ticker": "PLTR", "nome": "Palantir", "data": "2027-02-01", "quando": "post", "stimata": true },
-    { "ticker": "GOOGL", "nome": "Alphabet (Google)", "data": "2027-02-02", "quando": "post", "stimata": true },
+    { "ticker": "GOOGL", "nome": "Alphabet (Google)", "data": "2027-02-03", "quando": "post", "stimata": true },
     { "ticker": "AMZN", "nome": "Amazon", "data": "2027-02-04", "quando": "post", "stimata": true },
     { "ticker": "INTC", "nome": "Intel", "data": "2027-01-21", "quando": "post", "stimata": true },
     { "ticker": "SNDK", "nome": "SanDisk", "periodo": "fine gennaio", "stimata": true },
     { "ticker": "AMD", "nome": "AMD", "data": "2027-02-02", "quando": "post", "stimata": true },
     { "ticker": "QCOM", "nome": "Qualcomm", "data": "2027-02-02", "quando": "post", "stimata": true },
-    { "ticker": "TTWO", "nome": "Take-Two", "periodo": "inizio febbraio", "stimata": true },
-    { "ticker": "BABA", "nome": "Alibaba", "periodo": "febbraio", "stimata": true },
+    { "ticker": "TTWO", "nome": "Take-Two", "data": "2027-02-08", "quando": "post", "stimata": true },
+    { "ticker": "BABA", "nome": "Alibaba", "periodo": "marzo", "stimata": true },
     { "ticker": "SPCX", "nome": "SpaceX", "periodo": "febbraio", "stimata": true },
     { "ticker": "NVDA", "nome": "Nvidia", "periodo": "fine febbraio", "stimata": true },
     { "ticker": "ANT", "nome": "Anthropic", "periodo": "prima trimestrale, data da annunciare", "stimata": true }

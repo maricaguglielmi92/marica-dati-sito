@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-25T08:38:50Z",
+  "aggiornato": "2026-12-28T00:38:56Z",
   "notizie": [
+    {
+      "id": "2026-12-28T0008-trump-non-firma-chip",
+      "quando": "2026-12-28T00:08:00Z",
+      "titolo": "Nuova inversione di Trump sui chip: non firmerà la legge contro l'export verso la Cina, ma la lascerà entrare in vigore il 1° gennaio",
+      "soggetto": "Nvidia (NVDA, Nasdaq), AMD (AMD, Nasdaq), Broadcom (AVGO, Nasdaq), Tokyo Electron (8035, Tokyo), Advantest (6857, Tokyo) · semiconduttori e intelligenza artificiale · Stati Uniti e Asia",
+      "riassunto": "Domenica 27 dicembre Donald Trump ha scritto su Truth Social che non firmerà la legge che limita l'export verso la Cina dei chip più avanzati per l'intelligenza artificiale e dei macchinari per produrli, perché secondo lui danneggia i rapporti con Pechino. Non ha però messo il veto: la legge, già approvata dal Congresso, entrerà in vigore da sola il 1° gennaio. La Cina ha promesso contromisure e, secondo Reuters, valuta nuove restrizioni sulle terre rare; domenica sera i futures sul Nasdaq 100 erano in calo di circa lo 0,3%.",
+      "perche": [
+        "La legge entra comunque in vigore il 1° gennaio: Nvidia non potrà vendere i chip più avanzati in Cina.",
+        "Trump prende le distanze dalla sua stessa legge, un segnale di tensione con Pechino che il mercato deve interpretare.",
+        "Resta il rischio di una risposta cinese sulle terre rare, che colpirebbe tutta la filiera tecnologica, Asia compresa."
+      ],
+      "fonti": [
+        {
+          "nome": "Reuters (via Yahoo) – Trump says he will let export-control bill become law without his signature",
+          "url": "https://www.yahoo.com/news/articles/trump-says-let-export-control-213945775.html"
+        },
+        {
+          "nome": "CNBC – Trump says he will let export-control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "nome": "Nikkei Asia – Trump says he'll let export control bill become law without his signature",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature"
+        },
+        {
+          "nome": "Fox Business – Trump says he won't sign AI chip export bill",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+        },
+        {
+          "nome": "Stock Analysis – Trump won't sign China chip export bill but will let it become law",
+          "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
+        },
+        {
+          "nome": "CNBC – Stock futures little changed ahead of final trading week of 2026",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-25T0808-bitcoin-50k",
       "quando": "2026-12-25T08:08:00Z",

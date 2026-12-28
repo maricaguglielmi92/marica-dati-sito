@@ -1,6 +1,49 @@
 {
-  "aggiornato": "2026-12-28T00:38:56Z",
+  "aggiornato": "2026-12-28T10:38:57Z",
   "notizie": [
+    {
+      "id": "2026-12-28T1008-attacco-usa-cuba",
+      "quando": "2026-12-28T10:08:00Z",
+      "titolo": "Gli Stati Uniti attaccano Cuba: raid «di precisione» sul porto dell'Avana. Futures in calo, oro e Bitcoin scendono",
+      "soggetto": "Futures S&P 500 e Nasdaq 100 (USA), oro, petrolio Brent, Bitcoin (BTC), dollaro · geopolitica e mercati globali · Stati Uniti e Cuba",
+      "riassunto": "Lunedì 28 dicembre, nella notte americana, gli Stati Uniti hanno colpito Cuba: Donald Trump ha parlato su Truth Social di un attacco «di precisione» contro il programma cubano di droni e missili, con obiettivi nel porto dell'Avana. Funzionari americani parlano di un'azione limitata, ma non è chiaro se Cuba avesse davvero un programma di questo tipo. I futures sul Nasdaq 100 perdono circa l'1% e quelli sull'S&P 500 circa lo 0,5%, già sotto pressione per la legge sui chip; scendono anche l'oro, di circa l'1%, e Bitcoin, mentre il petrolio si muove poco.",
+      "perche": [
+        "È la prima azione militare diretta degli Stati Uniti contro Cuba da decenni: un salto di livello nel rischio geopolitico a due passi dalle coste americane.",
+        "Arriva in un mercato già nervoso per la legge sui chip e con scambi molto sottili di fine anno, che possono amplificare i movimenti.",
+        "La reazione è anomala: oro e Bitcoin scendono insieme alle Borse e sale il dollaro, quindi i classici beni rifugio non stanno proteggendo."
+      ],
+      "fonti": [
+        {
+          "nome": "NBC News – U.S. launches military strike on Cuba",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "nome": "CBS News – U.S. military launches strikes against Cuba",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "nome": "Al Jazeera – Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "nome": "Fox News – Trump orders US military strike against Cuba",
+          "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime"
+        },
+        {
+          "nome": "PBS / AP – Trump says U.S. has launched strikes on Cuba",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+        },
+        {
+          "nome": "FXStreet – Dow Jones futures slide on Cuba strikes, chip curbs",
+          "url": "https://fxstreet.com/news/dow-jones-futures-slide-on-cuba-strikes-chip-curbs-and-fed-caution-202612280853"
+        },
+        {
+          "nome": "Bitcoin.com News – Bitcoin slides below $48K after US military strikes Cuba",
+          "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-28T0008-trump-non-firma-chip",
       "quando": "2026-12-28T00:08:00Z",

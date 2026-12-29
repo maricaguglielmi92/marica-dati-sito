@@ -1,6 +1,43 @@
 {
-  "aggiornato": "2026-12-29T08:39:01Z",
+  "aggiornato": "2026-12-29T16:39:03Z",
   "notizie": [
+    {
+      "id": "2026-12-29T1608-google-gemini-furto",
+      "quando": "2026-12-29T16:08:00Z",
+      "titolo": "Furto a Google durante Natale: un hacker ha copiato il codice di due modelli Gemini 4. Alphabet lo comunica alla SEC come incidente «materiale»",
+      "soggetto": "Alphabet (GOOGL, Nasdaq) · intelligenza artificiale e cybersicurezza · Stati Uniti",
+      "riassunto": "Martedì 29 dicembre Alphabet ha comunicato alla SEC che il 24 e 25 dicembre un attaccante esterno è entrato in un ambiente cloud di test di Google e ha copiato codice di due modelli già disponibili al pubblico, Gemini 4 Hydrogen e Gemini 4 Carbon. Google dice di aver bloccato l'accesso e che non sono stati toccati dati di clienti o utenti; non ha chiarito quanto codice sia stato preso né se siano coinvolti i «pesi», la parte che fa davvero funzionare un modello. In Borsa la reazione è stata contenuta: il titolo perdeva circa l'1% nella prima parte della seduta.",
+      "perche": [
+        "È uno dei primi casi in cui una Big Tech dichiara ufficialmente alla SEC il furto di codice di un modello di intelligenza artificiale.",
+        "Il furto di modelli AI diventa un rischio concreto per tutto il settore, non solo per Google.",
+        "Restano due domande aperte: chi è l'attaccante e se sono stati presi anche i pesi dei modelli. Le risposte possono cambiare la lettura del mercato."
+      ],
+      "fonti": [
+        {
+          "nome": "SEC – Alphabet Inc., Form 8-K (Item 1.05)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "nome": "Reuters (via Investing.com) – Google says attacker stole code of two Gemini AI models",
+          "url": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+        },
+        {
+          "nome": "Yahoo Finance – Google says hacker stole code from 2 Gemini AI models",
+          "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+        },
+        {
+          "nome": "The Next Web – Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+        },
+        {
+          "nome": "MLQ – Alphabet reports Gemini 4 code theft to SEC",
+          "url": "https://mlq.ai/news/google-says-an-attacker-copied-gemini-4-hydrogen-and-carbon-code/"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "GOOGL",
+      "logo": "google"
+    },
     {
       "id": "2026-12-29T0808-solare-corea",
       "quando": "2026-12-29T08:08:00Z",

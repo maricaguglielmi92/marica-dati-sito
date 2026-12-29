@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-28T10:38:57Z",
+  "aggiornato": "2026-12-29T08:39:01Z",
   "notizie": [
+    {
+      "id": "2026-12-29T0808-solare-corea",
+      "quando": "2026-12-29T08:08:00Z",
+      "titolo": "Il solare coreano vola a Seul: HD Hyundai Energy Solutions +27%, Hanwha Solutions +20% tra tagli cinesi e nuova rete elettrica",
+      "soggetto": "HD Hyundai Energy Solutions (322000, Kospi), Hanwha Solutions (009830, Kospi), OCI Holdings (010060, Kospi) · energia solare e rinnovabili · Corea del Sud e Cina",
+      "riassunto": "Martedì 29 dicembre i titoli coreani del solare hanno chiuso tra i migliori della Borsa di Seul: HD Hyundai Energy Solutions è salita di quasi il 27%, Hanwha Solutions di quasi il 20% e OCI Holdings di quasi il 18%. La Corea ha presentato un piano per costruire 113 nuove sottostazioni elettriche entro il 2030, che dovrebbe aprire spazio a nuovi impianti solari. La Cina ha annunciato che nel 2027 interverrà sulla capacità produttiva di solare e batterie, ma senza dire di quanto né con quali tempi.",
+      "perche": [
+        "È uno dei movimenti più forti della giornata in Asia, su titoli di grandi dimensioni e non su piccole società speculative.",
+        "Se la Cina taglia davvero la sovrapproduzione, cambia il quadro dei prezzi del solare a livello mondiale, anche per i produttori americani.",
+        "Il piano cinese non ha ancora numeri né scadenze: il rischio è che parte del rialzo sia solo aspettativa."
+      ],
+      "fonti": [
+        {
+          "nome": "Seoul Economic Daily – Solar Stocks Surge on China Supply Adjustment, Korea Grid Expansion",
+          "url": "https://en.sedaily.com/market/2026/12/29/solar-stocks-surge-on-china-supply-cuts-korea-grid-expansion"
+        },
+        {
+          "nome": "Chip Dispatch – Taiex Rebounds 2.4% as Chip Stocks Recover",
+          "url": "https://chipdispatch.com/articles/taiex-rebounds-2-4-as-chip-stocks-recover-ahead-of-us-export-curbs"
+        },
+        {
+          "nome": "MLQ – Taiex jumps 2.4% and Nikkei 1.4% as Asian chip stocks rebound",
+          "url": "https://mlq.ai/news/taiex-jumps-24-and-nikkei-14-as-asian-chip-stocks-rebound/"
+        },
+        {
+          "nome": "The Next Web – China plans solar and battery capacity controls in 2027",
+          "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
+        }
+      ],
+      "tema": "corea-taiwan"
+    },
     {
       "id": "2026-12-28T1008-attacco-usa-cuba",
       "quando": "2026-12-28T10:08:00Z",

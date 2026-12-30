@@ -1,6 +1,43 @@
 {
-  "aggiornato": "2026-12-30T15:39:16Z",
+  "aggiornato": "2026-12-30T16:39:13Z",
   "notizie": [
+    {
+      "id": "2026-12-30T1608-abbott-cologuard",
+      "quando": "2026-12-30T16:08:00Z",
+      "titolo": "Medicare ribalta il taglio e alza del 26% il rimborso del test anticancro Cologuard Plus: Abbott sale di circa il 4%",
+      "soggetto": "Abbott Laboratories (ABT, NYSE) · healthcare, diagnostica oncologica · Stati Uniti",
+      "riassunto": "Mercoledì 30 dicembre Abbott è salita di circa il 4% a Wall Street dopo che il CMS, l'agenzia federale che gestisce Medicare, ha pubblicato le tariffe 2027 per i test di laboratorio. Il rimborso di Cologuard Plus, il test per lo screening del tumore al colon-retto da fare a casa, passa da 592 a circa 745 dollari, mentre a settembre si parlava di un taglio a circa 504 dollari. Le nuove tariffe valgono dal 1° gennaio 2027.",
+      "perche": [
+        "Era il principale rischio sull'acquisizione da 21 miliardi di Exact Sciences: il taglio temuto si è trasformato in un aumento.",
+        "Mostra quanto una singola decisione di Medicare possa spostare il valore di una società sanitaria quotata.",
+        "La decisione arriva mentre il CMS sta tagliando i rimborsi di molti altri test di laboratorio per risparmiare circa 1 miliardo l'anno."
+      ],
+      "fonti": [
+        {
+          "nome": "TipRanks (The Fly) – Evercore says Cologuard Plus reimbursement increase 'big positive' for Abbott",
+          "url": "https://www.tipranks.com/news/the-fly/evercore-says-cologuard-plus-reimbursement-increase-big-positive-for-abbott-thefly-news"
+        },
+        {
+          "nome": "GuruFocus – ABT stock rises on CMS Cologuard Plus 2.0 pay hike",
+          "url": "https://www.gurufocus.com/news/9275695/abt-stock-rises-on-cms-cologuard-plus-20-pay-hike"
+        },
+        {
+          "nome": "Tickeron – Why is Abbott Laboratories (ABT) stock up today?",
+          "url": "https://tickeron.com/blogs/why-is-abbott-laboratories-abt-stock-up-3-83-today-81920/"
+        },
+        {
+          "nome": "Investrade – Mid-Morning Look: December 30, 2026",
+          "url": "https://investrade.com/mid-morning-look-december-30-2026/"
+        },
+        {
+          "nome": "CMS – Preliminary Medicare payment rates for laboratory services (settembre 2026)",
+          "url": "https://www.cms.gov/newsroom/press-releases/cms-announces-new-preliminary-medicare-payment-rates-laboratory-services-saving-taxpayers-estimated"
+        }
+      ],
+      "tema": "farmaci",
+      "ticker": "ABT",
+      "logo": "abbott"
+    },
     {
       "id": "2026-12-30T1508-fermi-matador",
       "quando": "2026-12-30T15:08:00Z",

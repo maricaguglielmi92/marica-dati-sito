@@ -1,0 +1,106 @@
+{
+  "aggiornato": "2026-12-30",
+  "fonte": "Federal Reserve (calendario FOMC 2027) e BEA (calendario ufficiale dei rilasci 2027). Ore di New York.",
+  "eventi": [
+    {
+      "nome": "Fed: decisione sui tassi",
+      "data": "2027-01-27",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (prima stima) e PCE (inflazione)",
+      "data": "2027-01-28",
+      "ora": "08:30"
+    },
+    {
+      "nome": "PIL USA (seconda stima) e PCE (inflazione)",
+      "data": "2027-02-25",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi e proiezioni",
+      "data": "2027-03-17",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (terza stima) e PCE (inflazione)",
+      "data": "2027-03-31",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi",
+      "data": "2027-04-28",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (prima stima) e PCE (inflazione)",
+      "data": "2027-04-29",
+      "ora": "08:30"
+    },
+    {
+      "nome": "PIL USA (seconda stima) e PCE (inflazione)",
+      "data": "2027-05-27",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi e proiezioni",
+      "data": "2027-06-09",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (terza stima) e PCE (inflazione)",
+      "data": "2027-06-25",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi",
+      "data": "2027-07-28",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (prima stima) e PCE (inflazione)",
+      "data": "2027-07-29",
+      "ora": "08:30"
+    },
+    {
+      "nome": "PIL USA (seconda stima) e PCE (inflazione)",
+      "data": "2027-08-25",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi e proiezioni",
+      "data": "2027-09-15",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (terza stima) e PCE (inflazione)",
+      "data": "2027-09-30",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi",
+      "data": "2027-10-27",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (prima stima) e PCE (inflazione)",
+      "data": "2027-10-28",
+      "ora": "08:30"
+    },
+    {
+      "nome": "Fed: decisione sui tassi e proiezioni",
+      "data": "2027-11-17",
+      "ora": "14:00"
+    },
+    {
+      "nome": "PIL USA (seconda stima) e PCE (inflazione)",
+      "data": "2027-11-24",
+      "ora": "08:30"
+    },
+    {
+      "nome": "PIL USA (terza stima) e PCE (inflazione)",
+      "data": "2027-12-22",
+      "ora": "08:30"
+    }
+  ]
+}

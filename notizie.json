@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-30T16:39:13Z",
+  "aggiornato": "2026-12-30T17:38:53Z",
   "notizie": [
+    {
+      "id": "2026-12-30T1708-spacex-anthropic",
+      "quando": "2026-12-30T17:08:00Z",
+      "titolo": "SpaceX avrebbe usato di nascosto Claude di Anthropic per allenare Grok, secondo il New York Times: il titolo scende di circa il 3%",
+      "soggetto": "SpaceX (SPCX, Nasdaq), Anthropic (ANT), Tesla (TSLA, Nasdaq) · intelligenza artificiale, spazio e data center · Stati Uniti",
+      "riassunto": "Mercoledì 30 dicembre il New York Times ha scritto, citando fonti anonime, che ingegneri di SpaceX hanno usato di nascosto per oltre un anno i modelli AI di Anthropic per migliorare il chatbot Grok, una pratica vietata dai termini di servizio di Anthropic. Il caso è delicato perché Anthropic è anche un grande cliente di SpaceX: paga circa 1,25 miliardi di dollari al mese per usare un suo data center. In Borsa SpaceX è scesa di circa il 3% durante la seduta; le due società non hanno commentato con Reuters.",
+      "perche": [
+        "Mette in discussione il rapporto tra SpaceX e uno dei suoi clienti più importanti nel business dei data center.",
+        "Porta all'attenzione del grande pubblico la distillazione, cioè la copia dei modelli AI tramite le loro risposte, un tema sempre più centrale nella concorrenza tra società AI.",
+        "Arriva in una giornata già debole per i titoli tecnologici, con il Nasdaq ai minimi di seduta in attesa dei verbali della Fed."
+      ],
+      "fonti": [
+        {
+          "nome": "Reuters via Yahoo Finance – SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html"
+        },
+        {
+          "nome": "Bloomberg – SpaceX and Tesla lose Anthropic access after covertly lifting models, report says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        },
+        {
+          "nome": "Investing.com – SpaceX shares fall after report it used Anthropic's AI to train Grok",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571"
+        },
+        {
+          "nome": "Quartz – SpaceX shut off staff access to Anthropic AI after complaint over Grok training",
+          "url": "https://qz.com/spacex-anthropic-ai-access-grok-training-123026"
+        },
+        {
+          "nome": "24/7 Wall St. – SpaceX is sliding 3% on a report it used Anthropic's AI to train Grok",
+          "url": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/"
+        },
+        {
+          "nome": "Wikipedia – Initial public offering of SpaceX (contratto Colossus 1 da 1,25 miliardi al mese)",
+          "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX"
+        }
+      ],
+      "tema": "ai-chip"
+    },
     {
       "id": "2026-12-30T1608-abbott-cologuard",
       "quando": "2026-12-30T16:08:00Z",

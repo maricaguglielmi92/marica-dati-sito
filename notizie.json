@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-30T05:38:50Z",
+  "aggiornato": "2026-12-30T08:39:04Z",
   "notizie": [
+    {
+      "id": "2026-12-30T0808-nikkei-record",
+      "quando": "2026-12-30T08:08:00Z",
+      "titolo": "Tokyo chiude il 2026 da record: il Nikkei finisce l'anno sopra 61.000 punti, +21% e quarto anno di fila in rialzo",
+      "soggetto": "Nikkei 225 e Topix (Borsa di Tokyo) · indici azionari, AI e semiconduttori · Giappone",
+      "riassunto": "Mercoledì 30 dicembre, nell'ultima seduta del 2026, il Nikkei 225 ha guadagnato circa lo 0,5% chiudendo a 61.060 punti: è la chiusura di fine anno più alta di sempre. In tutto il 2026 l'indice di Tokyo sale di circa il 21%, spinto soprattutto dai titoli legati all'intelligenza artificiale e ai semiconduttori. Resta però circa il 16% sotto il massimo storico toccato a fine giugno.",
+      "perche": [
+        "Il Giappone chiude il 2026 come uno dei mercati più forti dell'Asia, mentre le Borse cinesi e il Kospi finiscono l'anno sotto pressione.",
+        "Quattro anni di rialzi di fila confermano lo spostamento dei capitali internazionali verso Tokyo, trainato da AI e chip.",
+        "Il record di fine anno nasconde però una seconda metà del 2026 difficile: l'indice è ancora lontano dal massimo di giugno."
+      ],
+      "fonti": [
+        {
+          "nome": "News.az (Kyodo) – Nikkei hits record year-end close as Tokyo stocks rally",
+          "url": "https://news.az/news/nikkei-hits-record-year-end-close-as-tokyo-stocks-rally"
+        },
+        {
+          "nome": "Investing.com – Japan shares higher at close of trade; Nikkei 225 up 0.48%",
+          "url": "https://uk.investing.com/news/stock-market-news/japan-shares-higher-at-close-of-trade-nikkei-225-up-048-5054826"
+        },
+        {
+          "nome": "Repute Today – Japan's Nikkei climbs on final trading day, securing fourth straight year of gains",
+          "url": "https://www.reputetoday.com/article/japans-nikkei-climbs-on-final-trading-day-securing-fourth-straight-year-of-gains/14679/"
+        },
+        {
+          "nome": "AP (via U.S. News) – Asian shares are mixed after a pullback in major tech stocks",
+          "url": "https://www.usnews.com/news/business/articles/2026-12-30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower"
+        },
+        {
+          "nome": "Macrotrends – Nikkei 225 Index, dati storici",
+          "url": "https://www.macrotrends.net/2593/nikkei-225-index-historical-chart-data"
+        }
+      ],
+      "tema": "giappone"
+    },
     {
       "id": "2026-12-30T0508-naver-upbit",
       "quando": "2026-12-30T05:08:00Z",

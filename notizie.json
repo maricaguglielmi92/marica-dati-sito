@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-30T03:38:59Z",
+  "aggiornato": "2026-12-30T05:38:50Z",
   "notizie": [
+    {
+      "id": "2026-12-30T0508-naver-upbit",
+      "quando": "2026-12-30T05:08:00Z",
+      "titolo": "La Corea del Sud blocca le nozze tra Naver e Upbit: l'Antitrust dice no all'affare da circa 10 miliardi di dollari",
+      "soggetto": "Naver (035420, Kospi), Naver Financial, Dunamu/Upbit (non quotata) · fintech, pagamenti digitali e criptovalute · Corea del Sud",
+      "riassunto": "Mercoledì 30 dicembre l'Antitrust sudcoreana ha vietato a Naver Financial, la società di Naver che gestisce Naver Pay, di acquisire Dunamu, che controlla Upbit, il più grande exchange di criptovalute del Paese. Secondo l'autorità, unire Naver Pay (59% dei pagamenti online) e Upbit (circa il 70% degli scambi di criptovalute) avrebbe ridotto la concorrenza. Le società hanno espresso «profondo rammarico» e rinegozieranno l'accordo; in Borsa Naver ha perso circa l'1,3%.",
+      "perche": [
+        "È uno dei rari casi in cui un'Antitrust blocca del tutto una grande fusione tra fintech e crypto, non solo con condizioni.",
+        "Segnala che i regolatori asiatici vogliono evitare che pochi colossi controllino insieme pagamenti, dati e criptovalute.",
+        "Cambia i piani per la futura stablecoin in won, uno dei temi crypto più seguiti in Asia per il 2027."
+      ],
+      "fonti": [
+        {
+          "nome": "The Korea Times – Antitrust agency blocks Naver Financial-Dunamu merger",
+          "url": "https://www.koreatimes.co.kr/economy/cryptocurrency/20261230/antitrust-agency-blocks-naver-financial-dunamu-merger"
+        },
+        {
+          "nome": "Korea JoongAng Daily – Naver-Upbit deal blocked over market dominance, stablecoin risks",
+          "url": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
+        },
+        {
+          "nome": "Kyunghyang Shinmun – Korea Fair Trade Commission blocks Naver·Dunamu merger",
+          "url": "https://www.khan.co.kr/en/article/202612301337017/"
+        },
+        {
+          "nome": "Seoul Economic Daily – Antitrust Regulator Blocks NAVER-Dunamu Merger",
+          "url": "https://en.sedaily.com/market/2026/12/30/antitrust-regulator-blocks-naver-dunamu-merger"
+        },
+        {
+          "nome": "SBS News – Regulator Blocks Naver-Dunamu Merger",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916350"
+        }
+      ],
+      "tema": "fusioni"
+    },
     {
       "id": "2026-12-30T0308-ipo-chip-hongkong",
       "quando": "2026-12-30T03:08:00Z",

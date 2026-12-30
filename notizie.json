@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2026-12-30T08:39:04Z",
+  "aggiornato": "2026-12-30T09:39:00Z",
   "notizie": [
+    {
+      "id": "2026-12-30T0908-ai-cinesi-lockup",
+      "quando": "2026-12-30T09:08:00Z",
+      "titolo": "Hong Kong, crollano le AI cinesi in attesa dello sblocco delle azioni: MiniMax -16%, Zhipu -12%",
+      "soggetto": "MiniMax (0100, Hong Kong), Zhipu/Z.ai (2513, Hong Kong), Shenzhen Xunce Technology (3317, Hong Kong) · intelligenza artificiale e software · Cina e Hong Kong",
+      "riassunto": "Mercoledì 30 dicembre a Hong Kong MiniMax ha perso circa il 16%, Zhipu circa il 12% e Shenzhen Xunce circa il 43%, mentre l'indice Hang Seng saliva di circa l'1%. Il motivo è lo sblocco delle azioni (lock-up): chi è entrato prima della quotazione potrà presto vendere i suoi titoli, e il mercato teme troppa offerta tutta insieme. Secondo Dolphin Research, il 4 gennaio tocca a Biren Technology, mentre per Zhipu lo sblocco è atteso intorno al 7-8 gennaio.",
+      "perche": [
+        "Mostra che nell'AI cinese quotata a Hong Kong a muovere i prezzi oggi è l'offerta di azioni, non i conti delle società.",
+        "Il calo arriva in un giorno positivo per Hong Kong: il problema è specifico dei titoli quotati di recente, non del mercato intero.",
+        "Gli sblocchi di inizio gennaio sono un test per tutto il filone delle IPO AI asiatiche del 2026."
+      ],
+      "fonti": [
+        {
+          "nome": "The Standard – Hong Kong shares rise 227 points at market close as EV makers rally, AI stocks tumble",
+          "url": "https://www.thestandard.com.hk/finance/article/352684/Hong-Kong-shares-rise-227-points-at-market-close-as-EV-makers-rally-AI-stocks-tumble"
+        },
+        {
+          "nome": "Longbridge – Market Close: Hang Seng closes up 227 points; Z.AI and MiniMax both record double-digit declines",
+          "url": "https://longbridge.com/en/news/310052496"
+        },
+        {
+          "nome": "Dolphin Research – Zhipu, MiniMax, Biren plunge ahead of lock-up expiry",
+          "url": "https://dolphinresearch.substack.com/p/dolphin-daily-openai-revenue-stalls"
+        },
+        {
+          "nome": "KuCoin News – Zhipu AI's stock drops over 18% amid delays in model launch",
+          "url": "https://kucoin.com/news/flash/zhipu-ai-s-stock-drops-over-18-amid-delays-in-3-trillion-parameter-model-launch"
+        }
+      ],
+      "tema": "ai-chip"
+    },
     {
       "id": "2026-12-30T0808-nikkei-record",
       "quando": "2026-12-30T08:08:00Z",

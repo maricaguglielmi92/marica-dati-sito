@@ -1,0 +1,52 @@
+{
+  "id": "abbott-cologuard",
+  "notizia": "2026-12-30T1608-abbott-cologuard",
+  "titolo": "Abbott e il test anticancro: perché Medicare paga di più invece di tagliare",
+  "aggiornato": "2026-12-30T16:39:40Z",
+  "domanda": "Perché un rimborso deciso da Medicare fa salire il titolo di Abbott?",
+  "risposta": "Perché Medicare, l'assicurazione sanitaria pubblica americana, stabilisce quanto paga per ogni test. Si temeva un taglio e invece è arrivato un aumento di circa il 26%.",
+  "perche": [
+    "Cologuard Plus è un test per lo screening del tumore al colon-retto. Si fa a casa, con un campione di feci.",
+    "È un test di Exact Sciences, la società che Abbott ha comprato nel 2026 per circa 21 miliardi di dollari.",
+    "Oggi Medicare rimborsa 592 dollari per test. Con le nuove tariffe si passa a circa 745 dollari.",
+    "A settembre la proposta preliminare andava nella direzione opposta: un taglio a circa 504 dollari.",
+    "Secondo l'analista di Evercore ISI, il risultato è migliore anche dello scenario più ottimista, che ipotizzava un rimborso fermo intorno ai 594 dollari.",
+    "Il 30 dicembre il titolo Abbott è salito di circa il 4% durante la seduta.",
+    "Le tariffe definitive 2027 le ha pubblicate il CMS, l'agenzia federale che gestisce Medicare. Valgono dal 1° gennaio 2027."
+  ],
+  "scenari": [
+    {
+      "titolo": "L'aumento si vede nei conti",
+      "testo": "Con un rimborso più alto, Abbott incassa di più per ogni test pagato da Medicare. L'effetto si potrà misurare solo nei conti del 2027."
+    },
+    {
+      "titolo": "L'effetto è già nel prezzo",
+      "testo": "La notizia è già pubblica e il titolo si è già mosso. Il 1° gennaio le tariffe entrano in vigore, ma il giorno in sé potrebbe non portare novità."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "1° gennaio 2027",
+      "cosa": "L'entrata in vigore delle nuove tariffe Medicare per i test di laboratorio.",
+      "data": "2027-01-01"
+    },
+    {
+      "quando": "Nel corso del 2027",
+      "cosa": "Quello che Abbott dirà sulle vendite di Cologuard Plus e sull'effetto del nuovo rimborso."
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "Investrade",
+      "titolo": "Mid-Morning Look: December 30, 2026",
+      "url": "https://investrade.com/mid-morning-look-december-30-2026/",
+      "data": "2026-12-30"
+    },
+    {
+      "nome": "Tickeron",
+      "titolo": "Why is Abbott Laboratories (ABT) stock up today?",
+      "url": "https://tickeron.com/blogs/why-is-abbott-laboratories-abt-stock-up-3-83-today-81920/",
+      "data": "2026-12-30"
+    }
+  ]
+}

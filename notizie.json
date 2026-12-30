@@ -1,6 +1,33 @@
 {
-  "aggiornato": "2026-12-29T16:39:03Z",
+  "aggiornato": "2026-12-30T03:38:59Z",
   "notizie": [
+    {
+      "id": "2026-12-30T0308-ipo-chip-hongkong",
+      "quando": "2026-12-30T03:08:00Z",
+      "titolo": "Chip cinesi, debutto col botto a Hong Kong: CVA Innovation +108%, XTX Technology +60%. Retail sottoscritto oltre 6.000 volte",
+      "soggetto": "CVA Innovation (6155, Hong Kong), XTX Technology (6678, Hong Kong) · semiconduttori e IPO · Cina e Hong Kong",
+      "riassunto": "Mercoledì 30 dicembre due società cinesi che progettano chip hanno debuttato in forte rialzo alla Borsa di Hong Kong: in apertura CVA Innovation valeva il 108% in più del prezzo di collocamento, XTX Technology il 60% in più. Insieme hanno raccolto circa 973 milioni di dollari di Hong Kong (124 milioni di dollari USA). I piccoli risparmiatori hanno chiesto le azioni di CVA oltre 6.300 volte la quota disponibile, mentre la parte per gli investitori istituzionali internazionali non è stata coperta del tutto.",
+      "perche": [
+        "Mostra quanta fame c'è di chip «made in China» proprio mentre Washington stringe le esportazioni di tecnologia verso Pechino.",
+        "C'è una forte differenza tra i piccoli risparmiatori e gli istituzionali internazionali, che non hanno coperto la loro quota: segno di un entusiasmo più speculativo che strutturale.",
+        "Sono società piccole: con pochi titoli in circolazione i prezzi possono muoversi in modo molto violento, in entrambe le direzioni."
+      ],
+      "fonti": [
+        {
+          "nome": "Reuters (via WSAU) – Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+          "url": "https://wsau.com/2026/12/29/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts/"
+        },
+        {
+          "nome": "South China Morning Post – Mainland Chinese chip firms CVA and XTX surge on debut",
+          "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+        },
+        {
+          "nome": "Investing.com – Chinese chip designers CVA, XTX jump in Hong Kong trading debuts",
+          "url": "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038"
+        }
+      ],
+      "tema": "cina-asia"
+    },
     {
       "id": "2026-12-29T1608-google-gemini-furto",
       "quando": "2026-12-29T16:08:00Z",

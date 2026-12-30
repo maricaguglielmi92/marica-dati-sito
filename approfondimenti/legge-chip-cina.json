@@ -1,0 +1,66 @@
+{
+  "id": "legge-chip-cina",
+  "notizia": "2026-12-28T0008-trump-non-firma-chip",
+  "titolo": "La legge USA sui chip verso la Cina: perché Trump non la firma ma non la blocca",
+  "aggiornato": "2026-12-29T16:00:00Z",
+  "domanda": "Se Trump è contrario, perché la legge sui chip entra in vigore lo stesso?",
+  "risposta": "Perché Trump ha scelto di non firmarla ma anche di non mettere il veto: così la legge diventa valida da sola il 1° gennaio.",
+  "perche": [
+    "La legge si chiama Export Controls Modernization Act of 2026. Mette insieme tre proposte (AI Overwatch Act, Chip Security Act e MATCH Act) e trasforma in legge molte regole sull'export dei chip verso la Cina.",
+    "Vieta di vendere alla Cina i chip per l'AI più potenti: secondo Tom's Hardware sono esclusi i Blackwell di fascia alta di Nvidia, mentre per chip più vecchi come l'H200 il governo può ancora dare licenze.",
+    "Prima di approvare queste licenze, il Dipartimento del Commercio deve avvisare il Congresso almeno 15 giorni prima, e per 18 mesi non può cambiare le soglie di potenza.",
+    "Chiede un sistema per verificare dove finiscono i chip esportati e alza le multe: alcune passano da 300.000 a 1,2 milioni di dollari.",
+    "Il Congresso l'ha approvata all'unanimità: il Senato il 20 dicembre senza obiezioni, la Camera il 21 dicembre con 331 voti a zero. Secondo Al Jazeera non è chiaro se Trump avrebbe potuto fermarla.",
+    "Trump il 24 dicembre aveva detto che l'avrebbe firmata. Il 27 dicembre ha cambiato idea: «Lascerò andare avanti questa legge sbagliata, ma non la firmerò, perché è così cattiva e pericolosa per il nostro Paese e la sua sicurezza nazionale».",
+    "Le sue ragioni, secondo le fonti: rovina i rapporti con la Cina, mette a rischio gli acquisti cinesi di prodotti agricoli americani (soia, grano, mais), spinge la Cina a farsi i chip da sola, e per lui le leggi attuali bastano già. L'ambasciata cinese non ha confermato lo stop agli acquisti agricoli."
+  ],
+  "scenari": [
+    {
+      "titolo": "La Cina risponde con misure proprie",
+      "testo": "Il ministero degli Esteri cinese ha già avvertito che reagirà con misure proprie. Un precedente: nell'ottobre 2025 la Cina aveva stretto l'export di terre rare, e lo aveva sospeso per un anno solo dopo la tregua commerciale con Trump. Una risposta simile metterebbe sotto pressione i titoli dei chip e delle aziende che usano terre rare."
+    },
+    {
+      "titolo": "Risposta solo a parole, si continua a trattare",
+      "testo": "La Cina protesta ma senza misure concrete, e le trattative commerciali con gli USA vanno avanti. In questo caso l'effetto resterebbe limitato a Nvidia e al settore dei chip."
+    },
+    {
+      "titolo": "L'export dei chip meno potenti continua",
+      "testo": "Il governo continua a dare licenze per chip più vecchi come l'H200, con l'avviso al Congresso. La vendita di chip alla Cina non si ferma del tutto, ma diventa più controllata."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "1° gennaio",
+      "cosa": "L'entrata in vigore della legge.",
+      "data": "2027-01-01"
+    },
+    {
+      "quando": "Dal 1° gennaio",
+      "cosa": "Le dichiarazioni del ministero del Commercio e del ministero degli Esteri cinesi su eventuali contromisure."
+    },
+    {
+      "quando": "Nelle prossime settimane",
+      "cosa": "Le prime licenze per chip come l'H200 comunicate al Congresso, e come reagiscono Nvidia e i titoli dei semiconduttori."
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "Al Jazeera",
+      "titolo": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "data": "2026-12-28"
+    },
+    {
+      "nome": "Tom's Hardware",
+      "titolo": "Donald Trump says he won't sign or veto new AI chip restrictions on China, but it's set to become law anyway",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+      "data": "2026-12-28"
+    },
+    {
+      "nome": "Tom's Hardware",
+      "titolo": "China suspends rare-earth export control measures, easing key flashpoint in US-China trade war",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-suspends-rare-earth-export-control-measures-easing-key-flashpoint-in-us-china-trade-war-one-year-reprieve-allows-for-trade-talks-with-the-u-s-to-continue",
+      "data": "2025-11-07"
+    }
+  ]
+}

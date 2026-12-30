@@ -1,6 +1,38 @@
 {
-  "aggiornato": "2026-12-30T17:38:53Z",
+  "aggiornato": "2026-12-30T22:39:22Z",
   "notizie": [
+    {
+      "id": "2026-12-30T2208-fermi-inversione",
+      "quando": "2026-12-30T22:08:00Z",
+      "titolo": "Fermi brucia il rally del contratto: da +10% nel pre-market a circa -16% in chiusura, e il finanziatore concede un mese in più",
+      "soggetto": "Fermi Inc. (FRMI, Nasdaq) · energia e data center per l'intelligenza artificiale · Stati Uniti",
+      "riassunto": "Mercoledì 30 dicembre Fermi era salita di circa il 10% prima dell'apertura, dopo l'annuncio del cliente da 605 megawatt, ma ha chiuso in calo di circa il 16%. Gli investitori hanno pesato le condizioni: il cliente può recedere se non si trova un'intesa su altri termini entro il 31 marzo 2027. Dopo la chiusura Fermi ha comunicato che il finanziatore Keystone ha spostato dal 31 dicembre al 31 gennaio 2027 la scadenza per consegnare un contratto cliente approvato: senza, il prestito va rimborsato per intero.",
+      "perche": [
+        "Mostra quanto il mercato sia diventato diffidente verso gli annunci di data center AI senza cliente nominato e senza contratto blindato.",
+        "Fermi ora ha due scadenze ravvicinate: il 31 gennaio con il finanziatore e il 31 marzo con il cliente.",
+        "È un caso da manuale di «compra sull'indiscrezione, vendi sulla notizia», in una giornata già debole per le società più piccole (Russell 2000 -1,5%)."
+      ],
+      "fonti": [
+        {
+          "nome": "StockTitan – Stock Market Today, December 30, 2026 (andamento Fermi e 8-K)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+        },
+        {
+          "nome": "SEC – Fermi Inc., modulo 8-K sull'emendamento al prestito Keystone",
+          "url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026134036/ea0316902-8k_fermi.htm"
+        },
+        {
+          "nome": "Investing.com – Fermi Inc. amends loan agreement and extends prepayment deadline",
+          "url": "https://www.investing.com/news/sec-filings/fermi-inc-amends-loan-agreement-and-extends-prepayment-deadline-93CH-5107912"
+        },
+        {
+          "nome": "TipRanks – Fermi Inc. Amends Loan Agreement, Pays $14.2 Million",
+          "url": "https://www.tipranks.com/news/company-announcements/fermi-inc-amends-loan-agreement-pays-14-2-million"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "FRMI"
+    },
     {
       "id": "2026-12-30T1708-spacex-anthropic",
       "quando": "2026-12-30T17:08:00Z",

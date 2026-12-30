@@ -1,0 +1,56 @@
+{
+  "id": "fermi-matador",
+  "notizia": "2026-12-30T1508-fermi-matador",
+  "titolo": "Fermi e il cliente da 605 megawatt: perché il contratto non è ancora blindato",
+  "aggiornato": "2026-12-30T15:39:44Z",
+  "domanda": "Se Fermi ha firmato il contratto, perché il cliente può ancora tirarsi indietro?",
+  "risposta": "Perché restano altre condizioni da concordare. Se le parti non trovano l'accordo entro il 31 marzo 2027, il cliente può recedere.",
+  "perche": [
+    "Fermi sviluppa in Texas Project Matador, un campus che unisce energia e data center per l'intelligenza artificiale.",
+    "Il terreno non è suo: lo affitta dal sistema universitario Texas Tech. Il contratto le chiedeva di avere un inquilino firmato entro il 31 dicembre 2026.",
+    "Il 30 dicembre, a un giorno dalla scadenza, Fermi ha annunciato la sublocazione con un hyperscaler, cioè una grande società di cloud. Il nome non è stato reso noto.",
+    "L'accordo prevede 605 megawatt di potenza, a fasi, dal terzo trimestre 2027 al secondo trimestre 2028. Si potrebbe arrivare a circa 1 gigawatt.",
+    "Fermi ha anche rinegoziato l'affitto con l'università, e così la scadenza del 31 dicembre è stata superata.",
+    "Nel documento depositato alla SEC, l'autorità che vigila sulla Borsa americana, c'è però una clausola: senza un accordo sulle altre condizioni entro il 31 marzo 2027, il cliente può recedere. In quel caso anche l'università potrebbe chiudere l'affitto.",
+    "Fermi non ha ancora ricavi e nel 2026 ha già perso due inquilini. Per questo la clausola conta molto."
+  ],
+  "scenari": [
+    {
+      "titolo": "Le parti trovano l'accordo",
+      "testo": "Le condizioni mancanti vengono concordate entro il 31 marzo. Il cliente resta e il progetto può andare avanti con la fornitura a fasi dal terzo trimestre 2027."
+    },
+    {
+      "titolo": "Il cliente si ritira",
+      "testo": "L'accordo non arriva e il cliente usa la clausola per uscire. Fermi resterebbe senza l'inquilino appena firmato e anche l'università potrebbe chiudere l'affitto del terreno."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "Entro il 31 marzo 2027",
+      "cosa": "L'accordo sulle condizioni che mancano: senza, il cliente può recedere.",
+      "data": "2027-03-31"
+    },
+    {
+      "quando": "Nei prossimi mesi",
+      "cosa": "I comunicati di Fermi e i documenti alla SEC, anche per capire se verrà reso noto il nome del cliente."
+    },
+    {
+      "quando": "Dal terzo trimestre 2027",
+      "cosa": "L'inizio previsto della fornitura di energia al cliente."
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "StockTitan",
+      "titolo": "Fermi signs amended ground lease and hyperscaler sublease",
+      "url": "https://www.stocktitan.net/news/FRMI/fermi-signs-amended-and-restated-ground-lease-with-the-texas-tech-1gawkr7xlpmx.html",
+      "data": "2026-12-30"
+    },
+    {
+      "nome": "StockTitan",
+      "titolo": "Stock Market Today, December 30, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+      "data": "2026-12-30"
+    }
+  ]
+}

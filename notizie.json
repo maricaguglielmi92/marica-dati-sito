@@ -1,6 +1,46 @@
 {
-  "aggiornato": "2026-12-30T09:39:00Z",
+  "aggiornato": "2026-12-30T15:39:16Z",
   "notizie": [
+    {
+      "id": "2026-12-30T1508-fermi-matador",
+      "quando": "2026-12-30T15:08:00Z",
+      "titolo": "Fermi firma il cliente a un giorno dalla scadenza: sublocazione da 605 MW con un colosso del cloud, il titolo vola nel pre-market",
+      "soggetto": "Fermi Inc. (FRMI, Nasdaq) · energia e data center per l'intelligenza artificiale · Stati Uniti",
+      "riassunto": "Mercoledì 30 dicembre Fermi ha annunciato una sublocazione da 605 megawatt con una grande società di cloud, di cui non ha detto il nome, per Project Matador, il suo campus di energia e data center per l'AI in Texas. La firma arriva a un giorno dalla scadenza del 31 dicembre fissata dal contratto di affitto del terreno, e il titolo è salito di circa il 10% nel pre-market. Il cliente può però ancora recedere se le parti non si accordano su ulteriori condizioni entro il 31 marzo 2027.",
+      "perche": [
+        "Un cliente firmato arriva a un giorno dalla scadenza che poteva far saltare l'intero progetto.",
+        "È un test per tutto il filone delle società che vendono energia ai data center AI, molto colpito nel 2026.",
+        "Il contratto non è ancora blindato: il cliente può recedere entro il 31 marzo 2027."
+      ],
+      "fonti": [
+        {
+          "nome": "StockTitan – Fermi signs amended ground lease and hyperscaler sublease (comunicato)",
+          "url": "https://www.stocktitan.net/news/FRMI/fermi-signs-amended-and-restated-ground-lease-with-the-texas-tech-1gawkr7xlpmx.html"
+        },
+        {
+          "nome": "StockTitan – Stock Market Today, December 30, 2026 (Fermi +10% pre-market)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+        },
+        {
+          "nome": "Seeking Alpha – Fermi stock surges after amending Project Matador ground lease",
+          "url": "https://seekingalpha.com/news/4687571-fermi-stock-surges-after-amending-project-matador-ground-lease-signing-sublease-with-hyperscaler"
+        },
+        {
+          "nome": "Investing.com – Fermi Inc. amends ground lease for Project Matador campus with Texas Tech",
+          "url": "https://www.investing.com/news/sec-filings/fermi-inc-amends-ground-lease-for-project-matador-campus-with-texas-tech-93CH-5107393"
+        },
+        {
+          "nome": "MLQ – Fermi amends Texas Tech lease, signs Project Matador subtenant",
+          "url": "https://mlq.ai/news/fermi-amends-texas-tech-lease-signs-project-matador-subtenant/"
+        },
+        {
+          "nome": "Simply Wall St – Fermi (FRMI) stock, andamento da inizio anno",
+          "url": "https://simplywall.st/stocks/us/software/nasdaq-frmi/fermi/news/fermi-frmi-stock-may-be-undervalued-as-book-value-stays-in-f"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "FRMI"
+    },
     {
       "id": "2026-12-30T0908-ai-cinesi-lockup",
       "quando": "2026-12-30T09:08:00Z",

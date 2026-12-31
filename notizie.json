@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-31T05:39:21Z",
+  "aggiornato": "2026-12-31T09:38:52Z",
   "notizie": [
+    {
+      "id": "2026-12-31T0908-hormuz-petrolio",
+      "quando": "2026-12-31T09:08:00Z",
+      "titolo": "L'Iran dice che sette petroliere hanno preso fuoco su mine a Hormuz e Trump valuta nuovi attacchi: il petrolio sale di oltre il 4%",
+      "soggetto": "Petrolio Brent e WTI · energia e materie prime · Stretto di Hormuz, Iran, Stati Uniti, mercato globale",
+      "riassunto": "L'esercito iraniano ha dichiarato che sette petroliere hanno preso fuoco dopo aver urtato mine navali nella parte orientale dello Stretto di Hormuz: Reuters non ha potuto verificarlo e a metà dicembre gli Stati Uniti avevano smentito una dichiarazione simile. Nelle stesse ore il New York Times ha scritto che Trump sta valutando seriamente nuovi attacchi su larga scala contro l'Iran, senza aver ancora deciso. Secondo CNBC, alle 08:30 italiane il Brent saliva del 4,3% a 87,88 dollari al barile e il petrolio americano WTI del 4,4% a 79,75 dollari.",
+      "perche": [
+        "Hormuz è il passaggio di circa un quinto del petrolio mondiale: ogni notizia su mine e navi colpite pesa subito sul prezzo.",
+        "Alla minaccia sulle rotte si aggiunge la possibilità di una ripresa della guerra aperta tra Stati Uniti e Iran.",
+        "Petrolio più caro vuol dire più inflazione, proprio mentre i verbali della Fed indicano nuovi rialzi dei tassi nel 2027."
+      ],
+      "fonti": [
+        {
+          "nome": "Yahoo News (Reuters) – Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+          "url": "https://www.yahoo.com/news/world/articles/iran-says-seven-tankers-caught-072201633.html"
+        },
+        {
+          "nome": "Mehr News Agency – Seven tankers catch fire after striking mines east of Hormuz",
+          "url": "https://en.mehrnews.com/news/250502/Seven-tankers-catch-fire-after-striking-mines-east-of-Hormuz"
+        },
+        {
+          "nome": "CNBC – Oil prices jump on report Trump is weighing major new strikes on Iran",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "nome": "Khaleej Times (Reuters) – Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+          "url": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        },
+        {
+          "nome": "Shafaq News – CENTCOM rejects IRGC claim over five mined vessels (13 dicembre)",
+          "url": "https://shafaq.com/en/World/CENTCOM-rejects-IRGC-claim-over-five-mined-vessels"
+        }
+      ],
+      "tema": "petrolio"
+    },
     {
       "id": "2026-12-31T0508-dazio-rame",
       "quando": "2026-12-31T05:08:00Z",

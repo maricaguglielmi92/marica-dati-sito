@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-31T02:38:54Z",
+  "aggiornato": "2026-12-31T03:39:00Z",
   "notizie": [
+    {
+      "id": "2026-12-31T0308-houthi-riyadh-petrolio",
+      "quando": "2026-12-31T03:08:00Z",
+      "titolo": "Gli Houthi minacciano un grattacielo di Riyadh e attaccano siti sauditi: il petrolio rimbalza di oltre il 2% nella notte",
+      "soggetto": "Petrolio Brent e WTI · energia e materie prime · Arabia Saudita, Medio Oriente, mercato globale",
+      "riassunto": "Nella notte tra il 30 e il 31 dicembre gli Houthi dello Yemen, alleati dell'Iran, hanno chiesto di evacuare un grattacielo commerciale di Riyadh, definendolo un loro bersaglio; poco dopo nella capitale saudita è scattato un allarme, revocato dopo circa 10 minuti. Gli Houthi sostengono anche di aver colpito quattro siti in Arabia Saudita, ma le autorità saudite non lo hanno confermato. Il petrolio ha reagito subito: alle 02:15 italiane il Brent saliva di circa il 2,4% a 86,33 dollari al barile, recuperando gran parte del calo di circa il 3% di mercoledì.",
+      "perche": [
+        "Il conflitto si avvicina al cuore finanziario saudita, non solo agli impianti petroliferi.",
+        "Il petrolio cancella in poche ore quasi tutto il calo del giorno prima: il rischio geopolitico torna nei prezzi.",
+        "Più petrolio caro significa più pressione sull'inflazione, proprio mentre i verbali della Fed indicano altri rialzi dei tassi nel 2027."
+      ],
+      "fonti": [
+        {
+          "nome": "Reuters via US News – Oil Prices Rise More Than 2% After Fresh Houthi Strikes on Riyadh",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-30/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh"
+        },
+        {
+          "nome": "Global Banking & Finance Review (Reuters) – Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+          "url": "https://www.globalbankingandfinance.com/oil-prices-rise-2-fresh-houthi-strikes-riyadh/"
+        },
+        {
+          "nome": "GMA News (Reuters) – Yemen's Houthis urge evacuation of Riyadh commercial tower",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1014187/yemen-s-houthis-urge-evacuation-of-riyadh-commercial-tower-say-it-is-a-target/story/"
+        },
+        {
+          "nome": "Middle East Eye – Explosion heard in Riyadh after Houthis threaten to target commercial tower",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosion-heard-riyadh-after-houthis-threaten-target-commercial-tower"
+        },
+        {
+          "nome": "Business Recorder – Tanker at Saudi refinery hit by drones",
+          "url": "https://www.brecorder.com/news/40456115/tanker-at-saudi-refinery-hit-by-drones"
+        },
+        {
+          "nome": "RTÉ – Trump mulling new attacks on Iran",
+          "url": "https://www.rte.ie/news/2026/1231/1604376-trump-iran/"
+        }
+      ],
+      "tema": "petrolio"
+    },
     {
       "id": "2026-12-31T0208-bitcoin-quantum",
       "quando": "2026-12-31T02:08:00Z",

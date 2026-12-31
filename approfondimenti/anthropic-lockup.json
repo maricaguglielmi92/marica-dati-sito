@@ -1,0 +1,72 @@
+{
+  "id": "anthropic-lockup",
+  "notizia": "2026-12-31T1908-anthropic-sicurezza",
+  "titolo": "Anthropic, il 5 gennaio si sbloccano 303 milioni di azioni: cosa vuol dire",
+  "aggiornato": "2026-12-31T19:39:20Z",
+  "domanda": "Perché lo sblocco delle azioni può far muovere il titolo Anthropic?",
+  "risposta": "Perché dal 5 gennaio i vecchi azionisti potranno vendere fino a 303 milioni di azioni che prima erano bloccate. Possono farlo, ma non è detto che lo facciano.",
+  "perche": [
+    "Il lock-up è un periodo in cui chi aveva già le azioni prima della quotazione non può venderle. Anthropic è quotata al Nasdaq da circa sei settimane.",
+    "Dal 5 gennaio diventano vendibili fino a 303 milioni di azioni: ai prezzi di mercoledì 30 dicembre valgono circa 46 miliardi di dollari.",
+    "Non è l'ultimo sblocco: altre due tranche seguono il 19 gennaio e il 2 febbraio.",
+    "Il titolo ci arriva dopo una seduta difficile: il 31 dicembre, a mercato aperto, è sceso fino a quasi il 7%.",
+    "Sul calo pesa anche una scelta del CEO Dario Amodei: a gennaio sposterà più ricercatori di punta sulla sicurezza, anche se questo rallenterà lo sviluppo dei modelli.",
+    "Nonostante il calo, il titolo resta circa il 75% sopra il prezzo di quotazione di 83 dollari: molti vecchi azionisti potrebbero quindi avere un guadagno da incassare."
+  ],
+  "scenari": [
+    {
+      "titolo": "In molti decidono di vendere",
+      "testo": "Se tanti vecchi azionisti vendono negli stessi giorni, sul mercato arrivano molte azioni insieme. Più offerta può mettere pressione sul titolo."
+    },
+    {
+      "titolo": "Il mercato assorbe lo sblocco",
+      "testo": "Se vendono in pochi, o se ci sono abbastanza compratori, lo sblocco può passare senza grandi scossoni."
+    },
+    {
+      "titolo": "L'attenzione si sposta sulle date dopo",
+      "testo": "Anche passato il 5 gennaio, restano gli sblocchi del 19 gennaio e del 2 febbraio: il tema può tornare più volte."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "4 gennaio",
+      "cosa": "Wall Street riapre dopo la chiusura di Capodanno.",
+      "data": "2027-01-04"
+    },
+    {
+      "quando": "5 gennaio",
+      "cosa": "Diventano vendibili fino a 303 milioni di azioni Anthropic.",
+      "data": "2027-01-05"
+    },
+    {
+      "quando": "19 gennaio",
+      "cosa": "La tranche successiva dello sblocco.",
+      "data": "2027-01-19"
+    },
+    {
+      "quando": "2 febbraio",
+      "cosa": "Un'altra tranche dello sblocco.",
+      "data": "2027-02-02"
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "Trend and Ticker",
+      "titolo": "Anthropic lockup frees up to 303 million shares Jan 5",
+      "url": "https://trendandticker.com/news/technology/2026-12-31/anthropic-ant-lockup-303-million-shares-january-5",
+      "data": "2026-12-31"
+    },
+    {
+      "nome": "FX Leaders",
+      "titolo": "Anthropic Stock Ends 2026 Under Pressure Despite Bullish Analysts",
+      "url": "https://www.fxleaders.com/news/2026/12/31/anthropic-stock-ends-2026-under-pressure-despite-bullish-analysts-as-spacex-dispute-raises-questions/",
+      "data": "2026-12-31"
+    },
+    {
+      "nome": "Euronews",
+      "titolo": "Anthropic blocks attempted cyberattack following Google AI code theft",
+      "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+      "data": "2026-12-31"
+    }
+  ]
+}

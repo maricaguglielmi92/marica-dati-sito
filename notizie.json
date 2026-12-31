@@ -1,6 +1,41 @@
 {
-  "aggiornato": "2026-12-31T09:38:52Z",
+  "aggiornato": "2026-12-31T17:38:55Z",
   "notizie": [
+    {
+      "id": "2026-12-31T1708-treasury-5-percento",
+      "quando": "2026-12-31T17:08:00Z",
+      "titolo": "Vendite sui titoli di Stato americani nell'ultimo giorno dell'anno: il rendimento del decennale sale verso il 5,19%, il massimo da metà ottobre",
+      "soggetto": "Titoli di Stato USA (Treasury a 10 e 2 anni) · obbligazioni e tassi · Nasdaq 100 e S&P 500 · Stati Uniti, mercato globale",
+      "riassunto": "Nell'ultima seduta del 2026 sono accelerate le vendite sui titoli di Stato americani: secondo i dati di CNBC, alle 17:01 italiane il rendimento del Treasury a 10 anni era al 5,187%, contro il 5,056% di mercoledì. Se chiude sopra il 5,12%, sarà la chiusura di fine anno più alta dal 1999. Pesano il balzo del petrolio per l'Iran, il nuovo dazio sul rame e i verbali della Fed che indicano altri rialzi dei tassi nel 2027; il Nasdaq 100 è arrivato a perdere l'1,1% nei minimi di seduta.",
+      "perche": [
+        "Il rendimento del decennale è il prezzo del denaro per mutui, aziende e governo americano: se sale, tutto diventa più caro.",
+        "Rendimenti alti pesano soprattutto sui titoli tecnologici e sul Nasdaq, che valgono per gli utili futuri.",
+        "Il 2027 parte con tre pressioni insieme sull'inflazione: petrolio, dazi e una Fed pronta ad alzare ancora i tassi."
+      ],
+      "fonti": [
+        {
+          "nome": "CNBC – 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+        },
+        {
+          "nome": "Stocktitan – Stock Market Today Live, December 31, 2026 (aggiornamento delle 11:01 ET)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "nome": "Investing.com – U.S. 10-year yield heads for 1st year-end above 5% since 2001",
+          "url": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
+        },
+        {
+          "nome": "Kiosknews (da Seeking Alpha) – U.S. 10-year yield is on pace for third-largest Dec. 31 move ever",
+          "url": "https://kiosknews.app/article/0af9ed67f8598ab4"
+        },
+        {
+          "nome": "AP via Local10 – Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+          "url": "https://www.local10.com/business/2026/12/31/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+        }
+      ],
+      "tema": "fed"
+    },
     {
       "id": "2026-12-31T0908-hormuz-petrolio",
       "quando": "2026-12-31T09:08:00Z",

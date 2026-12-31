@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-30T22:39:22Z",
+  "aggiornato": "2026-12-31T02:38:54Z",
   "notizie": [
+    {
+      "id": "2026-12-31T0208-bitcoin-quantum",
+      "quando": "2026-12-31T02:08:00Z",
+      "titolo": "Bitcoin supera i 51.000 dollari, massimo dal crollo del 4 dicembre: gli sviluppatori si avvicinano a un accordo sulla difesa dai computer quantistici",
+      "soggetto": "Bitcoin (BTC), Ether (ETH) · criptovalute e asset digitali · mercato globale",
+      "riassunto": "Nella notte tra il 30 e il 31 dicembre Bitcoin è salito di circa il 6-7% in 24 ore e ha toccato circa 51.650 dollari, il livello più alto dal crollo del 4 dicembre, per poi ripiegare intorno ai 50.600. Il rialzo è partito dopo un aggiornamento di Waystone, una delle proposte per proteggere Bitcoin dai futuri computer quantistici, che elimina il principale punto di disaccordo con la proposta rivale Hashstone. La salita è stata amplificata dalla chiusura forzata delle posizioni ribassiste (short squeeze); per ora si tratta solo di una proposta, nulla è stato attivato sulla rete.",
+      "perche": [
+        "È il primo segnale concreto di risposta tecnica al timore che ha fatto crollare Bitcoin il 4 dicembre.",
+        "Il livello dei 51.000 dollari era il tetto dell'intervallo in cui Bitcoin si muoveva da dopo il crollo: superarlo è un test importante.",
+        "Arriva nell'ultimo giorno dell'anno, con Bitcoin ancora in calo di oltre il 40% nel 2026."
+      ],
+      "fonti": [
+        {
+          "nome": "Bitcoin Magazine – Waystone Compromise Moves Bitcoin Closer To Quantum Upgrade",
+          "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+        },
+        {
+          "nome": "Bitcoin Magazine – Bitcoin Price Roars Toward $50,000 In Late-Day Rally",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+        },
+        {
+          "nome": "CryptoTicker – Crypto news: Bitcoin tops $51,000 in a short squeeze",
+          "url": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+        },
+        {
+          "nome": "ZeroHedge – Bitcoin Soars Above $51,000 As Rival Developers Agree On A Quantum Fix",
+          "url": "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix"
+        },
+        {
+          "nome": "Cryptonews.net (da CoinDesk) – Bitcoin developers reportedly near rough consensus on quantum-safe upgrade",
+          "url": "https://cryptonews.net/news/bitcoin/33968519"
+        },
+        {
+          "nome": "The Company Chronicle – The Nightcap, December 30, 2026 (Bitcoin vicino a 50.650 $)",
+          "url": "https://thecompanychronicle.com/story/the-nightcap-december-30-2026"
+        }
+      ],
+      "tema": "crypto"
+    },
     {
       "id": "2026-12-30T2208-fermi-inversione",
       "quando": "2026-12-30T22:08:00Z",

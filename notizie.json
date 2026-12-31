@@ -1,6 +1,47 @@
 {
-  "aggiornato": "2026-12-31T17:38:55Z",
+  "aggiornato": "2026-12-31T19:39:20Z",
   "notizie": [
+    {
+      "id": "2026-12-31T1908-anthropic-sicurezza",
+      "quando": "2026-12-31T19:08:00Z",
+      "titolo": "Anthropic perde quasi il 7% a Wall Street nell'ultima seduta dell'anno: pesano la scelta di mettere la sicurezza davanti alla velocità e lo sblocco di 303 milioni di azioni il 5 gennaio",
+      "soggetto": "Anthropic (ANT, Nasdaq) · intelligenza artificiale e software · Alphabet (GOOGL, Nasdaq) · titoli di cybersecurity · Stati Uniti",
+      "riassunto": "Giovedì Anthropic, la società di Claude, è scesa in Borsa fino a quasi il 7%: secondo The Inference alle 19:24 italiane, a seduta in corso, perdeva il 6,88%. Il CEO Dario Amodei ha scritto che a gennaio sposterà più ricercatori di punta sulla sicurezza, anche se questo rallenterà lo sviluppo dei modelli. Pesa anche lo sblocco del lock-up: dal 5 gennaio i vecchi azionisti potranno vendere fino a 303 milioni di azioni, circa 46 miliardi di dollari ai prezzi di mercoledì.",
+      "perche": [
+        "È una delle società di intelligenza artificiale più grandi della Borsa americana: un calo del 7% vale oltre 100 miliardi di dollari di capitalizzazione.",
+        "Il CEO dice di voler dare priorità alla sicurezza anche a costo di rallentare i modelli: il mercato si chiede quanto costa in crescita.",
+        "Dal 5 gennaio fino a 303 milioni di azioni potranno essere vendute: è un test importante per il titolo."
+      ],
+      "fonti": [
+        {
+          "nome": "The Inference – Anthropic falls 6.8% after shifting top researchers to security",
+          "url": "https://theinference.org/article/anthropic-falls-6-8-after-ceo-amodei-puts-security-over-speed"
+        },
+        {
+          "nome": "Stocktitan – Stock Market Today Live, December 31, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "nome": "FX Leaders – Anthropic Stock Ends 2026 Under Pressure Despite Bullish Analysts",
+          "url": "https://www.fxleaders.com/news/2026/12/31/anthropic-stock-ends-2026-under-pressure-despite-bullish-analysts-as-spacex-dispute-raises-questions/"
+        },
+        {
+          "nome": "StreetInsider – Anthropic shares slip after Claude misuse and hacking reports",
+          "url": "https://www.streetinsider.com/Investing/Anthropic+shares+slip+after+Claude+misuse+and+hacking+reports/27529635.html"
+        },
+        {
+          "nome": "Euronews – Anthropic blocks attempted cyberattack following Google AI code theft",
+          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft"
+        },
+        {
+          "nome": "Trend and Ticker – Anthropic lockup frees up to 303 million shares Jan 5",
+          "url": "https://trendandticker.com/news/technology/2026-12-31/anthropic-ant-lockup-303-million-shares-january-5"
+        }
+      ],
+      "tema": "ai-chip",
+      "ticker": "ANT",
+      "logo": "anthropic"
+    },
     {
       "id": "2026-12-31T1708-treasury-5-percento",
       "quando": "2026-12-31T17:08:00Z",

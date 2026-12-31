@@ -1,0 +1,66 @@
+{
+  "id": "dazio-rame",
+  "notizia": "2026-12-31T0508-dazio-rame",
+  "titolo": "Il dazio USA sul rame: cosa cambia dal 1° gennaio e perché il prezzo è esploso",
+  "aggiornato": "2026-12-31T05:39:21Z",
+  "domanda": "Perché un dazio americano fa salire il prezzo del rame?",
+  "risposta": "Perché chi importa rame raffinato negli Stati Uniti dovrà pagare il 15% in più, e quindi il rame che si scambia in America diventa subito più caro di quello del resto del mondo.",
+  "perche": [
+    "Il proclama firmato da Trump introduce un dazio del 15% sulle importazioni di rame raffinato e leghe di rame dal 1° gennaio 2027. Dal 1° gennaio 2028 il dazio sale al 30%.",
+    "Fino a oggi il rame raffinato era escluso: i dazi del 50% introdotti nel 2025 colpivano i semilavorati.",
+    "Il mercato non se lo aspettava più: la differenza di prezzo tra il rame americano e quello di Londra si era quasi azzerata.",
+    "Secondo NDTV Profit, il future americano di marzo è salito di circa il 15%, a circa 6,34 dollari per libbra.",
+    "Secondo Bloomberg, a Londra il rame è arrivato a guadagnare fino all'8,1%, a 12.974,50 dollari a tonnellata, prima di ridurre il rialzo.",
+    "Il rame serve per reti elettriche, data center, auto elettriche e armi: per questo il dazio tocca molti settori."
+  ],
+  "scenari": [
+    {
+      "titolo": "Il dazio si allarga ad altri prodotti",
+      "testo": "Il Dipartimento del Commercio proporrà nelle prossime settimane di estendere il dazio ad altri prodotti derivati. In quel caso le aziende coinvolte sarebbero di più."
+    },
+    {
+      "titolo": "Il costo passa alle aziende che usano il rame",
+      "testo": "Chi costruisce reti elettriche, data center e auto elettriche negli Stati Uniti potrebbe pagare di più la materia prima. Potrebbe assorbire il costo oppure alzare i prezzi, e questo conta per l'inflazione."
+    },
+    {
+      "titolo": "La prima reazione si ridimensiona",
+      "testo": "A Londra il rame ha già ridotto una parte del rialzo iniziale. Con Wall Street chiusa per Capodanno, serve tempo per capire quanto il mercato consideri duraturo l'effetto del dazio."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "1° gennaio 2027",
+      "cosa": "Entra in vigore il dazio del 15%, con Wall Street chiusa per Capodanno.",
+      "data": "2027-01-01"
+    },
+    {
+      "quando": "Nelle prossime settimane",
+      "cosa": "La proposta del Dipartimento del Commercio per estendere il dazio ad altri prodotti derivati."
+    },
+    {
+      "quando": "1° gennaio 2028",
+      "cosa": "Il dazio sale dal 15% al 30%.",
+      "data": "2028-01-01"
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "Bloomberg",
+      "titolo": "US to Impose 15% Tariff on Refined Copper Imports in January",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "data": "2026-12-31"
+    },
+    {
+      "nome": "Bloomberg",
+      "titolo": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+      "url": "https://bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+      "data": "2026-12-31"
+    },
+    {
+      "nome": "Longbridge",
+      "titolo": "HK Stocks Close (Dec 31): Tariff News Ignites Copper Stocks",
+      "url": "https://longbridge.com/en/news/310141180",
+      "data": "2026-12-31"
+    }
+  ]
+}

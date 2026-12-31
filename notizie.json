@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-31T03:39:00Z",
+  "aggiornato": "2026-12-31T05:39:21Z",
   "notizie": [
+    {
+      "id": "2026-12-31T0508-dazio-rame",
+      "quando": "2026-12-31T05:08:00Z",
+      "titolo": "Trump mette un dazio del 15% sul rame raffinato dal 1° gennaio: il rame americano vola di circa il 15% in una notte",
+      "soggetto": "Rame (Comex, LME, Shanghai) · Freeport-McMoRan (FCX, NYSE), Southern Copper (SCCO, NYSE), CMOC (3993.HK), Zijin Mining (2899.HK) · materie prime e mining · Stati Uniti e Asia",
+      "riassunto": "Nella notte italiana la Casa Bianca ha pubblicato un proclama firmato da Trump: dal 1° gennaio 2027 chi importa rame raffinato e leghe di rame negli Stati Uniti paga un dazio del 15%, che salirà al 30% dal 1° gennaio 2028. La reazione è stata immediata: secondo NDTV Profit il future americano sul rame è salito di circa il 15%, mentre secondo Bloomberg a Londra il rame ha guadagnato fino all'8,1%, prima di ridurre il rialzo. A Hong Kong sono corsi i titoli minerari: CMOC ha chiuso a oltre +13% e Zijin Mining a quasi +7%.",
+      "perche": [
+        "Il rame è la materia prima di reti elettriche, data center, auto elettriche e armi: un dazio pesa su molti settori industriali americani.",
+        "Il mercato non se lo aspettava più: la differenza di prezzo tra rame americano e rame di Londra si era quasi azzerata, ora si riapre di colpo.",
+        "È un nuovo dazio deciso a fine anno mentre la Fed, nei verbali, già indica i dazi come una delle cause dell'inflazione alta."
+      ],
+      "fonti": [
+        {
+          "nome": "Investing.com (Reuters) – Trump signs proclamation imposing 15% import duty on refined copper from January 1",
+          "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+        },
+        {
+          "nome": "Bloomberg – US to Impose 15% Tariff on Refined Copper Imports in January",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+        },
+        {
+          "nome": "Bloomberg – Copper Spikes After US Announces Tariffs on Imports of the Metal",
+          "url": "https://bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal"
+        },
+        {
+          "nome": "TheReader.AI (da NDTV Profit) – Comex copper futures surge 15% after Trump tariff",
+          "url": "https://thereader.ai/news/market/trumps-tariff-jolt-mcx-copper-price-futures-jump-6-as-trump-sets-15-tariff-on-refined-imports-6b35d4f436fbad2a5b6cbc33"
+        },
+        {
+          "nome": "The Standard (Hong Kong) – Hang Seng ends final 2026 session, mining stocks surge",
+          "url": "https://www.thestandard.com.hk/finance/article/352763/Hang-Seng-ends-final-2026-session-down-10-points-mining-stocks-surge"
+        },
+        {
+          "nome": "Longbridge – HK Stocks Close (Dec 31): Tariff News Ignites Copper Stocks",
+          "url": "https://longbridge.com/en/news/310141180"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-31T0308-houthi-riyadh-petrolio",
       "quando": "2026-12-31T03:08:00Z",

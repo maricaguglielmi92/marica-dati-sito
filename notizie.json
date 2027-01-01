@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-01T19:39:02Z",
+ "aggiornato": "2027-01-01T23:39:21Z",
  "notizie": [
+  {
+   "id": "2027-01-01T2308-iran-raid",
+   "quando": "2027-01-01T23:08:00Z",
+   "titolo": "Stati Uniti e Israele tornano ad attaccare l'Iran: esplosioni a Teheran e in più di dieci città, è la prima grande offensiva americana da luglio",
+   "soggetto": "Petrolio (Brent, WTI), future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica · Stati Uniti, Israele, Iran",
+   "riassunto": "Nella tarda serata di venerdì 1° gennaio (ora italiana) Stati Uniti e Israele hanno colpito più obiettivi in Iran, secondo funzionari dei due Paesi sentiti da Axios. La tv di Stato iraniana ha segnalato esplosioni a Teheran e in molte altre città, tra cui Mashhad e Isfahan. Le Borse sono chiuse: i future americani riaprono nella notte tra domenica e lunedì.",
+   "perche": [
+    "È la ripresa della guerra vera e propria: il rischio più diretto è un nuovo balzo del petrolio e nuove tensioni sullo Stretto di Hormuz.",
+    "Con i mercati chiusi fino a lunedì, la reazione si accumula e può arrivare tutta insieme alla riapertura dei future.",
+    "La risposta dell'Iran deciderà se è un'operazione di pochi giorni o una nuova fase lunga del conflitto."
+   ],
+   "fonti": [
+    {
+     "nome": "Axios – U.S. and Israel launch major strikes against Iran",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+    },
+    {
+     "nome": "CNN – Live updates: explosions heard in Tehran and elsewhere",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "nome": "Times of Israel – Liveblog 1 gennaio 2027",
+     "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+    },
+    {
+     "nome": "Haaretz – Israel and U.S. launch strikes on Iran; sirens sound in central Israel",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article-live/israel-on-alert-for-possible-iran-strike-explosions-reported-in-iran/000001a2-d324-d607-a7ff-fb3d311a0000"
+    },
+    {
+     "nome": "LBC – Live: fresh strikes launched on Iran",
+     "url": "https://www.lbc.co.uk/article/iran-war-trump-tehran-explosion-5HjdqBy_2/"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-01T1908-iran-allerta",
    "quando": "2027-01-01T19:08:00Z",

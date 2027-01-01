@@ -1,6 +1,6 @@
 """Il radar di Trump: copia gli ultimi post di Donald Trump su Truth Social dall'archivio pubblico
 trumpstruth.org (feed RSS ufficiale) in radar-trump.json, tenendo le note già scritte
-(mercati, riassunto, impatto). Uso: python3 strumenti/radar_trump.py"""
+(mercati, riassunto, contesto, comporta, impatto, fonti). Uso: python3 strumenti/radar_trump.py"""
 import html, json, pathlib, re, urllib.request, datetime, email.utils
 import xml.etree.ElementTree as E
 
@@ -40,7 +40,7 @@ for it in root.find("channel").findall("item"):
         "media": "video" if "video" in media else ("immagine" if "image" in media else None),
         "rimosso": it.findtext("t:removed", namespaces=NS) == "true",
     }
-    for k in ("valutato", "mercati", "riassunto", "impatto"):
+    for k in ("valutato", "mercati", "riassunto", "contesto", "comporta", "impatto", "fonti"):
         if k in vecchi.get(pid, {}):
             p[k] = vecchi[pid][k]
     post.append(p)

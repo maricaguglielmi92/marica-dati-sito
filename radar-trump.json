@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T22:56:09Z",
+ "aggiornato": "2027-01-01T23:05:35Z",
  "fonte": "trumpstruth.org",
  "post": [
   {
@@ -167,10 +167,22 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Dopo una telefonata con Putin, Trump annuncia lo scambio di 1.404 prigionieri tra Russia e Ucraina prima di Capodanno e dice di avere la forte sensazione che Putin voglia la pace.",
+   "contesto": "A novembre, in colloqui ad Abu Dhabi mediati dagli USA, Russia e Ucraina hanno concordato scambi di prigionieri e alcune brevi tregue. Il 30 dicembre in Bielorussia è iniziata l'ultima parte dello scambio. Le due parti restano lontane sui punti chiave, come i territori.",
+   "comporta": "Ogni passo verso la pace in Ucraina è seguito dai mercati europei: riguarda il prezzo di gas e petrolio, le aziende della difesa e l'euro. Uno scambio di prigionieri però non è ancora un accordo di pace.",
    "impatto": [
     "Geopolitica",
     "Europa",
     "Petrolio"
+   ],
+   "fonti": [
+    {
+     "nome": "The National",
+     "url": "https://thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire"
+    },
+    {
+     "nome": "Gulf News",
+     "url": "https://gulfnews.com/uae/abu-dhabi-talks-lead-to-largest-russia-ukraine-prisoner-swap-since-start-of-war-1.500784929"
+    }
    ]
   },
   {
@@ -272,10 +284,22 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump dice che l'Iran vuole un accordo ma aspetta, contando sulle divisioni politiche negli USA. Secondo lui siamo «a un passo» dall'accordo e la guerra finirebbe subito.",
+   "contesto": "USA e Iran sono in guerra da circa dieci mesi. Nel corso dell'anno ci sono state più volte trattative e annunci di un accordo vicino, poi saltati. A dicembre il capo del nucleare iraniano ha detto che la Guida suprema non ha autorizzato trattative con gli USA.",
+   "comporta": "La guerra con l'Iran pesa sul petrolio, soprattutto per lo Stretto di Hormuz, da cui passa una grossa parte del greggio mondiale. Quest'anno il prezzo del petrolio è sceso più volte sugli annunci di trattative e risalito quando sono saltate.",
    "impatto": [
     "Iran",
     "Petrolio",
     "Geopolitica"
+   ],
+   "fonti": [
+    {
+     "nome": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/oil-slides-trump-delays-iran-strikes-signals-peace-talks"
+    },
+    {
+     "nome": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/mena/iran-continue-nuclear-activities-stronger-than-before"
+    }
    ]
   },
   {
@@ -289,9 +313,21 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump conferma che gli ultimi 1.400 prigionieri di guerra tra Russia e Ucraina verranno scambiati in Bielorussia il 30 e 31 dicembre.",
+   "contesto": "È l'ultima tranche dello scambio concordato ad Abu Dhabi a novembre: la prima parte, a metà dicembre, è stata lo scambio di prigionieri più grande della guerra. Insieme agli scambi erano state concordate tre brevi sospensioni dei combattimenti.",
+   "comporta": "Notizia più umanitaria che economica. Per i mercati conta se questi passi portano a trattative vere: una pace cambierebbe le prospettive per energia, difesa ed Europa.",
    "impatto": [
     "Geopolitica",
     "Europa"
+   ],
+   "fonti": [
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+    },
+    {
+     "nome": "The National",
+     "url": "https://thenationalnews.com/news/us/2026/12/29/russia-and-ukraine-will-swap-1400-prisoners-before-new-year-says-trump"
+    }
    ]
   },
   {
@@ -349,9 +385,21 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump difende l'attacco a Cuba, dice che negli USA è stato popolare e attacca Macron, che si era detto contrario.",
+   "contesto": "Il 28 dicembre gli USA hanno bombardato con caccia F-35 un cantiere navale nel porto dell'Avana, dove secondo la Casa Bianca si costruivano droni. Cuba ha rotto le relazioni diplomatiche con gli USA. I danni e il programma di droni non sono stati verificati in modo indipendente.",
+   "comporta": "Cuba ha un peso piccolo nell'economia mondiale, quindi l'effetto diretto sui mercati è limitato. Conta se la crisi si allarga, per esempio con tensioni con gli alleati europei (la Francia si è detta contraria all'attacco).",
    "impatto": [
     "Geopolitica",
     "Difesa"
+   ],
+   "fonti": [
+    {
+     "nome": "USNI News",
+     "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    }
    ]
   },
   {
@@ -387,10 +435,22 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump annuncia un attacco di precisione degli USA contro Cuba: distrutti un impianto militare e il cantiere navale del porto dell'Avana dove, dice, si costruivano droni d'attacco. Minaccia un attacco più forte se Cuba reagirà.",
+   "contesto": "È l'annuncio dell'attacco del 28 dicembre al porto dell'Avana. Arriva dopo la cattura di Maduro in Venezuela a gennaio, che ha tolto a Cuba una fonte importante di petrolio. Poche ore dopo Cuba ha rotto le relazioni diplomatiche con gli USA.",
+   "comporta": "Un'azione militare a sorpresa aumenta l'incertezza. I mercati guardano soprattutto se ci sono risposte o un allargamento del conflitto; in quel caso di solito si muovono petrolio, oro e titoli della difesa.",
    "impatto": [
     "Geopolitica",
     "Difesa",
     "Petrolio"
+   ],
+   "fonti": [
+    {
+     "nome": "USNI News",
+     "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say"
+    },
+    {
+     "nome": "South China Morning Post",
+     "url": "https://scmp.com/news/china/military/article/3379579/us-attack-cuba-what-where-and-why-it-was-carried-out"
+    }
    ]
   },
   {
@@ -525,9 +585,21 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump rilancia la notizia della Casa Bianca secondo cui le vendite delle feste hanno battuto i record.",
+   "contesto": "Secondo Mastercard SpendingPulse, dal 1° novembre al 20 dicembre le vendite al dettaglio negli USA (senza auto e benzina) sono salite del 5,7% rispetto a un anno prima: la crescita più forte dal 2022. Gli acquisti online +13,7%, l'elettronica +18,4%. Il dato non tiene conto dell'inflazione.",
+   "comporta": "Il consumatore americano vale circa due terzi dell'economia USA. Vendite forti sono una buona notizia per le aziende del commercio (es. Amazon, Walmart, Target), ma una parte della crescita è dovuta all'aumento dei prezzi.",
    "impatto": [
     "Consumi",
     "Retail"
+   ],
+   "fonti": [
+    {
+     "nome": "Mastercard",
+     "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+    },
+    {
+     "nome": "Anchorage Daily News (AP)",
+     "url": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/"
+    }
    ]
   },
   {
@@ -563,11 +635,23 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump dice che non firmerà la legge sui controlli all'export del 2026: secondo lui danneggia i rapporti con la Cina e salta un maxi ordine cinese di prodotti agricoli (soia, grano, mais, maiale). Aggiunge che esistono già leggi per proteggere i chip.",
+   "contesto": "La legge, approvata dal Congresso con voti di entrambi i partiti, rende più severi i limiti alla vendita di chip avanzati per l'AI verso Paesi come la Cina e spinge gli alleati a fare lo stesso. Trump non la firma ma non mette nemmeno il veto: in questo caso diventa legge comunque. La Cina ha già impegni in corso per comprare soia americana fino al 2028.",
+   "comporta": "Tocca due mondi. I produttori di chip (es. Nvidia, AMD) per le vendite in Cina. Gli agricoltori USA, perché la Cina in passato ha usato gli acquisti di soia come risposta nelle dispute commerciali. Da seguire eventuali reazioni di Pechino.",
    "impatto": [
     "Chip",
     "Cina",
     "Agricoli",
     "Dazi"
+   ],
+   "fonti": [
+    {
+     "nome": "Fox Business",
+     "url": "https://foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+    },
+    {
+     "nome": "investingLive",
+     "url": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/"
+    }
    ]
   },
   {
@@ -581,11 +665,23 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump attacca di nuovo la Fed: dice che gli interessi sul debito sono la prima spesa degli USA e che il Paese dovrebbe avere i tassi più bassi del mondo. Definisce la Fed «il nemico più grande e pericoloso» del Paese.",
+   "contesto": "Trump chiede da tempo tassi molto più bassi. Nel 2026 ha nominato Kevin Warsh presidente della Fed, ma la Fed guidata da Warsh non ha tagliato come lui voleva. La Svizzera, che cita nel post, ha il tasso ufficiale a zero. La prossima decisione della Fed è il 27 gennaio 2027.",
+   "comporta": "Gli attacchi del presidente alla banca centrale riaprono il tema dell'indipendenza della Fed. I mercati li seguono su dollaro, titoli di Stato (i rendimenti) e oro. Le decisioni sui tassi però le prende la Fed, non il presidente.",
    "impatto": [
     "Fed",
     "Tassi",
     "Dollaro",
     "Obbligazioni"
+   ],
+   "fonti": [
+    {
+     "nome": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/trump-fed-most-dangerous-enemy-snb-zero-rate"
+    },
+    {
+     "nome": "Fortune",
+     "url": "https://fortune.com/2026/09/17/stocks-rebound-warsh-fed-rate-hike-trump-furious/"
+    }
    ]
   },
   {
@@ -621,10 +717,22 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump commenta che l'Iran dice che la sua attività nucleare è «più forte di prima».",
+   "contesto": "Il 27 dicembre il capo dell'agenzia atomica iraniana, Mohammad Eslami, ha detto che l'Iran continuerà le attività nucleari «più forte di prima», dopo mesi di attacchi di USA e Israele ai suoi impianti. Ha anche escluso di spedire all'estero l'uranio arricchito.",
+   "comporta": "Il nucleare è il punto più difficile di qualsiasi accordo con l'Iran. Se le trattative si allontanano, il rischio sul petrolio resta alto. È un tema da seguire anche per oro e dollaro, che spesso salgono nei momenti di tensione.",
    "impatto": [
     "Iran",
     "Petrolio",
     "Geopolitica"
+   ],
+   "fonti": [
+    {
+     "nome": "Khaleej Times",
+     "url": "https://www.khaleejtimes.com/mena/iran-continue-nuclear-activities-stronger-than-before"
+    },
+    {
+     "nome": "Newsweek",
+     "url": "https://newsweek.com/trump-responds-as-iran-claims-nuclear-program-stronger-than-before-12878016"
+    }
    ]
   },
   {
@@ -715,9 +823,21 @@
    "valutato": true,
    "mercati": true,
    "riassunto": "Trump rilancia un articolo CNBC sul caso Lisa Cook, la governatrice della Fed, e sul presidente della Fed Warsh.",
+   "contesto": "Trump ha cercato di licenziare Lisa Cook, governatrice della Fed nominata da Biden, accusandola di frode sui mutui (accusa che lei respinge). A giugno 2026 la Corte Suprema, 5 voti a 4, ha deciso che Cook resta al suo posto mentre la causa va avanti, senza chiarire se il presidente possa licenziare un governatore.",
+   "comporta": "È il caso simbolo sull'indipendenza della Fed: se il presidente potesse rimuovere i governatori, avrebbe più potere sui tassi. È un tema che i mercati guardano per dollaro e titoli di Stato.",
    "impatto": [
     "Fed",
     "Tassi"
+   ],
+   "fonti": [
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2026/06/29/trump-supreme-court-fed-lisa-cook"
+    },
+    {
+     "nome": "NPR",
+     "url": "https://npr.org/2026/06/29/nx-s1-5557955/supreme-court-fed-lisa-cook"
+    }
    ]
   }
  ]

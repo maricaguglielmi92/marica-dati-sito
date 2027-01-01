@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2026-12-31T19:39:20Z",
+  "aggiornato": "2027-01-01T00:38:59Z",
   "notizie": [
+    {
+      "id": "2027-01-01T0008-dazi-auto-canada",
+      "quando": "2027-01-01T00:08:00Z",
+      "titolo": "Trump alza al 35% i dazi su auto e componenti dal Canada: Carney risponde che Ottawa è pronta a reagire",
+      "soggetto": "Settore auto: Toyota (TM, NYSE/Tokyo), Honda (HMC, NYSE/Tokyo), Stellantis (STLA, NYSE), Ford (F, NYSE), General Motors (GM, NYSE) · automotive e componentistica · Stati Uniti, Canada, Giappone",
+      "riassunto": "Giovedì Trump ha firmato una proclamazione che porta dal 25% al 35% il dazio sulle auto importate dal Canada e fissa al 35% anche quello sui principali componenti; per i prodotti in regola con l'accordo USMCA si paga solo sulla parte di valore non americana. Entrerà in vigore entro una settimana dalla pubblicazione di un avviso del Dipartimento del Commercio, non ancora uscito giovedì sera. Il premier canadese Mark Carney definisce i dazi ingiustificati e dice che il Canada non esiterà a rispondere se verranno applicati.",
+      "perche": [
+        "Le filiere auto di Stati Uniti e Canada sono integrate: il dazio pesa anche sulle auto assemblate negli USA con componenti canadesi, quindi sui prezzi per i consumatori.",
+        "Sono esposte anche società asiatiche come Toyota e Honda, che in Canada producono modelli molto venduti negli Stati Uniti.",
+        "Se Ottawa risponde con nuovi contro-dazi, la guerra commerciale in Nord America si allarga proprio mentre petrolio e tassi spingono già l'inflazione."
+      ],
+      "fonti": [
+        {
+          "nome": "CBS News – Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+        },
+        {
+          "nome": "NBC News – Trump to slap 35% tariff on Canadian cars and auto parts",
+          "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286"
+        },
+        {
+          "nome": "Bloomberg – Trump Plans 35% Tariff on Canadian Vehicles and Parts",
+          "url": "https://bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts"
+        },
+        {
+          "nome": "Fox Business – Trump hikes tariffs on Canadian cars and auto parts to 35% as Carney hits back",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+        },
+        {
+          "nome": "Washington Times – Trump boosts tariff on autos from Canada to 35% from 25%",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-boosts-tariff-autos-canada-35-25-latest-protectionist-move/"
+        },
+        {
+          "nome": "Stocktitan – Stock Market Today Live, December 31, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ],
+      "tema": "dazi-geopolitica"
+    },
     {
       "id": "2026-12-31T1908-anthropic-sicurezza",
       "quando": "2026-12-31T19:08:00Z",

@@ -1,6 +1,37 @@
 {
-  "aggiornato": "2027-01-01T00:38:59Z",
+  "aggiornato": "2027-01-01T01:38:55Z",
   "notizie": [
+    {
+      "id": "2027-01-01T0108-export-corea-chip",
+      "quando": "2027-01-01T01:08:00Z",
+      "titolo": "Corea del Sud, export record nel 2026: quasi 1.200 miliardi di dollari grazie ai chip per l'intelligenza artificiale",
+      "soggetto": "Samsung Electronics (005930, Borsa di Seul), SK Hynix (000660, Borsa di Seul), Micron (MU, Nasdaq) · semiconduttori e memorie · Corea del Sud, Stati Uniti",
+      "riassunto": "Nel 2026 le esportazioni della Corea del Sud sono salite del 68,2% a circa 1.193 miliardi di dollari, un record, secondo i dati preliminari del ministero del Commercio. I semiconduttori sono triplicati a 534,2 miliardi, circa il 45% del totale, spinti dalla domanda di memorie per i data center dell'intelligenza artificiale. Anche dicembre è da record: export a 141,3 miliardi, più del doppio di un anno prima.",
+      "perche": [
+        "La Corea è il termometro dei chip per l'AI: questi numeri dicono che la domanda di memorie non ha rallentato a fine anno.",
+        "Samsung e SK Hynix sono fornitori chiave dei data center americani: il dato conta anche per Micron e per i titoli dei semiconduttori a Wall Street.",
+        "Quasi metà dell'export coreano dipende da un solo prodotto: se il ciclo dei chip gira, l'economia coreana è molto esposta."
+      ],
+      "fonti": [
+        {
+          "nome": "Seoul Economic Daily – Korea's 2026 Exports Hit Record $1.19 Trillion on Chip Boom",
+          "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+        },
+        {
+          "nome": "Seoul Economic Daily – Korea's 2026 Exports Hit $1.19 Trillion, Ranking 4th in World",
+          "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-reach-11931-trillion-seen-ranking-4th"
+        },
+        {
+          "nome": "AJP – Chip boom drives Korea's exports to record $1.19 trillion",
+          "url": "https://www.ajupress.com/view/20270101094709051"
+        },
+        {
+          "nome": "AJP – Korea's 2026 exports surge 68% to record $1.19 trillion",
+          "url": "https://www.ajupress.com/view/20270101091436020"
+        }
+      ],
+      "tema": "corea-taiwan"
+    },
     {
       "id": "2027-01-01T0008-dazi-auto-canada",
       "quando": "2027-01-01T00:08:00Z",

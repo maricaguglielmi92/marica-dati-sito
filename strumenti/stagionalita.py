@@ -1,13 +1,17 @@
-"""Calcola la stagionalità mensile degli indici USA dai dati ufficiali FRED (Federal Reserve Bank of St. Louis).
+"""Calcola la stagionalità mensile di indici e mercati dai dati ufficiali FRED (Federal Reserve Bank of St. Louis).
 Uso: python3 strumenti/stagionalita.py  -> scrive stagionalita.json nella cartella principale."""
 import csv, io, json, statistics, urllib.request, datetime, pathlib
 
 INDICI = [
-    ("nasdaq", "Nasdaq Composite", "NASDAQCOM"),
-    ("nasdaq100", "Nasdaq 100", "NASDAQ100"),
-    ("sp500", "S&P 500", "SP500"),
-    ("dow", "Dow Jones", "DJIA"),
-    ("nikkei", "Nikkei 225 (Giappone)", "NIKKEI225"),
+    ("nasdaq100", "Nasdaq 100", "NASDAQ100", "indici"),
+    ("sp500", "S&P 500", "SP500", "indici"),
+    ("dow", "Dow Jones", "DJIA", "indici"),
+    ("nikkei", "Nikkei 225", "NIKKEI225", "indici"),
+    ("vix", "VIX", "VIXCLS", "altri"),
+    ("petrolio", "Petrolio WTI", "DCOILWTICO", "altri"),
+    ("eurusd", "Euro/Dollaro", "DEXUSEU", "altri"),
+    ("bitcoin", "Bitcoin", "CBBTCUSD", "altri"),
+    ("dollaro", "Dollaro USA", "DTWEXBGS", "altri"),
 ]
 
 def scarica(serie):
@@ -44,7 +48,7 @@ def calcola(righe):
 
 out = {"aggiornato": datetime.date.today().isoformat(),
        "fonte": "FRED, Federal Reserve Bank of St. Louis", "indici": []}
-for id_, nome, serie in INDICI:
-    out["indici"].append({"id": id_, "nome": nome, "serie": serie, **calcola(scarica(serie))})
+for id_, nome, serie, gruppo in INDICI:
+    out["indici"].append({"id": id_, "nome": nome, "serie": serie, "gruppo": gruppo, **calcola(scarica(serie))})
 pathlib.Path(__file__).resolve().parent.parent.joinpath("stagionalita.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
 print("ok", [(i["nome"], i["da"], i["a"]) for i in out["indici"]])

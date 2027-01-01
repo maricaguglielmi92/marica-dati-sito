@@ -1,6 +1,45 @@
 {
-  "aggiornato": "2027-01-01T01:38:55Z",
+  "aggiornato": "2027-01-01T10:39:16Z",
   "notizie": [
+    {
+      "id": "2027-01-01T1008-cina-auto-contromisure",
+      "quando": "2027-01-01T10:08:00Z",
+      "titolo": "La Cina promette contromisure contro il divieto americano sulle auto cinesi fino al 2042, mentre BYD chiude il 2026 ferma a 4,6 milioni di vendite",
+      "soggetto": "BYD (1211, Borsa di Hong Kong; BYDDY, OTC USA), Geely, costruttori auto cinesi · Ford (F, NYSE), GM (GM, NYSE), Tesla (TSLA, Nasdaq) · automotive e veicoli elettrici · Cina, Stati Uniti",
+      "riassunto": "Il ministero del Commercio cinese ha annunciato «contromisure risolute» contro la legge, firmata da Trump mercoledì, che vieta negli Stati Uniti la vendita di veicoli legati alla Cina almeno fino al 2042. Pechino la definisce protezionismo contrario alle regole del WTO, ma non ha ancora detto quali misure prenderà. Lo stesso giorno BYD ha comunicato le vendite 2026: circa 4,6 milioni di veicoli, praticamente come nel 2025 e sotto l'obiettivo iniziale di 5 milioni.",
+      "perche": [
+        "È la prima risposta ufficiale di Pechino a una delle leggi più dure contro l'industria cinese: apre un nuovo fronte nella guerra commerciale proprio all'inizio del 2027.",
+        "La leva più temuta sono le terre rare: una stretta cinese colpirebbe auto elettriche e chip americani.",
+        "BYD, il primo produttore di auto elettriche al mondo, si ferma: senza il mercato americano e con la Cina in calo, la crescita dipende tutta dall'estero."
+      ],
+      "fonti": [
+        {
+          "nome": "Free Malaysia Today (AFP) – Beijing vows 'countermeasures' after US bans Chinese car sales",
+          "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/beijing-vows-countermeasures-after-us-bans-chinese-car-sales"
+        },
+        {
+          "nome": "Gulf News – Beijing Promises Retaliation After US Implements 15-Year Ban on Chinese Cars",
+          "url": "https://gulfnews.com/world/americas/beijing-vows-countermeasures-after-us-bans-chinese-car-sales-1.500802219"
+        },
+        {
+          "nome": "TRT World – China vows retaliation after Trump bans Chinese car sales in US",
+          "url": "https://www.trtworld.com/article/cad098015628"
+        },
+        {
+          "nome": "CnEVPost – BYD sells 483,860 NEVs in December, full-year 2026 sales flat",
+          "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+        },
+        {
+          "nome": "Eletric-vehicles.com – BYD 2026 Sales Stall at 4.6 Million as China Slump Erases Overseas Surge",
+          "url": "https://eletric-vehicles.com/byd/byd-misses-5-million-sales-guidance-as-china-slump-erases-overseas-surge/"
+        },
+        {
+          "nome": "FX Broker Trust – China Vows to Counter US Chip Act as Rare Earth Test Nears",
+          "url": "https://www.fxbrokertrust.com/insights/china-vows-to-counter-us-chip-act-as-rare-earth-test-nears"
+        }
+      ],
+      "tema": "auto"
+    },
     {
       "id": "2027-01-01T0108-export-corea-chip",
       "quando": "2027-01-01T01:08:00Z",

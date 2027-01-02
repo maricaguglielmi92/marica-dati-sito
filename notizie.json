@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T09:39:01Z",
+ "aggiornato": "2027-01-02T10:39:04Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1008-qatar-porti",
+   "quando": "2027-01-02T10:08:00Z",
+   "titolo": "QatarEnergy sospende tutte le operazioni nei porti di Ras Laffan e Mesaieed e ordina a petroliere e metaniere di uscire subito",
+   "soggetto": "QatarEnergy (statale, non quotata), gas naturale liquefatto (GNL), petrolio (Brent, WTI), trasporto marittimo, titoli energia e utility, future su S&P 500 e Nasdaq · geopolitica · Qatar, Iran, Stati Uniti, Paesi del Golfo",
+   "riassunto": "QatarEnergy, la compagnia energetica statale del Qatar, ha sospeso fino a nuovo avviso tutte le operazioni nei porti di Ras Laffan e Mesaieed e ha chiesto a tutte le navi di lasciarli subito, citando una «minaccia diretta ai porti della regione». Ras Laffan è il principale hub mondiale di esportazione di gas liquefatto: secondo Reuters il Qatar forniva circa il 20% del totale mondiale. Le Borse sono chiuse e i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Dopo il petrolio, la crisi colpisce direttamente il gas: Ras Laffan è il cuore dell'export mondiale di gas liquefatto.",
+    "È la prima grande compagnia del Golfo a fermare i propri porti per la minaccia iraniana: altri potrebbero seguire.",
+    "Alla riapertura di lunedì gas, petrolio e titoli dell'energia sono i settori più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "Doha News – QatarEnergy suspends all port operations amid renewed U.S.-Israel war on Iran",
+     "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
+    },
+    {
+     "nome": "Türkiye Today – QatarEnergy halts Ras Laffan, Mesaieed ports, orders all vessels out",
+     "url": "https://www.turkiyetoday.com/region/qatarenergy-halts-ras-laffan-mesaieed-ports-orders-all-vessels-out-3235738"
+    },
+    {
+     "nome": "Gulf News – Middle East war live",
+     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+    },
+    {
+     "nome": "Iran International – Live blog",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "nome": "CNN – New US-Israeli attacks target Iran's top leaders: live updates",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    }
+   ],
+   "tema": "petrolio"
+  },
   {
    "id": "2027-01-02T0908-hormuz-scorte",
    "quando": "2027-01-02T09:08:00Z",

@@ -1,6 +1,45 @@
 {
- "aggiornato": "2027-01-02T01:39:11Z",
+ "aggiornato": "2027-01-02T03:39:06Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0308-golfo-moab",
+   "quando": "2027-01-02T03:08:00Z",
+   "titolo": "La guerra con l'Iran arriva nel Golfo: missili verso Arabia Saudita, Kuwait ed Emirati, e gli USA sganciano la «madre di tutte le bombe» su un'isola dei Pasdaran",
+   "soggetto": "Petrolio (Brent, WTI), Stretto di Hormuz, future su S&P 500 e Nasdaq, titoli energia, difesa e compagnie aeree · geopolitica · Stati Uniti, Iran, Arabia Saudita, Kuwait, Emirati Arabi Uniti",
+   "riassunto": "L'Arabia Saudita dice di aver intercettato cinque missili balistici lanciati dall'Iran verso la zona di Al-Kharj, dove c'è una base che ospita militari americani; anche Kuwait ed Emirati hanno attivato le difese aeree. Il comando americano CENTCOM ha confermato di aver sganciato una bomba MOAB, una delle armi non nucleari più potenti degli USA, su un'isola iraniana usata, secondo CENTCOM, per minacciare le navi dirette a Hormuz. Per ora non risultano colpiti impianti petroliferi del Golfo; le Borse sono chiuse e i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Il conflitto non è più solo tra Iran, Israele e USA: ora coinvolge direttamente Arabia Saudita, Kuwait ed Emirati, cioè grandi produttori di petrolio.",
+    "La bomba sull'isola dei Pasdaran mostra che Hormuz, da cui passa circa un quinto del petrolio mondiale, è al centro dell'operazione.",
+    "Con i mercati chiusi fino a lunedì, il rischio su petrolio e future si accumula fino alla riapertura."
+   ],
+   "fonti": [
+    {
+     "nome": "Middle East Eye – Saudi defence ministry says five missiles launched from Iran intercepted",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted"
+    },
+    {
+     "nome": "Arab News – Saudi Arabia, UAE and Kuwait deal with missile threats after US, Israel attack Iran",
+     "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543"
+    },
+    {
+     "nome": "Gulf News – Iran fires missiles at Saudi Arabia, Kuwait and Israel as UAE issues alerts",
+     "url": "https://gulfnews.com/world/gulf/iran-fires-missiles-at-saudi-arabia-kuwait-and-israel-as-uae-issues-alerts-1.500802968"
+    },
+    {
+     "nome": "CNN – New US-Israeli attacks target Iran's top leaders: live updates",
+     "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "nome": "Washington Examiner – 'Mother of All Bombs' used on Iran for first time",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4849940/us-mother-of-all-bombs-moab-iran-first-time/"
+    },
+    {
+     "nome": "CBS News – U.S., Israel launch renewed airstrikes on Iran",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T0108-khamenei-mashhad",
    "quando": "2027-01-02T01:08:00Z",

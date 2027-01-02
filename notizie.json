@@ -1,6 +1,37 @@
 {
- "aggiornato": "2027-01-02T04:38:55Z",
+ "aggiornato": "2027-01-02T06:39:09Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0608-divieto-petroliere",
+   "quando": "2027-01-02T06:08:00Z",
+   "titolo": "I Pasdaran vietano alle petroliere di attraccare nei terminal del Golfo Persico e del Golfo di Oman da oggi alle 14:30 ora italiana: «chi viola il divieto è un bersaglio legittimo»",
+   "soggetto": "Petrolio (Brent, WTI), terminal petroliferi del Golfo, Stretto di Hormuz, future su S&P 500 e Nasdaq, titoli energia, trasporto marittimo e compagnie aeree · geopolitica · Iran, Stati Uniti, Israele, Paesi del Golfo",
+   "riassunto": "I Pasdaran hanno annunciato che dalle 17 di oggi a Teheran (le 14:30 in Italia) le petroliere non potranno più attraccare ai terminal del Golfo Persico e del Golfo di Oman: chi non rispetta il divieto sarà considerato un obiettivo militare. L'Iran la presenta come risposta ai nuovi raid americani e israeliani; per ora non risultano attacchi a terminal né reazioni ufficiali dei Paesi del Golfo o degli Stati Uniti al divieto. Le Borse sono chiuse e i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Finora il rischio era sulle rotte di Hormuz: ora l'Iran minaccia direttamente i terminal dove si carica il petrolio, in tutto il Golfo.",
+    "Includendo il Golfo di Oman, la minaccia tocca anche i porti fuori da Hormuz che servono proprio ad aggirare lo Stretto.",
+    "Il divieto scatta a mercati chiusi: lunedì si vedrà se le petroliere si sono davvero fermate."
+   ],
+   "fonti": [
+    {
+     "nome": "France 24 – Live: Iran's Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals",
+     "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+    },
+    {
+     "nome": "CNN – Iran says it will target any tanker docking in Persian, Oman Gulfs as of 5 p.m. Saturday",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "nome": "Iran International – IRGC announces ban on oil tanker docking in Persian Gulf and Gulf of Oman",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "nome": "Business Today – IRGC bans oil tankers from docking at Persian Gulf, Gulf of Oman",
+     "url": "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02"
+    }
+   ],
+   "tema": "petrolio"
+  },
   {
    "id": "2027-01-02T0408-trump-khamenei",
    "quando": "2027-01-02T04:08:00Z",

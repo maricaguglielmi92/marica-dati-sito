@@ -2,16 +2,17 @@
   "id": "divieto-petroliere-golfo",
   "notizia": "2027-01-02T0608-divieto-petroliere",
   "titolo": "Il divieto dell'Iran alle petroliere nel Golfo: cosa vuol dire",
-  "aggiornato": "2027-01-02T06:39:09Z",
+  "aggiornato": "2027-01-02T09:39:01Z",
   "domanda": "L'Iran può davvero fermare le petroliere in tutto il Golfo?",
-  "risposta": "Per ora è un annuncio: non si sa ancora se verrà applicato. Ma la minaccia riguarda i terminal dove si carica il petrolio, non più solo le rotte delle navi.",
+  "risposta": "Non si sa ancora se il divieto verrà applicato. Ma la minaccia riguarda i terminal dove si carica il petrolio, e secondo Bloomberg gli Stati Uniti hanno sospeso la protezione alle navi nello Stretto di Hormuz.",
   "perche": [
     "I Pasdaran, le Guardie della Rivoluzione iraniane, hanno detto che dalle 17 del 2 gennaio, ora di Teheran (le 14:30 in Italia), le petroliere non potranno attraccare ai terminal del Golfo Persico e del Golfo di Oman.",
     "Secondo il comunicato, ogni terminal che non rispetta il divieto sarà considerato un obiettivo militare legittimo.",
     "L'Iran la presenta come risposta ai nuovi raid americani e israeliani.",
     "Dallo Stretto di Hormuz passa circa un quinto del petrolio mondiale.",
     "Il Golfo di Oman è fuori dallo Stretto: i suoi porti sono usati come via alternativa per esportare il petrolio del Golfo. Il divieto riguarda anche quelli.",
-    "La mattina del 2 gennaio non risultavano attacchi a terminal, né reazioni ufficiali al divieto dei Paesi del Golfo o degli Stati Uniti."
+    "Secondo Bloomberg, ripreso da Reuters, la mattina del 2 gennaio l'esercito americano ha sospeso il supporto di sicurezza alle navi a Hormuz e ha sconsigliato il transito. Il Pentagono non ha commentato.",
+    "Due fonti citate da Reuters dicono che il porto di Sohar, in Oman, ha chiesto alle navi di spostarsi in acque internazionali. Sohar è fuori dallo Stretto ed è usato per aggirarlo."
   ],
   "scenari": [
     {
@@ -35,7 +36,7 @@
     },
     {
       "quando": "Dal 2 gennaio",
-      "cosa": "Se le petroliere continuano ad attraccare, e le risposte dei Paesi del Golfo e degli Stati Uniti."
+      "cosa": "Se le petroliere continuano ad attraccare, e se gli Stati Uniti riprendono la protezione alle navi: non hanno indicato una data."
     },
     {
       "quando": "Notte tra domenica 3 e lunedì 4 gennaio",
@@ -65,6 +66,18 @@
       "nome": "Business Today",
       "titolo": "IRGC bans oil tankers from docking at Persian Gulf, Gulf of Oman",
       "url": "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Reuters via Yahoo",
+      "titolo": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "url": "https://www.yahoo.com/news/articles/us-military-suspends-hormuz-transit-082128333.html",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Times of Israel",
+      "titolo": "Oman's Sohar port tells ships to move to international waters",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
       "data": "2027-01-02"
     },
     {

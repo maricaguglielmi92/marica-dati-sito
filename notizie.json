@@ -1,6 +1,45 @@
 {
- "aggiornato": "2027-01-02T00:39:07Z",
+ "aggiornato": "2027-01-02T01:39:11Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0108-khamenei-mashhad",
+   "quando": "2027-01-02T01:08:00Z",
+   "titolo": "Israele avrebbe tentato di uccidere la Guida suprema iraniana Mojtaba Khamenei; i Pasdaran lanciano missili e droni contro Israele e le basi USA nel Golfo",
+   "soggetto": "Petrolio (Brent, WTI), future su S&P 500 e Nasdaq, oro, titoli energia e difesa · geopolitica · Stati Uniti, Israele, Iran, Paesi del Golfo",
+   "riassunto": "Secondo Axios, New York Times, CNN e Jerusalem Post, un raid israeliano ha colpito a Mashhad un bunker dove si sarebbe trovato Mojtaba Khamenei, la Guida suprema dell'Iran: le sue condizioni non sono note e non ci sono conferme ufficiali. I Pasdaran hanno annunciato una risposta con missili e droni contro Israele e obiettivi americani; la tv di Stato iraniana parla di lanci contro basi USA nel Golfo, per ora senza conferme americane. Le Borse sono chiuse: i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Colpire la Guida suprema cambia la scala del conflitto: se la notizia venisse confermata, la risposta iraniana potrebbe essere molto più dura.",
+    "Se l'Iran colpisse davvero basi USA e impianti petroliferi nel Golfo, il rischio sul petrolio diventerebbe concreto, non solo teorico.",
+    "Con i mercati chiusi fino a lunedì, tutto questo si scarica sulla riapertura dei future."
+   ],
+   "fonti": [
+    {
+     "nome": "Times of Israel – Israeli strike on Mashhad reported to be bid to assassinate Mojtaba Khamenei",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
+    },
+    {
+     "nome": "Yahoo News UK – Israel tried to kill Iran's supreme leader in major new wave of strikes",
+     "url": "https://uk.news.yahoo.com/israel-tried-kill-iran-supreme-004555017.html"
+    },
+    {
+     "nome": "Iran International – Tehran launches retaliatory strikes after US-Israeli attacks",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "nome": "NBC News – Live updates: U.S. and Israel launch major new attack on Iran",
+     "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+    },
+    {
+     "nome": "Seoul Economic Daily – Iran fires missiles at U.S. bases in Middle East, state TV says",
+     "url": "https://en.sedaily.com/world/2027/01/02/iranian-forces-attacking-targets-state-tv-says"
+    },
+    {
+     "nome": "IntelliNews – Iran expected to target Gulf oil facilities after US strikes",
+     "url": "https://www.intellinews.com/iran-expected-to-target-gulf-oil-facilities-after-us-strikes/"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T0008-iran-risposta",
    "quando": "2027-01-02T00:08:00Z",

@@ -1,6 +1,45 @@
 {
- "aggiornato": "2027-01-02T17:39:03Z",
+ "aggiornato": "2027-01-02T18:39:33Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1808-khamenei",
+   "quando": "2027-01-02T18:08:00Z",
+   "titolo": "Trump: «La Guida Suprema iraniana Mojtaba Khamenei è morta». Teheran smentisce, e i Pasdaran dicono di aver colpito otto navi tra petroliere e gasiere",
+   "soggetto": "Petrolio (Brent, WTI), gas naturale liquefatto, oro, future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica ed energia · Iran, Stati Uniti, Israele, Golfo",
+   "riassunto": "Trump ha scritto su Truth Social che la Guida Suprema dell'Iran, Mojtaba Khamenei, è stata uccisa nei nuovi raid insieme a diversi alti generali. Teheran nega, ma senza prove che sia vivo, e non ci sono conferme indipendenti. Intanto i Pasdaran dicono di aver colpito otto navi, sei petroliere e due gasiere, nel Golfo e nel Golfo di Oman: anche questa è una rivendicazione non verificata.",
+   "perche": [
+    "Se confermata, sarebbe la seconda Guida Suprema uccisa in meno di un anno: il vertice del potere iraniano resterebbe senza guida.",
+    "La risposta rivendicata dai Pasdaran è sul mare: navi di petrolio e gas prese di mira vicino ai terminal del Golfo.",
+    "Alla riapertura dei mercati petrolio, oro e indici possono muoversi in modo violento, tra paura di escalation e speranza di una fine della guerra."
+   ],
+   "fonti": [
+    {
+     "nome": "CBS News – Trump says Iranian Supreme Leader Mojtaba Khamenei is dead as Tehran strikes Gulf neighbors",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "nome": "Times of Israel – Eisenkot and Trump say Mojtaba Khamenei is dead",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "nome": "Yahoo News – Trump says strikes killed Iran's supreme leader; Tehran denies it",
+     "url": "https://www.yahoo.com/news/world/live/iran-supreme-leader-khamenei-strikes-latest-updates-161646010.html"
+    },
+    {
+     "nome": "Israel National News – Tehran denies Khamenei's death but offers no proof of life",
+     "url": "https://israelnationalnews.com/news/440223"
+    },
+    {
+     "nome": "Iran International – IRGC says it targeted eight vessels after deadline",
+     "url": "https://www.iranintl.com/en/202701022756"
+    },
+    {
+     "nome": "Business Recorder (Reuters) – IRGC says eight oil and gas tankers targeted",
+     "url": "https://www.brecorder.com/news/40456484/irans-revolutionary-guards-say-eight-oil-and-gas-tankers-targeted-in-gulf-and-sea-of-oman"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T1708-ras-tanura",
    "quando": "2027-01-02T17:08:00Z",

@@ -2,17 +2,17 @@
   "id": "divieto-petroliere-golfo",
   "notizia": "2027-01-02T0608-divieto-petroliere",
   "titolo": "Il divieto dell'Iran alle petroliere nel Golfo: cosa vuol dire",
-  "aggiornato": "2027-01-02T09:39:01Z",
+  "aggiornato": "2027-01-02T10:39:23Z",
   "domanda": "L'Iran può davvero fermare le petroliere in tutto il Golfo?",
-  "risposta": "Non si sa ancora se il divieto verrà applicato. Ma la minaccia riguarda i terminal dove si carica il petrolio, e secondo Bloomberg gli Stati Uniti hanno sospeso la protezione alle navi nello Stretto di Hormuz.",
+  "risposta": "Non si sa ancora se il divieto verrà applicato. Ma la minaccia ha già effetti: il Qatar ha fermato due porti e, secondo Bloomberg, gli Stati Uniti hanno sospeso la protezione alle navi nello Stretto di Hormuz.",
   "perche": [
     "I Pasdaran, le Guardie della Rivoluzione iraniane, hanno detto che dalle 17 del 2 gennaio, ora di Teheran (le 14:30 in Italia), le petroliere non potranno attraccare ai terminal del Golfo Persico e del Golfo di Oman.",
-    "Secondo il comunicato, ogni terminal che non rispetta il divieto sarà considerato un obiettivo militare legittimo.",
-    "L'Iran la presenta come risposta ai nuovi raid americani e israeliani.",
+    "Secondo il comunicato, ogni terminal che non rispetta il divieto sarà considerato un obiettivo militare legittimo. L'Iran la presenta come risposta ai nuovi raid americani e israeliani.",
     "Dallo Stretto di Hormuz passa circa un quinto del petrolio mondiale.",
     "Il Golfo di Oman è fuori dallo Stretto: i suoi porti sono usati come via alternativa per esportare il petrolio del Golfo. Il divieto riguarda anche quelli.",
     "Secondo Bloomberg, ripreso da Reuters, la mattina del 2 gennaio l'esercito americano ha sospeso il supporto di sicurezza alle navi a Hormuz e ha sconsigliato il transito. Il Pentagono non ha commentato.",
-    "Due fonti citate da Reuters dicono che il porto di Sohar, in Oman, ha chiesto alle navi di spostarsi in acque internazionali. Sohar è fuori dallo Stretto ed è usato per aggirarlo."
+    "Due fonti citate da Reuters dicono che il porto di Sohar, in Oman, ha chiesto alle navi di spostarsi in acque internazionali. Sohar è fuori dallo Stretto ed è usato per aggirarlo.",
+    "QatarEnergy, la compagnia statale del Qatar, ha sospeso fino a nuovo avviso le operazioni nei porti di Ras Laffan e Mesaieed e ha chiesto a tutte le navi di uscire. Ras Laffan è il principale hub mondiale di esportazione di gas liquefatto."
   ],
   "scenari": [
     {
@@ -37,6 +37,10 @@
     {
       "quando": "Dal 2 gennaio",
       "cosa": "Se le petroliere continuano ad attraccare, e se gli Stati Uniti riprendono la protezione alle navi: non hanno indicato una data."
+    },
+    {
+      "quando": "Dal 2 gennaio",
+      "cosa": "Quando riaprono i porti di Ras Laffan e Mesaieed: QatarEnergy non ha indicato una data."
     },
     {
       "quando": "Notte tra domenica 3 e lunedì 4 gennaio",
@@ -78,6 +82,12 @@
       "nome": "Times of Israel",
       "titolo": "Oman's Sohar port tells ships to move to international waters",
       "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Doha News",
+      "titolo": "QatarEnergy suspends all port operations amid renewed U.S.-Israel war on Iran",
+      "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/",
       "data": "2027-01-02"
     },
     {

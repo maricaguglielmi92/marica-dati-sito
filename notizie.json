@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T15:38:52Z",
+ "aggiornato": "2027-01-02T16:39:02Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1608-golfo-export-stop",
+   "quando": "2027-01-02T16:08:00Z",
+   "titolo": "Il Golfo ferma l'export di energia: Qatar chiude i porti del gas, l'Iraq blocca il petrolio dal sud. Brent verso i 100 dollari negli scambi del weekend",
+   "soggetto": "Petrolio (Brent, WTI), gas naturale liquefatto, future su S&P 500 e Nasdaq, titoli energia, trasporto marittimo · energia e geopolitica · Iran, Qatar, Iraq, Oman, Stati Uniti",
+   "riassunto": "Dopo il divieto dei Pasdaran alle petroliere, il Qatar ha sospeso le operazioni nei porti di Ras Laffan e Mesaieed. Secondo fonti sentite da Reuters, anche l'Iraq ha fermato l'export di greggio dai terminal del sud, ma il ministero non lo ha ancora annunciato. Con le Borse chiuse, sulla piattaforma Hyperliquid il Brent è stato scambiato intorno ai 99 dollari, quasi il 10% sopra la chiusura di venerdì: è un segnale, non un prezzo ufficiale.",
+   "perche": [
+    "Non è più solo Hormuz: si fermano anche i porti di carico di Qatar, Iraq e Oman, cioè l'offerta alla fonte.",
+    "Il Qatar è tra i maggiori esportatori di gas liquefatto al mondo: il rischio si estende dal petrolio al gas.",
+    "Un petrolio sopra i 100 dollari significherebbe più pressione su inflazione, tassi e indici."
+   ],
+   "fonti": [
+    {
+     "nome": "Al-Monitor (Reuters) – Middle East ports order vessels to leave after Iran threats",
+     "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats"
+    },
+    {
+     "nome": "The National – Iran says it will 'ban' oil tankers from docking at Arabian Gulf and Gulf of Oman terminals",
+     "url": "https://thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals"
+    },
+    {
+     "nome": "Business Standard – Strait of Hormuz shipping grinds to a halt as US-Israel strikes hit Iran",
+     "url": "https://www.business-standard.com/amp/world-news/strait-of-hormuz-shipping-grinds-to-a-halt-as-us-israel-strikes-hit-iran-127010200751_1.html"
+    },
+    {
+     "nome": "Oil & Gas Middle East – QatarEnergy suspends all port operations at Ras Laffan and Mesaieed",
+     "url": "https://www.oilandgasmiddleeast.com/news/qatarenergy-suspends-ports"
+    },
+    {
+     "nome": "Oil & Gas Middle East – Iran says Strait of Hormuz is closed as Gulf ports halt loading",
+     "url": "https://www.oilandgasmiddleeast.com/news/iran-tanker-ban-gulf-terminals"
+    }
+   ],
+   "tema": "petrolio"
+  },
   {
    "id": "2027-01-02T1508-tesla-record",
    "quando": "2027-01-02T15:08:00Z",

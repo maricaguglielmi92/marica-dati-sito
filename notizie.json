@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T12:39:01Z",
+ "aggiornato": "2027-01-02T13:39:13Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1308-vahidi-vivo",
+   "quando": "2027-01-02T13:08:00Z",
+   "titolo": "Il capo dei Pasdaran Vahidi, dato per morto da fonti israeliane, parla in diretta alla TV di Stato: «Io e Khamenei siamo vivi»",
+   "soggetto": "Petrolio (Brent, WTI), oro, future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica · Iran, Israele, Stati Uniti, Paesi del Golfo",
+   "riassunto": "Secondo i media iraniani, il comandante dei Pasdaran Ahmad Vahidi è intervenuto al telefono sulla TV di Stato e ha detto che lui e la Guida suprema Mojtaba Khamenei sono vivi. Poche ore prima fonti israeliane li avevano dati per uccisi nel raid su Mashhad. La voce di Vahidi non è stata verificata in modo indipendente e Khamenei non è ancora apparso in pubblico.",
+   "perche": [
+    "Se i vertici iraniani sono vivi, l'ipotesi di una guerra chiusa in pochi giorni perde forza.",
+    "La versione israeliana viene messa in dubbio: l'incertezza sul conflitto resta molto alta.",
+    "Alla riapertura di lunedì petrolio, oro e future sono i più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "Times of Israel – IRGC chief said to speak to Iranian outlet, say Mojtaba Khamenei also alive",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "nome": "Clash Report – Mojtaba Khamenei death reports are lies, IRGC chief says",
+     "url": "https://clashreport.com/world/articles/mojtaba-khamenei-death-reports-are-lies-iranian-irgc-chief-says-6gann4ldue9"
+    },
+    {
+     "nome": "Pollar – Vahidi denies deaths on state TV",
+     "url": "https://pollar.news/en/event/iran-denies-khamenei-death-claim"
+    },
+    {
+     "nome": "Ynetnews – Israeli sources believe Khamenei was killed; Iran says he is alive",
+     "url": "https://www.ynetnews.com/article/hjprhu8zxe"
+    },
+    {
+     "nome": "MarketScreener – Trump news conference at Mar-a-Lago on the attack on Iran",
+     "url": "https://www.marketscreener.com/news/trump-says-a-news-conference-will-be-held-tomorrow-at-9-a-m-at-mar-a-lago-to-discuss-and-document-t-ce7959d9df8ff220"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T1208-khamenei",
    "quando": "2027-01-02T12:08:00Z",

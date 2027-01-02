@@ -1,0 +1,77 @@
+{
+  "id": "divieto-petroliere-golfo",
+  "notizia": "2027-01-02T0608-divieto-petroliere",
+  "titolo": "Il divieto dell'Iran alle petroliere nel Golfo: cosa vuol dire",
+  "aggiornato": "2027-01-02T06:39:09Z",
+  "domanda": "L'Iran può davvero fermare le petroliere in tutto il Golfo?",
+  "risposta": "Per ora è un annuncio: non si sa ancora se verrà applicato. Ma la minaccia riguarda i terminal dove si carica il petrolio, non più solo le rotte delle navi.",
+  "perche": [
+    "I Pasdaran, le Guardie della Rivoluzione iraniane, hanno detto che dalle 17 del 2 gennaio, ora di Teheran (le 14:30 in Italia), le petroliere non potranno attraccare ai terminal del Golfo Persico e del Golfo di Oman.",
+    "Secondo il comunicato, ogni terminal che non rispetta il divieto sarà considerato un obiettivo militare legittimo.",
+    "L'Iran la presenta come risposta ai nuovi raid americani e israeliani.",
+    "Dallo Stretto di Hormuz passa circa un quinto del petrolio mondiale.",
+    "Il Golfo di Oman è fuori dallo Stretto: i suoi porti sono usati come via alternativa per esportare il petrolio del Golfo. Il divieto riguarda anche quelli.",
+    "La mattina del 2 gennaio non risultavano attacchi a terminal, né reazioni ufficiali al divieto dei Paesi del Golfo o degli Stati Uniti."
+  ],
+  "scenari": [
+    {
+      "titolo": "Il divieto resta una minaccia",
+      "testo": "Le petroliere continuano ad attraccare e nessun terminal viene colpito. Il petrolio continua a partire, ma il rischio per navi e porti resta."
+    },
+    {
+      "titolo": "Le petroliere si fermano per prudenza",
+      "testo": "Anche senza attacchi, le navi potrebbero evitare i terminal del Golfo. In quel caso una parte delle consegne di petrolio subirebbe ritardi."
+    },
+    {
+      "titolo": "Un terminal viene colpito",
+      "testo": "Il conflitto toccherebbe direttamente gli impianti da cui parte il petrolio. Trump ha avvertito che, se l'Iran attacca l'energia della regione, gli USA colpiranno quella iraniana."
+    }
+  ],
+  "guardare": [
+    {
+      "quando": "2 gennaio, ore 14:30 italiane",
+      "cosa": "L'inizio del divieto annunciato dai Pasdaran.",
+      "data": "2027-01-02"
+    },
+    {
+      "quando": "Dal 2 gennaio",
+      "cosa": "Se le petroliere continuano ad attraccare, e le risposte dei Paesi del Golfo e degli Stati Uniti."
+    },
+    {
+      "quando": "Notte tra domenica 3 e lunedì 4 gennaio",
+      "cosa": "La riapertura dei future americani, la prima reazione dei mercati dopo il fine settimana."
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "France 24",
+      "titolo": "Live: Iran's Revolutionary Guards ban oil tankers from docking at Gulf and Gulf of Oman terminals",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "CNN",
+      "titolo": "Iran says it will target any tanker docking in Persian, Oman Gulfs as of 5 p.m. Saturday",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Iran International",
+      "titolo": "IRGC announces ban on oil tanker docking in Persian Gulf and Gulf of Oman",
+      "url": "https://www.iranintl.com/en/liveblog/202701023937",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Business Today",
+      "titolo": "IRGC bans oil tankers from docking at Persian Gulf, Gulf of Oman",
+      "url": "https://www.businesstoday.in/world/story/us-israel-strikes-on-iran-irgc-bans-oil-tankers-from-docking-at-persian-gulf-gulf-of-oman-global-supplies-likely-to-be-impacted-576802-2027-01-02",
+      "data": "2027-01-02"
+    },
+    {
+      "nome": "Truth Social",
+      "titolo": "A statement from Donald J. Trump, President of the United States of America",
+      "url": "https://truthsocial.com/@realDonaldTrump/117889134011222781",
+      "data": "2027-01-01"
+    }
+  ]
+}

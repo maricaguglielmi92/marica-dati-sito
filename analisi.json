@@ -1,0 +1,149 @@
+{
+ "analisi": [
+  {
+   "id": "nasdaq-2027-01",
+   "asset": "Nasdaq 100",
+   "ticker": "NQ",
+   "mese": "Gennaio 2027",
+   "data": "2027-01-02",
+   "lettura": 5,
+   "trenta": [
+    "Il trend resta ribassista: massimi e minimi decrescenti, e i rialzi del 16, 17 e 18 dicembre si sono fermati sul VWAP annuale.",
+    "La zona chiave è tra 27.000 e 26.000: supporto volumetrico, coincide con la PYVAH ed è sempre stata difesa dai compratori.",
+    "Finché restiamo sopra quella zona vedo possibile una ripresa, con obiettivi in zona 30.500 e 31.000.",
+    "Il trend cambia solo con una chiusura sopra i massimi dell'11 novembre, circa 29.000.",
+    "Con la nuova escalation in Iran, lunedì non ci si aspetta un'apertura positiva ma negativa."
+   ],
+   "muove": [
+    "In questo momento a muovere il Nasdaq è soprattutto la geopolitica. Nella notte tra venerdì 1° e sabato 2 gennaio Stati Uniti e Israele sono tornati ad attaccare l'Iran: è la prima grande offensiva americana da luglio. Teheran ha risposto con missili su Israele e verso Arabia Saudita, Kuwait ed Emirati.",
+    "Il punto più delicato per i mercati è il petrolio: i Pasdaran vietano alle petroliere di attraccare nei terminal del Golfo e gli Stati Uniti hanno sospeso la protezione alle navi che attraversano lo Stretto di Hormuz.",
+    "Le Borse sono chiuse: la prima reazione la vedremo con la riapertura dei future americani, nella notte tra domenica e lunedì (ora italiana)."
+   ],
+   "grafici": [
+    {
+     "titolo": "Lo scenario che mi aspetto: tenuta dei supporti e ripresa",
+     "img": "nasdaq-2027-01-grafico.webp",
+     "alt": "Grafico giornaliero del future Nasdaq 100: trend ribassista, zona di supporto verde tra 26.000 e 27.000, massimi dell'11 novembre tratteggiati a circa 29.000 e scenario disegnato in blu con ritracciamento e ripresa verso 30.500 e 31.000.",
+     "tono": "su"
+    },
+    {
+     "titolo": "Il bearish case: lo scenario che ora non mi aspetto",
+     "img": "nasdaq-2027-01-ribassista.webp",
+     "alt": "Grafico giornaliero del future Nasdaq 100 con lo scenario ribassista disegnato in blu: il prezzo rompe la zona tra 26.000 e 27.000, evidenziata in rosso, consolida sotto e scende verso zona 24.000 e più in basso.",
+     "tono": "giu"
+    }
+   ],
+   "sezioni": [
+    {
+     "titolo": "Il quadro fondamentale: l'Iran e il petrolio",
+     "testo": [
+      "L'attacco di Stati Uniti e Israele all'Iran e la risposta di Teheran arrivano a mercati chiusi. Trump ha confermato i raid e ha minacciato di colpire l'energia e le infrastrutture iraniane se l'Iran colpirà l'energia della regione.",
+      "Per i mercati conta soprattutto quello che succede intorno allo Stretto di Hormuz, da cui passa una parte importante del petrolio mondiale: il divieto dei Pasdaran alle petroliere e lo stop alle scorte americane tengono il petrolio sotto osservazione.",
+      "Per questo, allo stato attuale, non ci si aspetta un'apertura positiva ma negativa. Vedremo lunedì come reagiranno i mercati."
+     ],
+     "approfondisci": [
+      {
+       "titolo": "USA e Israele tornano ad attaccare l'Iran",
+       "notizia": "2027-01-01T2308-iran-raid"
+      },
+      {
+       "titolo": "Trump conferma l'attacco, l'Iran risponde con missili su Israele",
+       "notizia": "2027-01-02T0008-iran-risposta"
+      },
+      {
+       "titolo": "Missili verso il Golfo e la bomba MOAB degli USA",
+       "notizia": "2027-01-02T0308-golfo-moab"
+      },
+      {
+       "titolo": "I Pasdaran vietano alle petroliere i terminal del Golfo",
+       "notizia": "2027-01-02T0608-divieto-petroliere"
+      },
+      {
+       "titolo": "Gli USA sospendono la protezione alle navi a Hormuz",
+       "notizia": "2027-01-02T0908-hormuz-scorte"
+      }
+     ],
+     "tipo": "macro"
+    },
+    {
+     "titolo": "Il grafico: trend ribassista, ma supporti solidi",
+     "testo": [
+      "Guardando solo la price action, quello che salta all'occhio è il trend ribassista, fatto di massimi e minimi decrescenti. Non è cambiato nemmeno con gli impulsi rialzisti delle sessioni del 16, 17 e 18 dicembre, che si sono spenti proprio in prossimità del VWAP annuale. Ed è normale che sia così.",
+      "I massimi dell'11 novembre, tratteggiati in orizzontale intorno ai 29.000, sono la dominance dei sellers. Finché non facciamo il cambio strutturale, cioè una chiusura sopra quei massimi, il controllo resta ai venditori e siamo ancora in un trend ribassista.",
+      "Sotto però abbiamo una zona fondamentale tra 27.000 e 26.000: un supporto volumetrico che corrisponde con la PYVAH (Previous Yearly Value Area High, il massimo dell'area di valore dell'anno scorso). Sono zone statiche, e finora i compratori le hanno sempre difese.",
+      "Mi aspetto un ritracciamento verso quella zona e poi compratori che provino a ricomprare il dip. Finché ci manteniamo sopra questi livelli resto dell'idea che ci sia la possibilità di una ripresa, evitando nuovi minimi e la continuazione del trend ribassista."
+     ],
+     "tipo": "tecnica"
+    }
+   ],
+   "livelli": [
+    {
+     "prezzo": "31.000",
+     "nota": "Secondo obiettivo dello scenario rialzista",
+     "tipo": "obiettivo"
+    },
+    {
+     "prezzo": "30.500",
+     "nota": "Primo obiettivo dello scenario rialzista",
+     "tipo": "obiettivo"
+    },
+    {
+     "prezzo": "29.000 circa",
+     "nota": "Massimi dell'11 novembre: dominance dei sellers, qui cambia la struttura",
+     "tipo": "resistenza"
+    },
+    {
+     "prezzo": "27.493",
+     "nota": "Chiusura del 31 dicembre (future marzo 2027)",
+     "tipo": "attuale"
+    },
+    {
+     "prezzo": "27.000 – 26.000",
+     "nota": "Supporto volumetrico e PYVAH, la zona difesa dai compratori",
+     "tipo": "supporto"
+    },
+    {
+     "prezzo": "24.000 circa",
+     "nota": "VWAP dell'anno scorso, solo nello scenario ribassista",
+     "tipo": "ribasso"
+    },
+    {
+     "prezzo": "22.000 circa",
+     "nota": "Worst case dello scenario ribassista, come nel grafico",
+     "tipo": "ribasso"
+    }
+   ],
+   "scenari": {
+    "rialzista": "Ritracciamento sulla zona 27.000 – 26.000, i compratori ricomprano il dip e il prezzo riparte verso 30.500 e poi 31.000. Per parlare di cambio di trend serve una chiusura sopra i massimi dell'11 novembre, circa 29.000.",
+    "ribassista": "Si apre solo con un consolidamento sotto i 26.000: prezzi che passano almeno 4 sessioni sotto quel livello. In quel caso potrei vedere un ritorno fino al VWAP dell'anno scorso, zona 24.000, e nel worst case fino a zona 22.000. Per ora non è lo scenario che contemplo.",
+    "cambio": "Quattro sessioni sotto i 26.000 mi farebbero passare allo scenario ribassista. Una chiusura sopra i 29.000 confermerebbe invece il cambio strutturale a favore dei compratori."
+   },
+   "date": [
+    {
+     "quando": "Notte tra dom 3 e lun 4",
+     "cosa": "Riaprono i future americani: la prima reazione all'attacco in Iran"
+    },
+    {
+     "quando": "Gio 14",
+     "cosa": "Iniziano le trimestrali delle banche: JPMorgan e Morgan Stanley prima dell'apertura"
+    },
+    {
+     "quando": "Mer 21",
+     "cosa": "Trimestrale di Netflix dopo la chiusura"
+    },
+    {
+     "quando": "Mer 27, ore 20:00",
+     "cosa": "Fed: decisione sui tassi. Dopo la chiusura, trimestrali attese di Microsoft, Meta e Tesla (date stimate)"
+    },
+    {
+     "quando": "Gio 28",
+     "cosa": "Alle 14:30 PIL USA e PCE (inflazione). Dopo la chiusura, trimestrale attesa di Apple (data stimata)"
+    }
+   ],
+   "esito": {
+    "stato": "in-corso"
+   },
+   "copertina": "nasdaq-2027-01-copertina.webp"
+  }
+ ]
+}

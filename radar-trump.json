@@ -1,7 +1,18 @@
 {
- "aggiornato": "2027-01-02T18:38:47Z",
+ "aggiornato": "2027-01-02T19:38:40Z",
  "fonte": "trumpstruth.org",
  "post": [
+  {
+   "id": "117893734407050714",
+   "quando": "2027-01-02T18:47:05Z",
+   "testo": "",
+   "url": "https://truthsocial.com/@realDonaldTrump/117893734407050714",
+   "tipo": "original",
+   "media": "video",
+   "rimosso": false,
+   "mercati": false,
+   "valutato": true
+  },
   {
    "id": "117893427611655521",
    "quando": "2027-01-02T17:29:03Z",
@@ -10,6 +21,7 @@
    "tipo": "original",
    "media": null,
    "rimosso": false,
+   "valutato": true,
    "mercati": true,
    "riassunto": "Trump scrive che la Guida Suprema dell'Iran, Mojtaba Khamenei, è morto insieme a molti dei suoi generali più alti in grado. La definisce una vittoria militare colossale e il momento più importante della guerra.",
    "contesto": "Il post arriva dopo i nuovi raid di Stati Uniti e Israele sull'Iran, iniziati la sera del 1° gennaio 2027. Teheran smentisce la morte di Khamenei, ma senza dare prove che sia vivo. Al momento non ci sono conferme indipendenti.",
@@ -29,8 +41,7 @@
      "nome": "Business Recorder (Reuters)",
      "url": "https://www.brecorder.com/news/40456484/irans-revolutionary-guards-say-eight-oil-and-gas-tankers-targeted-in-gulf-and-sea-of-oman"
     }
-   ],
-   "valutato": true
+   ]
   },
   {
    "id": "117891282224988113",
@@ -865,17 +876,6 @@
    "url": "https://truthsocial.com/@realDonaldTrump/117850112674299642",
    "tipo": "original",
    "media": null,
-   "rimosso": false,
-   "valutato": true,
-   "mercati": false
-  },
-  {
-   "id": "117849843840720612",
-   "quando": "2026-12-26T00:45:08Z",
-   "testo": "",
-   "url": "https://truthsocial.com/@realDonaldTrump/117849843840720612",
-   "tipo": "original",
-   "media": "immagine",
    "rimosso": false,
    "valutato": true,
    "mercati": false

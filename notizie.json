@@ -1,6 +1,37 @@
 {
- "aggiornato": "2027-01-02T10:39:04Z",
+ "aggiornato": "2027-01-02T11:39:05Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1108-cavi-internet",
+   "quando": "2027-01-02T11:08:00Z",
+   "titolo": "L'Iran allarga la lista degli obiettivi: porti, terminal petroliferi e cavi internet sottomarini del Golfo nel mirino se i raid continuano",
+   "soggetto": "Petrolio (Brent, WTI), porti e terminal del Golfo, cavi internet sottomarini e telecomunicazioni, trasporto marittimo, future su S&P 500 e Nasdaq · geopolitica · Iran, Stati Uniti, Israele, Paesi del Golfo",
+   "riassunto": "Un alto funzionario iraniano, rimasto anonimo, ha detto a Reuters che Teheran ha rivisto la lista dei suoi obiettivi militari. Se gli attacchi americani e israeliani continueranno, l'Iran si dice pronto a colpire porti, terminal petroliferi e cavi internet sottomarini della regione, e a intensificare gli attacchi contro le navi. È una minaccia, non un attacco avvenuto: secondo la stessa fonte alcuni Paesi vicini sono già stati avvisati.",
+   "perche": [
+    "Nella nuova fase del conflitto la minaccia esce dall'energia e tocca anche le telecomunicazioni del Golfo.",
+    "Dopo il divieto alle petroliere, l'Iran parla di colpire porti e navi in modo più ampio: sale il rischio per le forniture di petrolio e gas.",
+    "Alla riapertura di lunedì petrolio, volatilità e titoli del trasporto marittimo sono i più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "Times of Israel – Iran revises military target list, warns neighbors, says Iranian senior official",
+     "url": "https://www.timesofisrael.com/liveblog_entry/iran-revises-military-target-list-warns-neighbors-says-iranian-senior-official"
+    },
+    {
+     "nome": "Jerusalem Post – Iran revises military target list, warns neighbors",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920105"
+    },
+    {
+     "nome": "Iran International – Live: Iran threatens ports and undersea cables",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    },
+    {
+     "nome": "ABC News – Iran live updates",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T1008-qatar-porti",
    "quando": "2027-01-02T10:08:00Z",

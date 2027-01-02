@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T13:39:13Z",
+ "aggiornato": "2027-01-02T14:39:11Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1408-riyadh-12-morti",
+   "quando": "2027-01-02T14:08:00Z",
+   "titolo": "Missili iraniani su Riyadh: 12 morti, il bilancio più pesante nel Golfo dall'inizio della guerra. Colpite anche le ambasciate USA a Riyadh, Doha e Baghdad",
+   "soggetto": "Petrolio (Brent, WTI), oro, future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica · Arabia Saudita, Qatar, Iraq, Iran, Stati Uniti, Paesi del Golfo",
+   "riassunto": "I detriti di due missili balistici iraniani, intercettati sopra Riyadh, hanno ucciso 12 persone e ne hanno ferite 13, secondo la protezione civile saudita. Nella stessa giornata droni iraniani hanno colpito le ambasciate americane a Riyadh e Doha, con danni limitati e senza vittime, e l'Iraq ha segnalato attacchi con droni contro quella di Baghdad. È la risposta di Teheran ai raid americani e israeliani iniziati il 1° gennaio.",
+   "perche": [
+    "La guerra colpisce le capitali dei grandi produttori di petrolio del Golfo, non più solo le basi militari.",
+    "Gli attacchi alle ambasciate americane aumentano il rischio di una nuova escalation tra Washington e Teheran.",
+    "Alla riapertura di lunedì petrolio, oro e volatilità sono i più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "Khaleej Times – Saudi civil defence says 12 killed, 13 injured in Iranian attacks in Riyadh",
+     "url": "https://www.khaleejtimes.com/world/gulf/saudi-civil-defence-killed-injured-iranian-attacks-in-riyadh-jan-2"
+    },
+    {
+     "nome": "Sabq – Civil Defense: 12 dead, 13 injured in Riyadh",
+     "url": "https://sabq.org/en/article/civil-defense-12-dead-13-injured-as-debris-from-intercepted-iranian-ballistic"
+    },
+    {
+     "nome": "Arab News – 12 killed in Saudi Arabia by Iranian attacks as casualties rise across region",
+     "url": "https://www.arabnews.com/middle-east/12-killed-in-saudi-arabia-by-iranian-attacks-as-casualties-rise-across-region-3018543"
+    },
+    {
+     "nome": "Arab News – US embassies in Riyadh, Doha and Baghdad targeted in Iranian drone attacks",
+     "url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571"
+    },
+    {
+     "nome": "Xinhua – 12 killed, 13 injured by debris from intercepted Iranian missiles in Riyadh",
+     "url": "https://english.news.cn/20270102/1290eb16029643f689ce4e2ba745a2c8/c.html"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T1308-vahidi-vivo",
    "quando": "2027-01-02T13:08:00Z",

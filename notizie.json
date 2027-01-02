@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T06:39:09Z",
+ "aggiornato": "2027-01-02T09:39:01Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0908-hormuz-scorte",
+   "quando": "2027-01-02T09:08:00Z",
+   "titolo": "Gli Stati Uniti sospendono la protezione alle navi che attraversano Hormuz e il porto omanita di Sohar ordina alle navi di uscire in acque internazionali",
+   "soggetto": "Petrolio (Brent, WTI), gas naturale liquefatto, Stretto di Hormuz, trasporto marittimo e petroliere, assicurazioni navali, future su S&P 500 e Nasdaq · geopolitica · Stati Uniti, Iran, Oman, Paesi del Golfo",
+   "riassunto": "Secondo Bloomberg, ripreso da Reuters, l'esercito americano ha sospeso il supporto di sicurezza alle navi che attraversano lo Stretto di Hormuz e ha sconsigliato il transito, senza dire quando il servizio riprenderà. Due fonti citate da Reuters riferiscono che anche il porto di Sohar, in Oman, usato per aggirare lo Stretto, ha chiesto alle navi di spostarsi in acque internazionali. Né il Pentagono né l'Oman hanno commentato ufficialmente; le Borse sono chiuse e i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Senza la protezione americana, molti armatori e assicuratori potrebbero fermare le navi: il rischio su Hormuz passa dalle parole ai fatti.",
+    "Anche la via di fuga si chiude: Sohar era uno dei porti usati per aggirare lo Stretto.",
+    "Alla riapertura di lunedì petrolio, gas e trasporto marittimo sono i settori più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "Reuters via Yahoo – US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+     "url": "https://www.yahoo.com/news/articles/us-military-suspends-hormuz-transit-082128333.html"
+    },
+    {
+     "nome": "Al-Monitor – US military suspends Hormuz transit support for shipping companies",
+     "url": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news"
+    },
+    {
+     "nome": "France 24 – Live: US embassy in Riyadh hit by drones as Iran launches counterattack",
+     "url": "https://france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+    },
+    {
+     "nome": "Times of Israel – Oman's Sohar port tells ships to move to international waters",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "nome": "Iran International – Live: Oman's Sohar port tells ships to leave after Iran threat",
+     "url": "https://www.iranintl.com/en/liveblog/202701023937"
+    }
+   ],
+   "tema": "petrolio"
+  },
   {
    "id": "2027-01-02T0608-divieto-petroliere",
    "quando": "2027-01-02T06:08:00Z",

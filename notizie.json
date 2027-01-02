@@ -1,6 +1,39 @@
 {
- "aggiornato": "2027-01-02T14:39:11Z",
+ "aggiornato": "2027-01-02T15:38:52Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1508-tesla-record",
+   "quando": "2027-01-02T15:08:00Z",
+   "titolo": "Tesla, consegne record nel quarto trimestre: 511mila auto, quasi 30mila sopra le attese. Il 2026 è l'anno migliore di sempre",
+   "soggetto": "Tesla (TSLA) · Nasdaq · automotive, veicoli elettrici, accumulo di energia",
+   "riassunto": "Nel quarto trimestre 2026 Tesla ha consegnato 511.037 auto, per la prima volta più di 500mila in tre mesi. Gli analisti ne aspettavano in media 481.871, e un anno prima erano state 418.227. In tutto il 2026 le consegne salgono a 1.835.718, un nuovo record annuale dopo due anni di calo.",
+   "perche": [
+    "Dopo due anni di vendite in calo, Tesla torna a crescere e segna un nuovo record annuale.",
+    "Il dato supera nettamente le stime degli analisti, raccolte dalla stessa Tesla.",
+    "La Borsa era chiusa: la prima seduta utile per la reazione del titolo è lunedì 4 gennaio, in un mercato già nervoso per la guerra con l'Iran."
+   ],
+   "fonti": [
+    {
+     "nome": "Tesla via Business Wire (Yahoo Finance) – Tesla Fourth Quarter 2026 Production, Deliveries & Deployments",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-fourth-quarter-2026-production-140800611.html"
+    },
+    {
+     "nome": "GuruFocus – TSLA Q4 Deliveries Jump 22% as 2026 Sales Hit Record",
+     "url": "https://www.gurufocus.com/news/9278062/tsla-q4-deliveries-jump-22-as-2026-sales-hit-record"
+    },
+    {
+     "nome": "MLQ.ai – Tesla delivers record 511,037 cars in Q4",
+     "url": "https://mlq.ai/news/tesla-delivers-record-511037-cars-in-q4-as-2026-sales-hit-all-time-high"
+    },
+    {
+     "nome": "The EV Report – Tesla Q4 2026 delivery consensus",
+     "url": "https://theevreport.com/tesla-q4-2026-delivery-consensus"
+    }
+   ],
+   "tema": "auto",
+   "ticker": "TSLA",
+   "logo": "tesla"
+  },
   {
    "id": "2027-01-02T1408-riyadh-12-morti",
    "quando": "2027-01-02T14:08:00Z",

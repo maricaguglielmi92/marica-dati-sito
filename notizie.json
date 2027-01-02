@@ -1,6 +1,45 @@
 {
- "aggiornato": "2027-01-01T23:39:21Z",
+ "aggiornato": "2027-01-02T00:39:07Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0008-iran-risposta",
+   "quando": "2027-01-02T00:08:00Z",
+   "titolo": "Trump conferma l'attacco all'Iran e minaccia di distruggerne energia e infrastrutture; Teheran risponde con missili su Israele",
+   "soggetto": "Petrolio (Brent, WTI), future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica · Stati Uniti, Israele, Iran",
+   "riassunto": "Trump ha confermato su Truth Social i raid americani sull'Iran e ha avvertito che, se Teheran colpirà l'energia della regione, la sua energia e altre parti della sua economia saranno «cancellate». In meno di un'ora l'Iran ha risposto con missili balistici verso Israele, dove sono suonate le sirene in tutto il Paese. Le Borse sono chiuse: i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "Ora non è più un raid isolato: c'è attacco e risposta, e il conflitto può allargarsi.",
+    "Trump minaccia direttamente l'energia iraniana: è il canale che può far salire ancora il petrolio, con Hormuz già a rischio.",
+    "Con i mercati chiusi fino a lunedì, tutta la reazione si concentra sulla riapertura dei future."
+   ],
+   "fonti": [
+    {
+     "nome": "Axios – Trump threatens Iran obliteration as US launches new strikes",
+     "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+    },
+    {
+     "nome": "CNN – US and Israel launch renewed airstrikes against Iran: live updates",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "nome": "NPR – The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "nome": "Yahoo News – Iran launches retaliatory strikes in response to US-Israeli attack",
+     "url": "https://www.yahoo.com/news/world/articles/iran-launches-retaliatory-strikes-response-234831220.html"
+    },
+    {
+     "nome": "The War Zone – U.S., Israel Launch New Strikes On Iran",
+     "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+    },
+    {
+     "nome": "Anadolu – Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+     "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-01T2308-iran-raid",
    "quando": "2027-01-01T23:08:00Z",

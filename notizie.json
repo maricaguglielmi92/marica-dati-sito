@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T11:39:05Z",
+ "aggiornato": "2027-01-02T12:39:01Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1208-khamenei",
+   "quando": "2027-01-02T12:08:00Z",
+   "titolo": "Khamenei è stato ucciso? Fonti israeliane dicono di sì, Teheran smentisce: la Guida suprema sarebbe viva",
+   "soggetto": "Petrolio (Brent, WTI), oro, future su S&P 500 e Nasdaq, titoli energia e difesa · geopolitica · Iran, Israele, Stati Uniti, Paesi del Golfo",
+   "riassunto": "Il canale israeliano Channel 12 riferisce, citando fonti israeliane, che la Guida suprema iraniana Mojtaba Khamenei è stata uccisa nel raid su Mashhad. Teheran smentisce: il ministro degli Esteri Araghchi dice che, per quanto ne sa, è vivo. Non c'è nessuna conferma indipendente, quindi per ora la sua morte non è un fatto accertato.",
+   "perche": [
+    "La morte della Guida suprema cambierebbe la guerra: potrebbe aprire a una fine del conflitto o a una reazione ancora più dura dei Pasdaran.",
+    "Finché le versioni restano opposte, l'incertezza per i mercati resta molto alta.",
+    "Alla riapertura di lunedì petrolio, oro e future sono i più coinvolti."
+   ],
+   "fonti": [
+    {
+     "nome": "ProtoThema – Channel 12 (Israel): Iran's supreme leader Mojtaba Khamenei is dead",
+     "url": "https://en.protothema.gr/2027/01/02/channel-12-israel-irans-supreme-leader-mojtaba-khamenei-is-dead/"
+    },
+    {
+     "nome": "Times of Israel – Liveblog 2 gennaio 2027",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+     "nome": "Haaretz – Iran reportedly says Mojtaba Khamenei is alive",
+     "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/israel-assesses-irans-supreme-leader-mojtaba-khamenei-was-killed-in-strike/000001a2-d5d6-d607-a7ff-ffdfb3940000"
+    },
+    {
+     "nome": "Middle East Eye – Israel says strike targeted Iran's supreme leader",
+     "url": "https://www.middleeasteye.net/news/us-and-israel-target-irans-supreme-leader-mojtaba-khamenei-and-senior-officials"
+    },
+    {
+     "nome": "Türkiye Today – Khamenei alive, Araghchi tells regional leaders",
+     "url": "https://www.turkiyetoday.com/region/khamenei-alive-irans-araghchi-tells-regional-leaders-after-us-israeli-strikes-report-3235748"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T1108-cavi-internet",
    "quando": "2027-01-02T11:08:00Z",

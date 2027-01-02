@@ -1,7 +1,37 @@
 {
- "aggiornato": "2027-01-02T01:38:53Z",
+ "aggiornato": "2027-01-02T02:38:47Z",
  "fonte": "trumpstruth.org",
  "post": [
+  {
+   "id": "117889632457081462",
+   "quando": "2027-01-02T01:23:54Z",
+   "testo": "There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP",
+   "url": "https://truthsocial.com/@realDonaldTrump/117889632457081462",
+   "tipo": "original",
+   "media": null,
+   "rimosso": false,
+   "valutato": true,
+   "mercati": true,
+   "riassunto": "Trump annuncia una conferenza stampa per il 2 gennaio alle 9 di mattina a Mar-a-Lago (le 15 in Italia), dedicata all'attacco all'Iran, che definisce finora «di grande successo». Ci saranno il generale Caine, Pete Hegseth, il direttore della CIA Ratcliffe e Jay Clayton, oltre a lui.",
+   "contesto": "La sera del 1° gennaio 2027 (ora italiana) Stati Uniti e Israele hanno colpito più obiettivi in Iran, e Trump lo ha confermato su Truth Social. L'Iran ha risposto con missili verso Israele. Trump ha avvertito che, se Teheran attaccherà l'energia della regione, verranno colpiti i suoi impianti energetici.",
+   "comporta": "Il mercato più coinvolto è il petrolio: in tempo di pace dallo Stretto di Hormuz passa circa un quinto del commercio mondiale di greggio. Il 13 luglio 2026, dopo altri scontri tra USA e Iran, il Brent era salito di oltre il 4%. Da seguire cosa verrà detto sulla durata dell'operazione e la riapertura dei future americani nella notte tra domenica e lunedì.",
+   "impatto": [
+    "Iran",
+    "Petrolio",
+    "Geopolitica",
+    "Difesa"
+   ],
+   "fonti": [
+    {
+     "nome": "Axios",
+     "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+    },
+    {
+     "nome": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/7/13/oil-prices-jump-as-us-and-iran-trade-attacks-over-strait-of-hormuz"
+    }
+   ]
+  },
   {
    "id": "117889134011222781",
    "quando": "2027-01-01T23:17:08Z",
@@ -827,17 +857,6 @@
    "url": "https://truthsocial.com/@realDonaldTrump/117848366409136527",
    "tipo": "repost",
    "media": null,
-   "rimosso": false,
-   "valutato": true,
-   "mercati": false
-  },
-  {
-   "id": "117848364614888566",
-   "quando": "2026-12-25T18:28:57Z",
-   "testo": "",
-   "url": "https://truthsocial.com/@realDonaldTrump/117848364614888566",
-   "tipo": "original",
-   "media": "video",
    "rimosso": false,
    "valutato": true,
    "mercati": false

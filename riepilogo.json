@@ -1,0 +1,21 @@
+{
+ "aggiornato": "2027-01-02T09:54:00Z",
+ "punti": [
+  {
+   "testo": "USA e Israele hanno attaccato di nuovo l'Iran: è la prima grande offensiva americana da luglio. Teheran ha risposto con missili su Israele e verso Arabia Saudita, Kuwait ed Emirati.",
+   "notizia": "2027-01-01T2308-iran-raid",
+   "tema": "dazi-geopolitica"
+  },
+  {
+   "testo": "Petrolio sotto osservazione: i Pasdaran vietano alle petroliere i terminal del Golfo da oggi alle 14:30 e gli USA sospendono la scorta alle navi nello Stretto di Hormuz.",
+   "notizia": "2027-01-02T0908-hormuz-scorte",
+   "tema": "petrolio"
+  },
+  {
+   "testo": "Auto: Trump alza al 35% i dazi su auto e componenti dal Canada, che promette di reagire. La Cina annuncia contromisure contro il divieto USA sulle sue auto.",
+   "notizia": "2027-01-01T0008-dazi-auto-canada",
+   "tema": "auto"
+  }
+ ],
+ "nota": "Borse chiuse: i future americani riaprono nella notte tra domenica e lunedì (ora italiana)."
+}

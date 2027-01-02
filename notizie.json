@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T16:39:02Z",
+ "aggiornato": "2027-01-02T17:39:03Z",
  "notizie": [
+  {
+   "id": "2027-01-02T1708-ras-tanura",
+   "quando": "2027-01-02T17:08:00Z",
+   "titolo": "L'Iran colpisce la raffineria più grande dell'Arabia Saudita: attacco a Ras Tanura, nel mirino anche Jubail e la raffineria di Ruwais negli Emirati",
+   "soggetto": "Saudi Aramco (2222.SR), ADNOC · petrolio (Brent, WTI), prodotti raffinati, future su S&P 500 e Nasdaq, titoli energia · energia e geopolitica · Arabia Saudita, Emirati, Iran, Stati Uniti",
+   "riassunto": "Il ministero della Difesa saudita ha confermato che la raffineria di Ras Tanura, la più grande del Paese con oltre 500mila barili al giorno, ha subito un attacco partito dall'Iran. I Pasdaran dicono di aver colpito anche Jubail e la raffineria di Ruwais negli Emirati, ma su Ruwais non ci sono conferme indipendenti. Riad non ha ancora comunicato danni o stop della produzione.",
+   "perche": [
+    "Dopo porti e petroliere, ora vengono colpiti direttamente gli impianti che producono carburanti nel Golfo.",
+    "Gli Stati Uniti hanno promesso di rispondere colpendo l'energia iraniana: il rischio è una guerra sulle infrastrutture energetiche.",
+    "Alla riapertura dei mercati petrolio, benzina e diesel rischiano movimenti violenti, con effetti su inflazione e indici."
+   ],
+   "fonti": [
+    {
+     "nome": "Bloomberg – Iran Attacks Saudi's Biggest Oil Refinery at Ras Tanura",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack"
+    },
+    {
+     "nome": "Middle East Eye – Saudi Arabia says Iran targeted Ras Tanura refinery",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-says-iran-targeted-ras-tanura-refinery"
+    },
+    {
+     "nome": "The Tribune (ANI) – IRGC claims strikes on Saudi and UAE refineries",
+     "url": "https://www.tribuneindia.com/news/world/irgc-claims-strikes-on-saudi-and-uae-refineries-gives-oil-tankers-ultimatum-to-clear-gulf-ports"
+    },
+    {
+     "nome": "Samaa – Iran claims attacks on Gulf oil, Saudi reports Ras Tanura attack",
+     "url": "https://www.samaa.tv/2087363285-iran-strikes-israel-again-claims-attacks-on-gulf-oil-us-military-sites"
+    },
+    {
+     "nome": "APA – Hegseth: US can destroy Iran's energy sector",
+     "url": "https://en.apa.az/america/us-secretary-of-war-we-can-destroy-irans-energy-sector-under-certain-conditions-545905"
+    }
+   ],
+   "tema": "petrolio"
+  },
   {
    "id": "2027-01-02T1608-golfo-export-stop",
    "quando": "2027-01-02T16:08:00Z",

@@ -1,6 +1,41 @@
 {
- "aggiornato": "2027-01-02T03:39:06Z",
+ "aggiornato": "2027-01-02T04:38:55Z",
  "notizie": [
+  {
+   "id": "2027-01-02T0408-trump-khamenei",
+   "quando": "2027-01-02T04:08:00Z",
+   "titolo": "Trump: «50-50, forse 70-30» le probabilità che la Guida suprema Mojtaba Khamenei e il capo dei Pasdaran siano morti; Teheran conferma l'uccisione di Saeed Jalili",
+   "soggetto": "Petrolio (Brent, WTI), future su S&P 500 e Nasdaq, oro, titoli energia e difesa · geopolitica · Stati Uniti, Israele, Iran",
+   "riassunto": "Trump ha detto al New York Times che il raid americano ha colpito quella che si riteneva una riunione dei vertici iraniani: le probabilità che la Guida suprema Mojtaba Khamenei e il comandante dei Pasdaran Ahmad Vahidi siano morti sarebbero «50-50, forse 70-30», con certezza entro 24-48 ore. La loro morte non è confermata e l'Iran non ha dato notizie su Khamenei; la tv di Stato iraniana ha invece confermato la morte di Saeed Jalili, ex capo negoziatore sul nucleare. Le Borse sono chiuse e i future americani riaprono nella notte tra domenica e lunedì (ora italiana).",
+   "perche": [
+    "È la prima volta che Trump parla apertamente della possibile morte della Guida suprema: il conflitto si sposta sul cambio ai vertici del regime.",
+    "Un Iran senza guida può diventare più imprevedibile proprio mentre Hormuz e il Golfo sono sotto attacco: è il rischio principale per il petrolio.",
+    "La conferma attesa in 24-48 ore può arrivare prima della riapertura dei future di lunedì."
+   ],
+   "fonti": [
+    {
+     "nome": "ANI – Trump tells NYT \"70-30 chance\" that Mojtaba Khamenei has been killed",
+     "url": "https://www.aninews.in/news/world/middle-east/trump-tells-nyt-70-30-chance-that-mojtaba-khamenei-has-been-killed-in-us-israel-strikes20270102092357/"
+    },
+    {
+     "nome": "Türkiye Today – Trump sees '50-50, maybe 70-30' chance Iran's supreme leader was killed",
+     "url": "https://www.turkiyetoday.com/region/trump-sees-50-50-maybe-70-30-chance-irans-supreme-leader-was-killed-in-new-strikes-3235705"
+    },
+    {
+     "nome": "CBS News – U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
+    {
+     "nome": "CNN – New US-Israeli attacks target Iran's top leaders: live updates",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+     "nome": "SBS News – Iran Media: Former Nuclear Negotiator Saeed Jalili Killed in Airstrike",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008920232"
+    }
+   ],
+   "tema": "dazi-geopolitica"
+  },
   {
    "id": "2027-01-02T0308-golfo-moab",
    "quando": "2027-01-02T03:08:00Z",
